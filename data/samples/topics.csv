@@ -1,0 +1,1001 @@
+id,name,subfield
+https://openalex.org/T12887,Educational Strategies and Epistemologies,Developmental and Educational Psychology
+https://openalex.org/T10314,Social and Intergroup Psychology,Sociology and Political Science
+https://openalex.org/T11039,Evaluation of Teaching Practices,Education
+https://openalex.org/T11519,Digital Mental Health Interventions,Applied Psychology
+https://openalex.org/T12488,Mental Health via Writing,Social Psychology
+https://openalex.org/T11071,Treatment of Major Depression,Pharmacology
+https://openalex.org/T10320,Neural Networks and Applications,Artificial Intelligence
+https://openalex.org/T10057,Face and Expression Recognition,Computer Vision and Pattern Recognition
+https://openalex.org/T12535,Machine Learning and Data Classification,Artificial Intelligence
+https://openalex.org/T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision and Pattern Recognition
+https://openalex.org/T11512,Anomaly Detection Techniques and Applications,Artificial Intelligence
+https://openalex.org/T10272,Mental Health Treatment and Access,Social Psychology
+https://openalex.org/T11093,Personality Disorders and Psychopathology,Clinical Psychology
+https://openalex.org/T10462,Reinforcement Learning in Robotics,Artificial Intelligence
+https://openalex.org/T11307,Domain Adaptation and Few-Shot Learning,Artificial Intelligence
+https://openalex.org/T10836,Metabolomics and Mass Spectrometry Studies,Molecular Biology
+https://openalex.org/T13398,Data Analysis with R,Artificial Intelligence
+https://openalex.org/T10640,Spectroscopy and Chemometric Analyses,Analytical Chemistry
+https://openalex.org/T10214,Psychotherapy Techniques and Applications,Clinical Psychology
+https://openalex.org/T13283,Mental Health Research Topics,Experimental and Cognitive Psychology
+https://openalex.org/T10243,Statistical Methods and Bayesian Inference,Statistics and Probability
+https://openalex.org/T10136,Statistical Methods and Inference,Statistics and Probability
+https://openalex.org/T10885,Gene expression and cancer classification,Molecular Biology
+https://openalex.org/T11344,Traffic Prediction and Management Techniques,Building and Construction
+https://openalex.org/T12761,Data Stream Mining Techniques,Artificial Intelligence
+https://openalex.org/T10853,"Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",Experimental and Cognitive Psychology
+https://openalex.org/T10182,Child and Adolescent Psychosocial and Emotional Development,Clinical Psychology
+https://openalex.org/T14400,Medical Coding and Health Information,Health Information Management
+https://openalex.org/T10206,Meta-analysis and systematic reviews,"Statistics, Probability and Uncertainty"
+https://openalex.org/T14220,"Workaholism, burnout, and well-being",Social Psychology
+https://openalex.org/T11084,Workplace Health and Well-being,General Health Professions
+https://openalex.org/T11759,Occupational Therapy Practice and Research,Occupational Therapy
+https://openalex.org/T13702,Machine Learning in Healthcare,Artificial Intelligence
+https://openalex.org/T14351,Statistical and Computational Modeling,Artificial Intelligence
+https://openalex.org/T11396,Artificial Intelligence in Healthcare,Health Information Management
+https://openalex.org/T11490,Hydrological Forecasting Using AI,Environmental Engineering
+https://openalex.org/T11918,Forecasting Techniques and Applications,Management Science and Operations Research
+https://openalex.org/T11326,Stock Market Forecasting Methods,Management Science and Operations Research
+https://openalex.org/T12205,Time Series Analysis and Forecasting,Signal Processing
+https://openalex.org/T12702,Brain Tumor Detection and Classification,Neurology
+https://openalex.org/T11775,COVID-19 diagnosis using AI,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T13038,Internet of Things and AI,Information Systems
+https://openalex.org/T10688,Image and Signal Denoising Methods,Computer Vision and Pattern Recognition
+https://openalex.org/T11659,Advanced Image Fusion Techniques,Media Technology
+https://openalex.org/T10862,AI in cancer detection,Artificial Intelligence
+https://openalex.org/T12874,Digital Imaging for Blood Diseases,Computer Vision and Pattern Recognition
+https://openalex.org/T10028,Topic Modeling,Artificial Intelligence
+https://openalex.org/T10181,Natural Language Processing Techniques,Artificial Intelligence
+https://openalex.org/T11714,Multimodal Machine Learning Applications,Computer Vision and Pattern Recognition
+https://openalex.org/T14470,Advanced Data Processing Techniques,Control and Systems Engineering
+https://openalex.org/T12676,Machine Learning and ELM,Artificial Intelligence
+https://openalex.org/T12169,Non-Destructive Testing Techniques,Mechanical Engineering
+https://openalex.org/T12580,Vagus Nerve Stimulation Research,Neurology
+https://openalex.org/T10056,Neurotransmitter Receptor Influence on Behavior,Cellular and Molecular Neuroscience
+https://openalex.org/T10581,Neural dynamics and brain function,Cognitive Neuroscience
+https://openalex.org/T11639,Mental Health and Patient Involvement,General Health Professions
+https://openalex.org/T13944,Psychiatric care and mental health services,Clinical Psychology
+https://openalex.org/T12254,Machine Learning in Bioinformatics,Molecular Biology
+https://openalex.org/T12859,Cell Image Analysis Techniques,Biophysics
+https://openalex.org/T10241,Functional Brain Connectivity Studies,Cognitive Neuroscience
+https://openalex.org/T10023,Schizophrenia research and treatment,Psychiatry and Mental health
+https://openalex.org/T12419,Phonocardiography and Auscultation Techniques,Pulmonary and Respiratory Medicine
+https://openalex.org/T10616,Smart Agriculture and AI,Plant Science
+https://openalex.org/T10111,Remote Sensing in Agriculture,Ecology
+https://openalex.org/T12607,Personal Information Management and User Behavior,Information Systems and Management
+https://openalex.org/T11980,Human Mobility and Location-Based Analysis,Transportation
+https://openalex.org/T12238,Green IT and Sustainability,Electrical and Electronic Engineering
+https://openalex.org/T12026,Explainable Artificial Intelligence (XAI),Artificial Intelligence
+https://openalex.org/T11636,Artificial Intelligence in Healthcare and Education,Health Informatics
+https://openalex.org/T10887,Bioinformatics and Genomic Networks,Molecular Biology
+https://openalex.org/T11975,Evolutionary Algorithms and Applications,Artificial Intelligence
+https://openalex.org/T11273,Advanced Graph Neural Networks,Artificial Intelligence
+https://openalex.org/T12848,Psychological Testing and Assessment,Applied Psychology
+https://openalex.org/T11337,Tryptophan and brain disorders,Biological Psychiatry
+https://openalex.org/T10769,BRCA gene mutations in cancer,Genetics
+https://openalex.org/T14393,"Health, Environment, Cognitive Aging","Health, Toxicology and Mutagenesis"
+https://openalex.org/T10845,Advanced Causal Inference Techniques,Statistics and Probability
+https://openalex.org/T13083,Advanced Text Analysis Techniques,Artificial Intelligence
+https://openalex.org/T11206,Model Reduction and Neural Networks,Statistical and Nonlinear Physics
+https://openalex.org/T10466,Meteorological Phenomena and Simulations,Atmospheric Science
+https://openalex.org/T10360,Fluid Dynamics and Turbulent Flows,Computational Mechanics
+https://openalex.org/T10667,Emotion and Mood Recognition,Experimental and Cognitive Psychology
+https://openalex.org/T13777,Cognitive and psychological constructs research,Social Psychology
+https://openalex.org/T10201,Speech Recognition and Synthesis,Artificial Intelligence
+https://openalex.org/T12175,Social Representations and Identity,Social Psychology
+https://openalex.org/T10383,"Language, Discourse, Communication Strategies",Language and Linguistics
+https://openalex.org/T12422,Radiomics and Machine Learning in Medical Imaging,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T10052,Medical Image Segmentation Techniques,Computer Vision and Pattern Recognition
+https://openalex.org/T11235,Statistical Methods in Clinical Trials,Statistics and Probability
+https://openalex.org/T11446,Mobile Health and mHealth Applications,General Health Professions
+https://openalex.org/T11431,Action Observation and Synchronization,Social Psychology
+https://openalex.org/T11334,Psychosomatic Disorders and Their Treatments,Psychiatry and Mental health
+https://openalex.org/T11123,Obsessive-Compulsive Spectrum Disorders,Clinical Psychology
+https://openalex.org/T10106,Autism Spectrum Disorder Research,Cognitive Neuroscience
+https://openalex.org/T10263,Eating Disorders and Behaviors,Clinical Psychology
+https://openalex.org/T11036,Antibiotics Pharmacokinetics and Efficacy,Pharmacology
+https://openalex.org/T11460,Analytical Methods in Pharmaceuticals,Analytical Chemistry
+https://openalex.org/T12308,Mental Health and Psychiatry,Philosophy
+https://openalex.org/T10854,Bipolar Disorder and Treatment,Psychiatry and Mental health
+https://openalex.org/T10036,Advanced Neural Network Applications,Computer Vision and Pattern Recognition
+https://openalex.org/T11992,CCD and CMOS Imaging Sensors,Electrical and Electronic Engineering
+https://openalex.org/T12111,Industrial Vision Systems and Defect Detection,Industrial and Manufacturing Engineering
+https://openalex.org/T11134,Breast Lesions and Carcinomas,Pathology and Forensic Medicine
+https://openalex.org/T10429,EEG and Brain-Computer Interfaces,Cognitive Neuroscience
+https://openalex.org/T10531,Advanced Vision and Imaging,Computer Vision and Pattern Recognition
+https://openalex.org/T13114,Image Processing Techniques and Applications,Media Technology
+https://openalex.org/T11875,Statistics Education and Methodologies,Statistics and Probability
+https://openalex.org/T11516,Visual and Cognitive Learning Processes,Experimental and Cognitive Psychology
+https://openalex.org/T11820,Learning Styles and Cognitive Differences,Developmental and Educational Psychology
+https://openalex.org/T12354,Innovations in Educational Methods,Education
+https://openalex.org/T10731,Educational Games and Gamification,Developmental and Educational Psychology
+https://openalex.org/T13353,Flow Experience in Various Fields,Developmental and Educational Psychology
+https://openalex.org/T11400,Motivation and Self-Concept in Sports,Social Psychology
+https://openalex.org/T10636,Innovative Teaching and Learning Methods,Developmental and Educational Psychology
+https://openalex.org/T10355,Impact of Technology on Adolescents,Sociology and Political Science
+https://openalex.org/T11122,Online Learning and Analytics,Computer Science Applications
+https://openalex.org/T13412,Education and Technology Integration,Education
+https://openalex.org/T10008,Teacher Education and Leadership Studies,Education
+https://openalex.org/T12950,Educational Environments and Student Outcomes,Education
+https://openalex.org/T11197,Digital Games and Media,Sociology and Political Science
+https://openalex.org/T10533,Teaching and Learning Programming,Computer Science Applications
+https://openalex.org/T12128,AI in Service Interactions,Artificial Intelligence
+https://openalex.org/T10162,Online and Blended Learning,Education
+https://openalex.org/T10959,Student Assessment and Feedback,Education
+https://openalex.org/T12500,Reflective Practices in Education,Education
+https://openalex.org/T11499,ICT Impact and Policies,Media Technology
+https://openalex.org/T10674,School Choice and Performance,Education
+https://openalex.org/T13081,Digital Education and Society,Information Systems
+https://openalex.org/T11935,"Literacy, Media, and Education",Literature and Literary Theory
+https://openalex.org/T11300,Global Educational Policies and Reforms,Political Science and International Relations
+https://openalex.org/T14182,Technology-Enhanced Education Studies,Education
+https://openalex.org/T12060,Child Development and Digital Technology,Education
+https://openalex.org/T11370,Mobile Learning in Education,Information Systems
+https://openalex.org/T10557,Social Media and Politics,Communication
+https://openalex.org/T11147,Misinformation and Its Impacts,Sociology and Political Science
+https://openalex.org/T11283,Experimental Learning in Engineering,Media Technology
+https://openalex.org/T13280,Biomedical and Engineering Education,Biomedical Engineering
+https://openalex.org/T11587,Second Language Acquisition and Learning,Developmental and Educational Psychology
+https://openalex.org/T12542,Second Language Learning and Teaching,Literature and Literary Theory
+https://openalex.org/T13913,Blockchain Technology in Education and Learning,Information Systems
+https://openalex.org/T11526,Innovative Teaching Methods,Education
+https://openalex.org/T11238,Simulation-Based Education in Healthcare,Physiology
+https://openalex.org/T12338,Digital literacy in education,Information Systems
+https://openalex.org/T13602,Educational Methods and Media Use,Information Systems
+https://openalex.org/T12522,Mathematics Education and Pedagogy,Applied Mathematics
+https://openalex.org/T10898,Environmental Education and Sustainability,"Management, Monitoring, Policy and Law"
+https://openalex.org/T11835,Sustainability in Higher Education,Education
+https://openalex.org/T11715,Education and Critical Thinking Development,Education
+https://openalex.org/T14274,Education and Vocational Training,Education
+https://openalex.org/T10708,Mindfulness and Compassion Interventions,Clinical Psychology
+https://openalex.org/T10795,Healthcare professionals’ stress and burnout,General Health Professions
+https://openalex.org/T12704,Stress and Burnout Research,Social Psychology
+https://openalex.org/T10168,COVID-19 and Mental Health,Clinical Psychology
+https://openalex.org/T11296,COVID-19 and healthcare impacts,Oncology
+https://openalex.org/T11083,Cardiac Health and Mental Health,Cardiology and Cardiovascular Medicine
+https://openalex.org/T12246,Chronic Disease Management Strategies,Epidemiology
+https://openalex.org/T10006,Job Satisfaction and Organizational Behavior,Organizational Behavior and Human Resource Management
+https://openalex.org/T10448,Memory and Neural Mechanisms,Cognitive Neuroscience
+https://openalex.org/T10652,Racial and Ethnic Identity Research,Sociology and Political Science
+https://openalex.org/T12781,Global Health Care Issues,General Health Professions
+https://openalex.org/T10391,Healthcare Policy and Management,Economics and Econometrics
+https://openalex.org/T11531,Healthcare Systems and Reforms,Finance
+https://openalex.org/T11454,Cultural Differences and Values,Social Psychology
+https://openalex.org/T12284,Emotional Labor in Professions,Sociology and Political Science
+https://openalex.org/T10376,Suicide and Self-Harm Studies,Clinical Psychology
+https://openalex.org/T10235,Health disparities and outcomes,Health
+https://openalex.org/T11959,Employment and Welfare Studies,General Health Professions
+https://openalex.org/T10629,Health Policy Implementation Science,General Health Professions
+https://openalex.org/T11712,Intergenerational Family Dynamics and Caregiving,Sociology and Political Science
+https://openalex.org/T10115,Corporate Social Responsibility Reporting,Strategy and Management
+https://openalex.org/T11631,"Retirement, Disability, and Employment",Demography
+https://openalex.org/T14313,Health and Well-being Studies,Clinical Psychology
+https://openalex.org/T10186,Nursing education and management,Research and Theory
+https://openalex.org/T10508,Patient Safety and Medication Errors,Emergency Medical Services
+https://openalex.org/T12947,"Health, psychology, and well-being",General Health Professions
+https://openalex.org/T14309,Employee Performance and Management,Human Factors and Ergonomics
+https://openalex.org/T12843,Human Resource and Talent Management,Organizational Behavior and Human Resource Management
+https://openalex.org/T12980,Family Caregiving in Mental Illness,Clinical Psychology
+https://openalex.org/T11647,Workplace Violence and Bullying,Sociology and Political Science
+https://openalex.org/T10154,Customer Service Quality and Loyalty,Organizational Behavior and Human Resource Management
+https://openalex.org/T11590,Primary Care and Health Outcomes,General Health Professions
+https://openalex.org/T10009,Dementia and Cognitive Impairment Research,Psychiatry and Mental health
+https://openalex.org/T10793,Diabetes Management and Education,"Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T12258,"Perfectionism, Procrastination, Anxiety Studies",Clinical Psychology
+https://openalex.org/T11779,Higher Education and Employability,Education
+https://openalex.org/T13585,Technostress in Professional Settings,Social Psychology
+https://openalex.org/T12376,Corporate Management and Leadership,Organizational Behavior and Human Resource Management
+https://openalex.org/T11373,Sleep and Work-Related Fatigue,Experimental and Cognitive Psychology
+https://openalex.org/T12174,Hospital Admissions and Outcomes,Emergency Medicine
+https://openalex.org/T10722,Work-Family Balance Challenges,Sociology and Political Science
+https://openalex.org/T14413,Advanced Technologies in Various Fields,Artificial Intelligence
+https://openalex.org/T11497,Interprofessional Education and Collaboration,General Health Professions
+https://openalex.org/T10178,Cancer survivorship and care,Oncology
+https://openalex.org/T13123,Advances in Oncology and Radiotherapy,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T10762,"Migration, Health and Trauma",Clinical Psychology
+https://openalex.org/T11990,Global Health Workforce Issues,Emergency Medical Services
+https://openalex.org/T10809,Occupational Health and Safety Research,Radiological and Ultrasound Technology
+https://openalex.org/T12339,Medical Malpractice and Liability Issues,Pharmacy
+https://openalex.org/T12753,"Psychology, Coaching, and Therapy",Social Psychology
+https://openalex.org/T12864,Psychoanalysis and Social Critique,Cultural Studies
+https://openalex.org/T14118,Social and Demographic Issues in Germany,General Health Professions
+https://openalex.org/T14389,"Innovation, Technology, and Society",Sociology and Political Science
+https://openalex.org/T12993,Psychology of Development and Education,Developmental and Educational Psychology
+https://openalex.org/T13652,Education and Social Development in Ukraine,Education
+https://openalex.org/T11761,Resilience and Mental Health,Clinical Psychology
+https://openalex.org/T11132,Psychoanalysis and Psychopathology Research,Clinical Psychology
+https://openalex.org/T14421,Educational Philosophies and Pedagogies,Education
+https://openalex.org/T14208,"Death, Funerary Practices, and Mourning",Anthropology
+https://openalex.org/T10826,Behavioral and Psychological Studies,Developmental and Educational Psychology
+https://openalex.org/T10467,Psychometric Methodologies and Testing,Management Science and Operations Research
+https://openalex.org/T10283,Hearing Loss and Rehabilitation,Cognitive Neuroscience
+https://openalex.org/T10525,Human-Automation Interaction and Safety,Social Psychology
+https://openalex.org/T10475,Psychological Well-being and Life Satisfaction,Social Psychology
+https://openalex.org/T10010,"Obesity, Physical Activity, Diet","Public Health, Environmental and Occupational Health"
+https://openalex.org/T13393,Child Nutrition and Feeding Issues,Psychiatry and Mental health
+https://openalex.org/T11542,Behavioral Health and Interventions,Applied Psychology
+https://openalex.org/T10786,Maternal Mental Health During Pregnancy and Postpartum,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T10254,Innovations in Medical Education,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T12873,"Nutrition, Health and Food Behavior",Nutrition and Dietetics
+https://openalex.org/T12480,Health and Wellbeing Research,General Health Professions
+https://openalex.org/T12485,"Optimism, Hope, and Well-being",Applied Psychology
+https://openalex.org/T12602,Medical Education and Admissions,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11999,Empathy and Medical Education,Psychiatry and Mental health
+https://openalex.org/T10352,Physical Activity and Health,Physiology
+https://openalex.org/T13861,Health and Lifestyle Studies,General Health Professions
+https://openalex.org/T10529,Stress Responses and Cortisol,Behavioral Neuroscience
+https://openalex.org/T11368,Long-Term Effects of COVID-19,Neurology
+https://openalex.org/T13536,Psychological and Temporal Perspectives Research,Experimental and Cognitive Psychology
+https://openalex.org/T10745,Heart Rate Variability and Autonomic Control,Cardiology and Cardiovascular Medicine
+https://openalex.org/T10498,Migraine and Headache Studies,Psychiatry and Mental health
+https://openalex.org/T13386,Educational Methods and Teacher Development,Information Systems
+https://openalex.org/T10866,Nutritional Studies and Diet,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11711,COVID-19 Pandemic Impacts,Economics and Econometrics
+https://openalex.org/T13542,"Grit, Self-Efficacy, and Motivation",Social Psychology
+https://openalex.org/T11925,Culinary Culture and Tourism,Food Science
+https://openalex.org/T11536,Consumer Retail Behavior Studies,Marketing
+https://openalex.org/T12066,Obesity and Health Practices,Pharmacy
+https://openalex.org/T10569,Bariatric Surgery and Outcomes,Surgery
+https://openalex.org/T11832,Doctoral Education Challenges and Solutions,General Health Professions
+https://openalex.org/T11227,Diabetic Foot Ulcer Assessment and Management,"Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T11585,Exercise and Physiological Responses,Rehabilitation
+https://openalex.org/T11097,Cerebral Palsy and Movement Disorders,Psychiatry and Mental health
+https://openalex.org/T10510,Stroke Rehabilitation and Recovery,Rehabilitation
+https://openalex.org/T11274,Botulinum Toxin and Related Neurological Disorders,Neurology
+https://openalex.org/T11632,Family and Disability Support Research,Clinical Psychology
+https://openalex.org/T11060,Infant Development and Preterm Care,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T10726,Career Development and Diversity,Safety Research
+https://openalex.org/T11433,Emotional Intelligence and Performance,Social Psychology
+https://openalex.org/T11141,Childhood Cancer Survivors' Quality of Life,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T13574,Family Support in Illness,Sociology and Political Science
+https://openalex.org/T13979,Communication and COVID-19 Impact,Communication
+https://openalex.org/T13112,Nutrition and Health Studies,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T13883,Child and Adolescent Health,General Health Professions
+https://openalex.org/T12608,Spatial Neglect and Hemispheric Dysfunction,Cognitive Neuroscience
+https://openalex.org/T10084,Musculoskeletal pain and rehabilitation,Pharmacology
+https://openalex.org/T12979,Cardiovascular Disease and Adiposity,Cardiology and Cardiovascular Medicine
+https://openalex.org/T12663,Body Image and Dysmorphia Studies,Clinical Psychology
+https://openalex.org/T12267,Diet and metabolism studies,Physiology
+https://openalex.org/T13169,Consumer Perception and Purchasing Behavior,Marketing
+https://openalex.org/T13565,Education and Learning Interventions,Information Systems
+https://openalex.org/T12244,Healthcare Education and Workforce Issues,Leadership and Management
+https://openalex.org/T10137,Multiple Sclerosis Research Studies,Pathology and Forensic Medicine
+https://openalex.org/T13214,Powdery Mildew Fungal Diseases,Plant Science
+https://openalex.org/T10296,Vector-borne infectious diseases,Parasitology
+https://openalex.org/T11871,Advanced Statistical Methods and Models,Statistics and Probability
+https://openalex.org/T12114,Sensory Analysis and Statistical Methods,Food Science
+https://openalex.org/T10677,Attachment and Relationship Dynamics,Social Psychology
+https://openalex.org/T10547,"Education, Achievement, and Giftedness",Experimental and Cognitive Psychology
+https://openalex.org/T12430,Academic and Historical Perspectives in Psychology,General Psychology
+https://openalex.org/T10907,International Student and Expatriate Challenges,Communication
+https://openalex.org/T10589,Early Childhood Education and Development,Education
+https://openalex.org/T11676,Parental Involvement in Education,Education
+https://openalex.org/T13141,Statistical Methods and Applications,Statistics and Probability
+https://openalex.org/T12417,Morphological variations and asymmetry,Geometry and Topology
+https://openalex.org/T10349,Migration and Labor Dynamics,Sociology and Political Science
+https://openalex.org/T12714,Youth Education and Societal Dynamics,Sociology and Political Science
+https://openalex.org/T10164,Quality and Supply Management,Management Information Systems
+https://openalex.org/T11994,Human Resource Development and Performance Evaluation,Applied Psychology
+https://openalex.org/T10797,Accounting and Organizational Management,Management Information Systems
+https://openalex.org/T13748,Advanced Statistical Modeling Techniques,Computer Networks and Communications
+https://openalex.org/T10068,Technology Adoption and User Behaviour,Information Systems and Management
+https://openalex.org/T10426,Child Abuse and Trauma,Clinical Psychology
+https://openalex.org/T11380,Child Welfare and Adoption,Safety Research
+https://openalex.org/T10485,"Bullying, Victimization, and Aggression",Social Psychology
+https://openalex.org/T11998,Youth Development and Social Support,Safety Research
+https://openalex.org/T10628,China's Socioeconomic Reforms and Governance,Political Science and International Relations
+https://openalex.org/T12520,Psychology of Moral and Emotional Judgment,Cognitive Neuroscience
+https://openalex.org/T12728,Demographic Trends and Gender Preferences,Gender Studies
+https://openalex.org/T13305,Teacher Professional Development and Motivation,Education
+https://openalex.org/T10585,Family Dynamics and Relationships,Demography
+https://openalex.org/T10443,Social Policy and Reform Studies,Political Science and International Relations
+https://openalex.org/T12593,Communication in Education and Healthcare,Social Psychology
+https://openalex.org/T10656,Child and Animal Learning Development,Developmental and Educational Psychology
+https://openalex.org/T11577,Cognitive Abilities and Testing,Experimental and Cognitive Psychology
+https://openalex.org/T13521,Psychosocial Factors Impacting Youth,Sociology and Political Science
+https://openalex.org/T12313,Emotions and Moral Behavior,Social Psychology
+https://openalex.org/T13272,Psychological Treatments and Assessments,Clinical Psychology
+https://openalex.org/T14335,Educational Robotics and Engineering,Artificial Intelligence
+https://openalex.org/T12811,"Aging, Health, and Disability","Public Health, Environmental and Occupational Health"
+https://openalex.org/T13056,Various Academic Research Studies,Education
+https://openalex.org/T14434,Historical and Modern Theater Studies,Clinical Psychology
+https://openalex.org/T12977,Spanish Literature and Culture Studies,Literature and Literary Theory
+https://openalex.org/T13330,"Theater, Performance, and Music History",Music
+https://openalex.org/T10648,Virtual Reality Applications and Impacts,Human-Computer Interaction
+https://openalex.org/T10270,Blockchain Technology Applications and Security,Information Systems
+https://openalex.org/T11800,User Authentication and Security Systems,Information Systems
+https://openalex.org/T10388,Advanced Steganography and Watermarking Techniques,Computer Vision and Pattern Recognition
+https://openalex.org/T10883,Ethics and Social Impacts of AI,Safety Research
+https://openalex.org/T12439,Dental Research and COVID-19,General Dentistry
+https://openalex.org/T10537,Attention Deficit Hyperactivity Disorder,Psychiatry and Mental health
+https://openalex.org/T10582,Ethics in Clinical Research,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T13417,Biomedical Ethics and Regulation,Physiology
+https://openalex.org/T11953,"Neuroethics, Human Enhancement, Biomedical Innovations",Cognitive Neuroscience
+https://openalex.org/T11995,"FinTech, Crowdfunding, Digital Finance",Management Information Systems
+https://openalex.org/T11903,Private Equity and Venture Capital,Accounting
+https://openalex.org/T11251,Meningioma and schwannoma management,Epidemiology
+https://openalex.org/T11402,Vascular Malformations Diagnosis and Treatment,Neurology
+https://openalex.org/T10706,Traumatic Brain Injury and Neurovascular Disturbances,Neurology
+https://openalex.org/T13978,Foreign Language Teaching Methods,Education
+https://openalex.org/T13629,Text Readability and Simplification,Artificial Intelligence
+https://openalex.org/T11094,Face Recognition and Perception,Cognitive Neuroscience
+https://openalex.org/T10918,Memory Processes and Influences,Cognitive Neuroscience
+https://openalex.org/T11304,Advanced Neuroimaging Techniques and Applications,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T10378,Advanced MRI Techniques and Applications,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T11983,"Identity, Memory, and Therapy",Developmental and Educational Psychology
+https://openalex.org/T10042,Neural and Behavioral Psychology Studies,Cognitive Neuroscience
+https://openalex.org/T11541,Neuroendocrine regulation and behavior,Social Psychology
+https://openalex.org/T14394,Cognitive Science and Education Research,Cognitive Neuroscience
+https://openalex.org/T12032,Multisensory perception and integration,Experimental and Cognitive Psychology
+https://openalex.org/T10427,Visual perception and processing mechanisms,Cognitive Neuroscience
+https://openalex.org/T12496,Color perception and design,Social Psychology
+https://openalex.org/T14381,"Psychiatry, Mental Health, Neuroscience",Artificial Intelligence
+https://openalex.org/T11883,Embodied and Extended Cognition,Cognitive Neuroscience
+https://openalex.org/T13447,Educational and Psychological Assessments,Developmental and Educational Psychology
+https://openalex.org/T13106,"Neuroscience, Education and Cognitive Function",Cognitive Neuroscience
+https://openalex.org/T12621,Hemispheric Asymmetry in Neuroscience,Cognitive Neuroscience
+https://openalex.org/T10077,Neuroscience and Neuropharmacology Research,Cellular and Molecular Neuroscience
+https://openalex.org/T10465,Neurobiology of Language and Bilingualism,Cognitive Neuroscience
+https://openalex.org/T10103,Reading and Literacy Development,Developmental and Educational Psychology
+https://openalex.org/T11707,Gaze Tracking and Assistive Technology,Human-Computer Interaction
+https://openalex.org/T10971,Olfactory and Sensory Function Studies,Sensory Systems
+https://openalex.org/T11667,Advanced Chemical Sensor Technologies,Biomedical Engineering
+https://openalex.org/T11692,Noise Effects and Management,Speech and Hearing
+https://openalex.org/T10788,Neuroscience and Music Perception,Cognitive Neuroscience
+https://openalex.org/T10664,Sentiment Analysis and Opinion Mining,Artificial Intelligence
+https://openalex.org/T10403,Phonetics and Phonology Research,Experimental and Cognitive Psychology
+https://openalex.org/T10614,Transcranial Magnetic Stimulation Studies,Neurology
+https://openalex.org/T11345,Cognitive and developmental aspects of mathematical skills,Statistics and Probability
+https://openalex.org/T12214,Media Influence and Health,Literature and Literary Theory
+https://openalex.org/T11488,Climate Change Communication and Perception,Sociology and Political Science
+https://openalex.org/T12268,Deception detection and forensic psychology,Social Psychology
+https://openalex.org/T10094,Epilepsy research and treatment,Psychiatry and Mental health
+https://openalex.org/T11859,Educator Training and Historical Pedagogy,Sociology and Political Science
+https://openalex.org/T11079,Creativity in Education and Neuroscience,Experimental and Cognitive Psychology
+https://openalex.org/T11768,Music Therapy and Health,Social Psychology
+https://openalex.org/T11592,Phenomenology and Existential Philosophy,Experimental and Cognitive Psychology
+https://openalex.org/T14059,"Nietzsche, Schopenhauer, and Hegel",Philosophy
+https://openalex.org/T14092,"Ethics, Aesthetics, and Art",Philosophy
+https://openalex.org/T10242,Posttraumatic Stress Disorder Research,Clinical Psychology
+https://openalex.org/T12353,Lexicography and Language Studies,Language and Linguistics
+https://openalex.org/T12380,Authorship Attribution and Profiling,Artificial Intelligence
+https://openalex.org/T12119,Linguistics and Discourse Analysis,Philosophy
+https://openalex.org/T10021,EFL/ESL Teaching and Learning,Language and Linguistics
+https://openalex.org/T13310,Subtitles and Audiovisual Media,Language and Linguistics
+https://openalex.org/T11640,Linguistic Variation and Morphology,Linguistics and Language
+https://openalex.org/T10366,Discourse Analysis in Language Studies,Literature and Literary Theory
+https://openalex.org/T10759,Translation Studies and Practices,Language and Linguistics
+https://openalex.org/T10260,Software Engineering Research,Information Systems
+https://openalex.org/T13959,"Swearing, Euphemism, Multilingualism",Communication
+https://openalex.org/T12341,Spanish Linguistics and Language Studies,Language and Linguistics
+https://openalex.org/T10265,Multilingual Education and Policy,Linguistics and Language
+https://openalex.org/T11744,Health Sciences Research and Education,General Health Professions
+https://openalex.org/T12010,Evaluation and Performance Assessment,Management Science and Operations Research
+https://openalex.org/T13117,Health Education and Validation,Education
+https://openalex.org/T13709,Education in Diverse Contexts,Education
+https://openalex.org/T14081,Linguistic Education and Pedagogy,Language and Linguistics
+https://openalex.org/T12373,Linguistic research and analysis,Language and Linguistics
+https://openalex.org/T12151,Interpreting and Communication in Healthcare,General Health Professions
+https://openalex.org/T13632,Marriage and Sexual Relationships,Sociology and Political Science
+https://openalex.org/T10380,Intimate Partner and Family Violence,Health
+https://openalex.org/T10509,"Religion, Spirituality, and Psychology",Health
+https://openalex.org/T11544,"Gender, Labor, and Family Dynamics",Gender Studies
+https://openalex.org/T14040,Problem Solving Skills Development,Speech and Hearing
+https://openalex.org/T14295,Families in Therapy and Culture,Social Psychology
+https://openalex.org/T14348,Marriage and Family Dynamics,Sociology and Political Science
+https://openalex.org/T12556,Educational Methods and Analysis,Education
+https://openalex.org/T12531,Values and Moral Education,Education
+https://openalex.org/T12164,Education Practices and Challenges,Philosophy
+https://openalex.org/T14243,Creative Drama in Education,Visual Arts and Performing Arts
+https://openalex.org/T10064,Complex Network Analysis Techniques,Statistical and Nonlinear Physics
+https://openalex.org/T10799,Data Visualization and Analytics,Computer Vision and Pattern Recognition
+https://openalex.org/T10979,Breastfeeding Practices and Influences,Epidemiology
+https://openalex.org/T10621,Gene Regulatory Network Analysis,Molecular Biology
+https://openalex.org/T12054,Menstrual Health and Disorders,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T13289,Infant Health and Development,Pharmacy
+https://openalex.org/T11987,COVID-19 Impact on Reproduction,Obstetrics and Gynecology
+https://openalex.org/T11388,"Grief, Bereavement, and Mental Health",Clinical Psychology
+https://openalex.org/T10453,Maternal and Perinatal Health Interventions,Obstetrics and Gynecology
+https://openalex.org/T11818,Nicotinic Acetylcholine Receptors Study,Molecular Biology
+https://openalex.org/T13605,"Homicide, Infanticide, and Child Abuse",Sociology and Political Science
+https://openalex.org/T10316,Sleep and related disorders,Experimental and Cognitive Psychology
+https://openalex.org/T11456,Neuroscience of respiration and sleep,Endocrine and Autonomic Systems
+https://openalex.org/T11633,Prenatal Substance Exposure Effects,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T10300,Congenital Heart Disease Studies,Epidemiology
+https://openalex.org/T12860,Family and Patient Care in Intensive Care Units,Radiological and Ultrasound Technology
+https://openalex.org/T14514,Medical Research and Practices,Medical Terminology
+https://openalex.org/T12574,Clinical Reasoning and Diagnostic Skills,Family Practice
+https://openalex.org/T14090,Health and Conflict Studies,General Health Professions
+https://openalex.org/T14406,Multidisciplinary Science and Engineering Research,"Statistics, Probability and Uncertainty"
+https://openalex.org/T11443,Advanced Statistical Process Monitoring,"Statistics, Probability and Uncertainty"
+https://openalex.org/T13063,Education and experiences of immigrants and refugees,Education
+https://openalex.org/T11118,Evolutionary Psychology and Human Behavior,Experimental and Cognitive Psychology
+https://openalex.org/T11040,Personality Traits and Psychology,Clinical Psychology
+https://openalex.org/T10416,Traumatic Brain Injury Research,Epidemiology
+https://openalex.org/T10692,Urban Green Space and Health,"Health, Toxicology and Mutagenesis"
+https://openalex.org/T10994,"Terrorism, Counterterrorism, and Political Violence",Sociology and Political Science
+https://openalex.org/T11282,Fibromyalgia and Chronic Fatigue Syndrome Research,Psychiatry and Mental health
+https://openalex.org/T12684,Stuttering Research and Treatment,Clinical Psychology
+https://openalex.org/T10645,Cardiac Arrest and Resuscitation,Emergency Medicine
+https://openalex.org/T11719,Data Quality and Management,Management Science and Operations Research
+https://openalex.org/T13060,Adventure Sports and Sensation Seeking,Social Psychology
+https://openalex.org/T12997,Outdoor and Experiential Education,Social Psychology
+https://openalex.org/T11793,"Recreation, Leisure, Wilderness Management",Social Psychology
+https://openalex.org/T11678,Healthcare Decision-Making and Restraints,Clinical Psychology
+https://openalex.org/T10867,Intensive Care Unit Cognitive Disorders,Critical Care and Intensive Care Medicine
+https://openalex.org/T14085,Student Stress and Coping,Developmental and Educational Psychology
+https://openalex.org/T14476,Mental Health and Well-being,Sociology and Political Science
+https://openalex.org/T13348,Pancasila Values in Education,Education
+https://openalex.org/T13091,Human Health and Disease,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T10145,Consumer Behavior in Brand Consumption and Identification,Marketing
+https://openalex.org/T10489,Regulation of Appetite and Obesity,Endocrine and Autonomic Systems
+https://openalex.org/T11584,Biochemical Analysis and Sensing Techniques,Nutrition and Dietetics
+https://openalex.org/T12745,Dietary Effects on Health,Physiology
+https://openalex.org/T12539,Pharmacology and Obesity Treatment,Pharmacology
+https://openalex.org/T11795,Humor Studies and Applications,Social Psychology
+https://openalex.org/T12035,Pain Management and Placebo Effect,Cognitive Neuroscience
+https://openalex.org/T11457,Adipose Tissue and Metabolism,Physiology
+https://openalex.org/T13219,Mind wandering and attention,Cognitive Neuroscience
+https://openalex.org/T13984,"Nutrition, Genetics, and Disease",Genetics
+https://openalex.org/T11674,Sports Analytics and Performance,Economics and Econometrics
+https://openalex.org/T10803,Innovative Human-Technology Interaction,Human-Computer Interaction
+https://openalex.org/T10261,Genetic Associations and Epidemiology,Genetics
+https://openalex.org/T12020,Enhanced Recovery After Surgery,Surgery
+https://openalex.org/T11888,Gender Roles and Identity Studies,Gender Studies
+https://openalex.org/T12802,Competency Development and Evaluation,Social Psychology
+https://openalex.org/T13844,Higher Education Learning Practices,Education
+https://openalex.org/T14236,Educational Tools and Methods,Safety Research
+https://openalex.org/T13701,Psycholinguistics and Behavioral Studies,Education
+https://openalex.org/T13658,Education and Professional Development,Education
+https://openalex.org/T14423,Military Technology and Strategies,Aerospace Engineering
+https://openalex.org/T13154,Legal and Regulatory Analysis,Transportation
+https://openalex.org/T14235,"Linguistic, Cultural, and Literary Studies",Sociology and Political Science
+https://openalex.org/T14512,Technology and Human Factors in Education and Health,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T14519,Innovations in Education and Learning Technologies,Information Systems
+https://openalex.org/T12196,Community Health and Development,General Health Professions
+https://openalex.org/T12408,Educational Innovations and Challenges,Information Systems
+https://openalex.org/T10596,Child Nutrition and Water Access,Nutrition and Dietetics
+https://openalex.org/T11135,Virology and Viral Diseases,Epidemiology
+https://openalex.org/T12786,Innovation and Socioeconomic Development,Business and International Management
+https://openalex.org/T10209,Global Maternal and Child Health,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T13131,Collaborative Teaching and Inclusion,Education
+https://openalex.org/T11506,Children's Rights and Participation,Sociology and Political Science
+https://openalex.org/T12948,Inclusion and Disability in Education and Sport,Sociology and Political Science
+https://openalex.org/T11514,Disability Education and Employment,Safety Research
+https://openalex.org/T11003,Disability Rights and Representation,Safety Research
+https://openalex.org/T13532,Education Systems and Policy,Education
+https://openalex.org/T13987,Child Development and Education,Education
+https://openalex.org/T12245,"Counseling, Therapy, and Family Dynamics",Clinical Psychology
+https://openalex.org/T11466,Innovative Education and Learning Practices,Human Factors and Ergonomics
+https://openalex.org/T10549,Neonatal Respiratory Health Research,Pulmonary and Respiratory Medicine
+https://openalex.org/T11556,"Poverty, Education, and Child Welfare",Safety Research
+https://openalex.org/T10730,Language Development and Disorders,Developmental and Educational Psychology
+https://openalex.org/T11184,Neonatal and fetal brain pathology,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T12998,Education and Islamic Studies,Education
+https://openalex.org/T13228,Socioeconomic Development in Asia,Sociology and Political Science
+https://openalex.org/T13374,Hematological disorders and diagnostics,Emergency Medicine
+https://openalex.org/T13888,Social Policies and Family,Sociology and Political Science
+https://openalex.org/T11464,Homelessness and Social Issues,General Health Professions
+https://openalex.org/T12368,Grey System Theory Applications,Management Science and Operations Research
+https://openalex.org/T12135,Fuzzy Systems and Optimization,Statistics and Probability
+https://openalex.org/T10050,Multi-Criteria Decision Making,Management Science and Operations Research
+https://openalex.org/T11902,Intelligent Tutoring Systems and Adaptive Learning,Artificial Intelligence
+https://openalex.org/T10778,Philosophy and History of Science,History and Philosophy of Science
+https://openalex.org/T13297,History and advancements in chemistry,Physical and Theoretical Chemistry
+https://openalex.org/T12945,Quality Function Deployment in Product Design,Management of Technology and Innovation
+https://openalex.org/T10565,"Psychopathy, Forensic Psychiatry, Sexual Offending",Clinical Psychology
+https://openalex.org/T10694,Menopause: Health Impacts and Treatments,"Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T10318,Criminal Justice and Corrections Analysis,Sociology and Political Science
+https://openalex.org/T10968,Statistical Distribution Estimation and Applications,Statistics and Probability
+https://openalex.org/T10574,Crime Patterns and Interventions,Sociology and Political Science
+https://openalex.org/T11295,Counseling Practices and Supervision,Social Psychology
+https://openalex.org/T12194,Cultural Competency in Health Care,Sociology and Political Science
+https://openalex.org/T10043,Substance Abuse Treatment and Outcomes,Epidemiology
+https://openalex.org/T11860,"HIV, Drug Use, Sexual Risk",Epidemiology
+https://openalex.org/T13207,Youth Substance Use and School Attendance,Education
+https://openalex.org/T10327,Adolescent Sexual and Reproductive Health,General Health Professions
+https://openalex.org/T12474,Education Discipline and Inequality,Education
+https://openalex.org/T10282,Financial Risk and Volatility Modeling,Finance
+https://openalex.org/T11384,Critical Race Theory in Education,Sociology and Political Science
+https://openalex.org/T13076,"Torture, Ethics, and Law",Sociology and Political Science
+https://openalex.org/T12241,Children's Physical and Motor Development,Developmental and Educational Psychology
+https://openalex.org/T13795,"Language, Communication, and Linguistic Studies",Communication
+https://openalex.org/T11246,Sports injuries and prevention,Orthopedics and Sports Medicine
+https://openalex.org/T10813,Sport Psychology and Performance,Developmental and Educational Psychology
+https://openalex.org/T12443,Delphi Technique in Research,Sociology and Political Science
+https://openalex.org/T13309,Reliability and Agreement in Measurement,"Statistics, Probability and Uncertainty"
+https://openalex.org/T14374,Statistical Methods in Epidemiology,Statistics and Probability
+https://openalex.org/T14333,Dermatoglyphics and Human Traits,Genetics
+https://openalex.org/T13936,Physical Education and Gymnastics,Education
+https://openalex.org/T11718,Physical Education and Pedagogy,"Physical Therapy, Sports Therapy and Rehabilitation"
+https://openalex.org/T10442,Knee injuries and reconstruction techniques,Surgery
+https://openalex.org/T11018,Lower Extremity Biomechanics and Pathologies,Biomedical Engineering
+https://openalex.org/T10455,Foot and Ankle Surgery,Orthopedics and Sports Medicine
+https://openalex.org/T13323,Spinal Hematomas and Complications,Surgery
+https://openalex.org/T10381,Ophthalmology and Visual Impairment Studies,Epidemiology
+https://openalex.org/T10914,Tactile and Sensory Interactions,Cognitive Neuroscience
+https://openalex.org/T12207,Assistive Technology in Communication and Mobility,Occupational Therapy
+https://openalex.org/T12138,Occupational Health and Performance,Occupational Therapy
+https://openalex.org/T10157,Sports Performance and Training,Orthopedics and Sports Medicine
+https://openalex.org/T10280,Shoulder Injury and Treatment,Surgery
+https://openalex.org/T11922,Cardiovascular Effects of Exercise,Cardiology and Cardiovascular Medicine
+https://openalex.org/T11824,Injury Epidemiology and Prevention,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11427,Elbow and Forearm Trauma Treatment,Rehabilitation
+https://openalex.org/T12677,Sports Dynamics and Biomechanics,Biomedical Engineering
+https://openalex.org/T10562,Total Knee Arthroplasty Outcomes,Surgery
+https://openalex.org/T10784,Muscle activation and electromyography studies,Biomedical Engineering
+https://openalex.org/T10114,"Balance, Gait, and Falls Prevention","Physical Therapy, Sports Therapy and Rehabilitation"
+https://openalex.org/T10630,Orthopedic Surgery and Rehabilitation,Surgery
+https://openalex.org/T10925,Spinal Cord Injury Research,Pathology and Forensic Medicine
+https://openalex.org/T14034,Musicians’ Health and Performance,Rehabilitation
+https://openalex.org/T11209,Cardiovascular and exercise physiology,Complementary and alternative medicine
+https://openalex.org/T13354,Genetics and Physical Performance,Genetics
+https://openalex.org/T12411,Shoulder and Clavicle Injuries,Epidemiology
+https://openalex.org/T12459,Nerve Injury and Rehabilitation,Surgery
+https://openalex.org/T10928,Probabilistic and Robust Engineering Design,"Statistics, Probability and Uncertainty"
+https://openalex.org/T10780,Reliability and Maintenance Optimization,"Safety, Risk, Reliability and Quality"
+https://openalex.org/T13189,Physical Education and Training Studies,"Physical Therapy, Sports Therapy and Rehabilitation"
+https://openalex.org/T12051,Diversity and Impact of Dance,Experimental and Cognitive Psychology
+https://openalex.org/T13176,Winter Sports Injuries and Performance,Pulmonary and Respiratory Medicine
+https://openalex.org/T10982,Motor Control and Adaptation,Cognitive Neuroscience
+https://openalex.org/T13752,Mechanics and Biomechanics Studies,Biomedical Engineering
+https://openalex.org/T12712,Myofascial pain diagnosis and treatment,Cell Biology
+https://openalex.org/T12994,Infrared Thermography in Medicine,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T12006,Ergonomics and Musculoskeletal Disorders,Social Psychology
+https://openalex.org/T14277,Social Skills and Education,Education
+https://openalex.org/T11425,Diverse Music Education Insights,Music
+https://openalex.org/T12179,Art Education and Development,Visual Arts and Performing Arts
+https://openalex.org/T14199,Historical and Scientific Studies,Pathology and Forensic Medicine
+https://openalex.org/T12823,Adolescent and Pediatric Healthcare,Speech and Hearing
+https://openalex.org/T11810,Complex Systems and Decision Making,Management Science and Operations Research
+https://openalex.org/T12953,Critical Realism in Sociology,Sociology and Political Science
+https://openalex.org/T12592,Opinion Dynamics and Social Influence,Statistical and Nonlinear Physics
+https://openalex.org/T12892,Social Power and Status Dynamics,Sociology and Political Science
+https://openalex.org/T10410,COVID-19 epidemiological studies,Modeling and Simulation
+https://openalex.org/T10843,Diversity and Career in Medicine,Gender Studies
+https://openalex.org/T13252,Sex and Gender in Healthcare,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11047,Gender Diversity and Inequality,Gender Studies
+https://openalex.org/T11756,Mentoring and Academic Development,Social Psychology
+https://openalex.org/T12521,Death Anxiety and Social Exclusion,Social Psychology
+https://openalex.org/T14207,Higher Education Practises and Engagement,Education
+https://openalex.org/T10267,Higher Education Research Studies,Education
+https://openalex.org/T10546,Higher Education Governance and Development,Political Science and International Relations
+https://openalex.org/T12978,Innovative Teaching Methodologies in Social Sciences,Education
+https://openalex.org/T11540,"Gender, Feminism, and Media",Gender Studies
+https://openalex.org/T11982,Rhetoric and Communication Studies,Philosophy
+https://openalex.org/T11028,Social Work Education and Practice,Public Administration
+https://openalex.org/T14484,Technology and Data Analysis,Information Systems
+https://openalex.org/T14249,Water Quality Monitoring and Analysis,Waste Management and Disposal
+https://openalex.org/T14283,Diverse Academic Research Areas,Education
+https://openalex.org/T14516,English Language Learning and Teaching,Information Systems
+https://openalex.org/T11148,"Language, Metaphor, and Cognition",Experimental and Cognitive Psychology
+https://openalex.org/T12031,Speech and dialogue systems,Artificial Intelligence
+https://openalex.org/T13156,Historical Linguistics and Language Studies,Language and Linguistics
+https://openalex.org/T11248,Advanced Power Amplifier Design,Electrical and Electronic Engineering
+https://openalex.org/T12633,Legal case studies and regulations,Political Science and International Relations
+https://openalex.org/T13765,Social Science and Policy Research,General Social Sciences
+https://openalex.org/T12982,Legal principles and applications,Law
+https://openalex.org/T13143,Child Therapy and Development,Clinical Psychology
+https://openalex.org/T11114,Service and Product Innovation,Marketing
+https://openalex.org/T13927,Cyberloafing and Workplace Behavior,Demography
+https://openalex.org/T13582,"Stalking, Cyberstalking, and Harassment",Sociology and Political Science
+https://openalex.org/T13014,Peace and Human Rights Education,Sociology and Political Science
+https://openalex.org/T11058,Ethics in Business and Education,Information Systems and Management
+https://openalex.org/T14227,Educational Practices and Challenges,Education
+https://openalex.org/T14265,Social and Behavioral Studies,Health
+https://openalex.org/T13747,Sociopolitical Dynamics in Russia,Sociology and Political Science
+https://openalex.org/T14159,Discourse Analysis and Cultural Communication,Cultural Studies
+https://openalex.org/T14375,"Cultural, Linguistic, Economic Studies",General Social Sciences
+https://openalex.org/T14518,American Sports and Literature,History
+https://openalex.org/T14190,Military history and social perspectives,Cultural Studies
+https://openalex.org/T13333,American Political and Social Dynamics,History
+https://openalex.org/T14028,Healthcare and Venom Research,Pharmacology
+https://openalex.org/T10037,Physics of Superconductivity and Magnetism,Condensed Matter Physics
+https://openalex.org/T10133,Media Studies and Communication,Communication
+https://openalex.org/T11198,Japanese History and Culture,Cultural Studies
+https://openalex.org/T11670,Pressure Ulcer Prevention and Management,Occupational Therapy
+https://openalex.org/T11196,Non-Invasive Vital Sign Monitoring,Biomedical Engineering
+https://openalex.org/T14301,Educational methodologies and cognitive development,Developmental and Educational Psychology
+https://openalex.org/T14104,Developmental and Educational Neuropsychology,Neuropsychology and Physiological Psychology
+https://openalex.org/T10437,Educational theories and practices,Education
+https://openalex.org/T12265,Gun Ownership and Violence Research,Health
+https://openalex.org/T11635,Poisoning and overdose treatments,Emergency Medicine
+https://openalex.org/T10576,Opioid Use Disorder Treatment,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11921,Electroconvulsive Therapy Studies,Psychiatry and Mental health
+https://openalex.org/T11095,Emergency and Acute Care Studies,Emergency Medicine
+https://openalex.org/T12315,Older Adults Driving Studies,"Physical Therapy, Sports Therapy and Rehabilitation"
+https://openalex.org/T12805,Cognitive Science and Mapping,Artificial Intelligence
+https://openalex.org/T10315,Decision-Making and Behavioral Economics,General Decision Sciences
+https://openalex.org/T10709,Social Robot Interaction and HRI,Social Psychology
+https://openalex.org/T11977,Technology Use by Older Adults,Demography
+https://openalex.org/T14173,"Education, Healthcare and Sociology Research",Social Psychology
+https://openalex.org/T12573,Education and Digital Technologies,Sociology and Political Science
+https://openalex.org/T11530,Business and Management Studies,Information Systems and Management
+https://openalex.org/T10430,Software Engineering Techniques and Practices,Information Systems
+https://openalex.org/T13034,Information Systems Education and Curriculum Development,Information Systems
+https://openalex.org/T11299,Problem and Project Based Learning,Education
+https://openalex.org/T14376,Science and Education Research,Education
+https://openalex.org/T10457,Education Pedagogy and Practices,Education
+https://openalex.org/T12395,Educational Innovations and Technology,Information Systems
+https://openalex.org/T14241,Evasion and Academic Success Factors,Demography
+https://openalex.org/T12017,Recycling and Waste Management Techniques,Waste Management and Disposal
+https://openalex.org/T10639,Advanced Software Engineering Methodologies,Artificial Intelligence
+https://openalex.org/T13821,Coaching Methods and Impact,Applied Psychology
+https://openalex.org/T10935,Endometriosis Research and Treatment,Reproductive Medicine
+https://openalex.org/T12715,Pregnancy-related medical research,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T10827,Patient-Provider Communication in Healthcare,General Health Professions
+https://openalex.org/T12397,Critical Theory and Philosophy,Sociology and Political Science
+https://openalex.org/T13633,Public Health and Social Inequalities,Health
+https://openalex.org/T13814,Cultural and political discourse analysis,Linguistics and Language
+https://openalex.org/T11573,Risk Perception and Management,Sociology and Political Science
+https://openalex.org/T13055,Global Security and Public Health,Sociology and Political Science
+https://openalex.org/T11581,Viral Infections and Outbreaks Research,Infectious Diseases
+https://openalex.org/T12694,"Categorization, perception, and language",Experimental and Cognitive Psychology
+https://openalex.org/T13589,Literary and Cultural Studies,Sociology and Political Science
+https://openalex.org/T11463,Classical Philosophy and Thought,Philosophy
+https://openalex.org/T14149,Historical and Literary Analyses,Literature and Literary Theory
+https://openalex.org/T14142,Multicultural Socio-Legal Studies,Sociology and Political Science
+https://openalex.org/T14342,"Military, Security, and Education Studies",Sociology and Political Science
+https://openalex.org/T11448,Face recognition and analysis,Computer Vision and Pattern Recognition
+https://openalex.org/T11798,Optimal Experimental Design Methods,Management Science and Operations Research
+https://openalex.org/T10522,Medical Imaging Techniques and Applications,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T11901,Bayesian Methods and Mixture Models,Artificial Intelligence
+https://openalex.org/T10689,Remote-Sensing Image Classification,Media Technology
+https://openalex.org/T11447,Blind Source Separation Techniques,Signal Processing
+https://openalex.org/T11809,Advanced NMR Techniques and Applications,Spectroscopy
+https://openalex.org/T10500,Sparse and Compressive Sensing Techniques,Computational Mechanics
+https://openalex.org/T10977,Optical Imaging and Spectroscopy Techniques,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T10301,Mitochondrial Function and Pathology,Molecular Biology
+https://openalex.org/T12536,Topological and Geometric Data Analysis,Computational Theory and Mathematics
+https://openalex.org/T10672,Design Education and Practice,Mechanical Engineering
+https://openalex.org/T12650,Aesthetic Perception and Analysis,Cognitive Neuroscience
+https://openalex.org/T12005,Spaceflight effects on biology,Physiology
+https://openalex.org/T12236,Photoreceptor and optogenetics research,Cellular and Molecular Neuroscience
+https://openalex.org/T11354,Evolution and Paleontology Studies,Paleontology
+https://openalex.org/T10502,Advanced Memory and Neural Computing,Electrical and Electronic Engineering
+https://openalex.org/T14254,Digital Media and Visual Art,Computer Graphics and Computer-Aided Design
+https://openalex.org/T12757,Diverse Academia and Research Topics,Experimental and Cognitive Psychology
+https://openalex.org/T13667,French Literature and Criticism,Literature and Literary Theory
+https://openalex.org/T10960,Hypothalamic control of reproductive hormones,Reproductive Medicine
+https://openalex.org/T13332,"Historical Studies on Reproduction, Gender, Health, and Societal Changes",History
+https://openalex.org/T13782,Transactional Analysis in Psychotherapy,Clinical Psychology
+https://openalex.org/T11265,Aging and Gerontology Research,Neuropsychology and Physiological Psychology
+https://openalex.org/T12844,Psychology and Mental Health,Clinical Psychology
+https://openalex.org/T12372,Art Therapy and Mental Health,Conservation
+https://openalex.org/T11270,Complex Systems and Time Series Analysis,Economics and Econometrics
+https://openalex.org/T11895,Social and Cultural Dynamics,Sociology and Political Science
+https://openalex.org/T13051,Qualitative Comparative Analysis Research,Sociology and Political Science
+https://openalex.org/T13841,Psychology of Social Influence,Sociology and Political Science
+https://openalex.org/T12816,Global Public Health Policies and Epidemiology,Organizational Behavior and Human Resource Management
+https://openalex.org/T10646,Experimental Behavioral Economics Studies,Safety Research
+https://openalex.org/T11539,Survey Methodology and Nonresponse,Sociology and Political Science
+https://openalex.org/T12679,Focus Groups and Qualitative Methods,Sociology and Political Science
+https://openalex.org/T10970,Team Dynamics and Performance,Social Psychology
+https://openalex.org/T11120,Nonprofit Sector and Volunteering,Sociology and Political Science
+https://openalex.org/T13435,Animal and Plant Science Education,Social Psychology
+https://openalex.org/T12545,Global Education and Multiculturalism,Education
+https://openalex.org/T11309,Music and Audio Processing,Signal Processing
+https://openalex.org/T10156,"LGBTQ Health, Identity, and Policy",Social Psychology
+https://openalex.org/T11906,"Gender, Sexuality, and Education",Gender Studies
+https://openalex.org/T12987,Religion and Society in Latin America,Sociology and Political Science
+https://openalex.org/T10837,Dermatology and Skin Diseases,Dermatology
+https://openalex.org/T12901,Tattoo and Body Piercing Complications,Cultural Studies
+https://openalex.org/T13202,Pharmacology and Nanomedicine Research,Drug Discovery
+https://openalex.org/T13077,Cancer-related cognitive impairment studies,Pulmonary and Respiratory Medicine
+https://openalex.org/T12501,Digital Economy and Work Transformation,Sociology and Political Science
+https://openalex.org/T12392,Sharing Economy and Platforms,Marketing
+https://openalex.org/T10177,Palliative Care and End-of-Life Issues,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T14417,Central Asia Education and Culture,Political Science and International Relations
+https://openalex.org/T11070,Soviet and Russian History,Political Science and International Relations
+https://openalex.org/T14282,"Security, Politics, and Digital Transformation",Political Science and International Relations
+https://openalex.org/T14080,"Philosophy, Sociology, Political Theory",Sociology and Political Science
+https://openalex.org/T10277,Vitamin D Research Studies,Pathology and Forensic Medicine
+https://openalex.org/T11705,Gambling Behavior and Treatments,Clinical Psychology
+https://openalex.org/T12889,"Psychoanalysis, Philosophy, and Politics",Clinical Psychology
+https://openalex.org/T13229,Gothic Literature and Media Analysis,Cultural Studies
+https://openalex.org/T14475,History of Science and Medicine,History and Philosophy of Science
+https://openalex.org/T13811,Earth Systems and Cosmic Evolution,Atmospheric Science
+https://openalex.org/T12448,Paranormal Experiences and Beliefs,Social Psychology
+https://openalex.org/T14176,Interdisciplinary Cultural and Social Studies,Sociology and Political Science
+https://openalex.org/T12765,"Race, History, and American Society",Sociology and Political Science
+https://openalex.org/T13884,Educational Leadership and Practices,Education
+https://openalex.org/T13590,"Oral History, Memory, Narrative Analysis",History
+https://openalex.org/T12335,"Sexuality, Behavior, and Technology",Clinical Psychology
+https://openalex.org/T13005,Religious Studies and Spiritual Practices,Philosophy
+https://openalex.org/T10258,Philosophy and Theoretical Science,Experimental and Cognitive Psychology
+https://openalex.org/T10215,Semantic Web and Ontologies,Artificial Intelligence
+https://openalex.org/T12002,"Computability, Logic, AI Algorithms",Computational Theory and Mathematics
+https://openalex.org/T10985,Sleep and Wakefulness Research,Cognitive Neuroscience
+https://openalex.org/T12891,Medicinal Plants and Neuroprotection,Complementary and alternative medicine
+https://openalex.org/T12217,Higher Education Teaching and Evaluation,Education
+https://openalex.org/T12413,Health and Medical Education,General Health Professions
+https://openalex.org/T14497,Social Issues and Policies in Latin America,Law
+https://openalex.org/T12881,linguistics and terminology studies,Language and Linguistics
+https://openalex.org/T14408,Coastal Management and Development,"Management, Monitoring, Policy and Law"
+https://openalex.org/T13306,Geography and Education Methods,Sociology and Political Science
+https://openalex.org/T11479,Smart Cities and Technologies,Media Technology
+https://openalex.org/T13588,Regional resilience and development,Economics and Econometrics
+https://openalex.org/T12098,Rural development and sustainability,General Agricultural and Biological Sciences
+https://openalex.org/T13654,Urban Planning and Landscape Design,"Management, Monitoring, Policy and Law"
+https://openalex.org/T12188,"Architecture, Modernity, and Design",Architecture
+https://openalex.org/T13157,Cancer-related gene regulation,Molecular Biology
+https://openalex.org/T11280,Hemophilia Treatment and Research,Hematology
+https://openalex.org/T11157,Chronic Lymphocytic Leukemia Research,Genetics
+https://openalex.org/T10622,Quantum Mechanics and Applications,"Atomic and Molecular Physics, and Optics"
+https://openalex.org/T10893,Chinese history and philosophy,Sociology and Political Science
+https://openalex.org/T11601,Neuroscience and Neural Engineering,Cellular and Molecular Neuroscience
+https://openalex.org/T10048,Particle physics theoretical and experimental studies,Nuclear and High Energy Physics
+https://openalex.org/T10025,Black Holes and Theoretical Physics,Nuclear and High Energy Physics
+https://openalex.org/T11090,Dark Matter and Cosmic Phenomena,Nuclear and High Energy Physics
+https://openalex.org/T10095,Cosmology and Gravitation Theories,Astronomy and Astrophysics
+https://openalex.org/T13308,Cybernetics and Technology in Society,History and Philosophy of Science
+https://openalex.org/T12632,Visual Culture and Art Theory,Visual Arts and Performing Arts
+https://openalex.org/T10362,Biblical Studies and Interpretation,Religious studies
+https://openalex.org/T13109,Theological Perspectives and Practices,Sociology and Political Science
+https://openalex.org/T10268,Developmental Biology and Gene Regulation,Molecular Biology
+https://openalex.org/T10505,Pluripotent Stem Cells Research,Molecular Biology
+https://openalex.org/T12065,Hippo pathway signaling and YAP/TAZ,Cell Biology
+https://openalex.org/T12639,Global Energy and Sustainability Research,"Renewable Energy, Sustainability and the Environment"
+https://openalex.org/T14089,Nanotechnology research and applications,Biomedical Engineering
+https://openalex.org/T13902,Indian History and Philosophy,Philosophy
+https://openalex.org/T14314,"Violence, Religion, and Philosophy",Philosophy
+https://openalex.org/T11563,Indian and Buddhist Studies,Religious studies
+https://openalex.org/T11960,Relativity and Gravitational Theory,Astronomy and Astrophysics
+https://openalex.org/T12516,Advanced Mathematical Theories and Applications,Statistical and Nonlinear Physics
+https://openalex.org/T12250,Experimental and Theoretical Physics Studies,Statistical and Nonlinear Physics
+https://openalex.org/T13436,Space Technology and Applications,Electrical and Electronic Engineering
+https://openalex.org/T14196,Multidisciplinary Warburg-centric Studies,Law
+https://openalex.org/T13044,Biofield Effects and Biophysics,Physiology
+https://openalex.org/T14345,Scientific Research and Philosophical Inquiry,Information Systems
+https://openalex.org/T12445,Twentieth Century Scientific Developments,History and Philosophy of Science
+https://openalex.org/T13558,"Philosophy, Science, and History",History and Philosophy of Science
+https://openalex.org/T13656,"Science, Research, and Medicine",Reproductive Medicine
+https://openalex.org/T13561,Chemical Reactions and Isotopes,Pharmaceutical Science
+https://openalex.org/T12882,Jungian Analytical Psychology,Social Psychology
+https://openalex.org/T13908,Scientific and Historical Analyses,Philosophy
+https://openalex.org/T12219,Canadian Identity and History,Sociology and Political Science
+https://openalex.org/T11285,Hearing Impairment and Communication,Developmental and Educational Psychology
+https://openalex.org/T10334,"Hearing, Cochlea, Tinnitus, Genetics",Sensory Systems
+https://openalex.org/T10632,Housing Market and Economics,Economics and Econometrics
+https://openalex.org/T10861,Ear Surgery and Otitis Media,Otorhinolaryngology
+https://openalex.org/T10860,Speech and Audio Processing,Signal Processing
+https://openalex.org/T12783,"Migration, Aging, and Tourism Studies",Demography
+https://openalex.org/T14403,Educational Challenges and Innovations,Information Systems
+https://openalex.org/T13780,Diverse Education Studies and Reforms,Education
+https://openalex.org/T14290,Education Methods and Practices,Education
+https://openalex.org/T12671,Management and Marketing Education,Management of Technology and Innovation
+https://openalex.org/T12378,Accounting Education and Careers,Accounting
+https://openalex.org/T13929,Educational Outcomes and Influences,Education
+https://openalex.org/T13566,Global Educational Reforms and Inequalities,Demography
+https://openalex.org/T13284,Psychology Research and Bibliometrics,Experimental and Cognitive Psychology
+https://openalex.org/T10102,scientometrics and bibliometrics research,"Statistics, Probability and Uncertainty"
+https://openalex.org/T13286,Modeling and Simulation Systems,Computational Theory and Mathematics
+https://openalex.org/T12469,"Chaos, Complexity, and Education",Computational Theory and Mathematics
+https://openalex.org/T11986,Scientific Computing and Data Management,Information Systems and Management
+https://openalex.org/T11937,Research Data Management Practices,Information Systems
+https://openalex.org/T11159,Manufacturing Process and Optimization,Industrial and Manufacturing Engineering
+https://openalex.org/T11948,Machine Learning in Materials Science,Materials Chemistry
+https://openalex.org/T11891,Big Data and Business Intelligence,Management Information Systems
+https://openalex.org/T14006,"Linguistics, Language Diversity, and Identity",Language and Linguistics
+https://openalex.org/T14201,Data Analysis and Archiving,Sociology and Political Science
+https://openalex.org/T10034,"Syntax, Semantics, Linguistic Variation",Language and Linguistics
+https://openalex.org/T10060,Smoking Behavior and Cessation,Physiology
+https://openalex.org/T12231,Contemporary Sociological Theory and Practice,Sociology and Political Science
+https://openalex.org/T12242,Latin American and Latino Studies,Cultural Studies
+https://openalex.org/T14513,"Leadership, Courage, and Heroism Studies",Social Psychology
+https://openalex.org/T12788,Space Science and Extraterrestrial Life,Astronomy and Astrophysics
+https://openalex.org/T10608,Neurogenesis and neuroplasticity mechanisms,Developmental Neuroscience
+https://openalex.org/T11266,Neuroinflammation and Neurodegeneration Mechanisms,Neurology
+https://openalex.org/T11178,Receptor Mechanisms and Signaling,Molecular Biology
+https://openalex.org/T11011,Frailty in Older Adults,Geriatrics and Gerontology
+https://openalex.org/T10483,Nerve injury and regeneration,Cellular and Molecular Neuroscience
+https://openalex.org/T13471,Cognitive Functions and Memory,Experimental and Cognitive Psychology
+https://openalex.org/T12434,Phosphodiesterase function and regulation,Molecular Biology
+https://openalex.org/T13047,Pharmacological Receptor Mechanisms and Effects,Molecular Biology
+https://openalex.org/T12842,"Youth, Drugs, and Violence",Demography
+https://openalex.org/T11772,Genetics and Neurodevelopmental Disorders,Genetics
+https://openalex.org/T11620,Medication Adherence and Compliance,Family Practice
+https://openalex.org/T12547,Pharmaceutical studies and practices,"Pediatrics, Perinatology and Child Health"
+https://openalex.org/T11839,Hormonal Regulation and Hypertension,"Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T10919,Neurological disorders and treatments,Neurology
+https://openalex.org/T10496,Pharmaceutical Practices and Patient Outcomes,Geriatrics and Gerontology
+https://openalex.org/T12666,Historical Psychiatry and Medical Practices,Clinical Psychology
+https://openalex.org/T10085,Parkinson's Disease Mechanisms and Treatments,Neurology
+https://openalex.org/T10958,Ultrasound and Hyperthermia Applications,Biomedical Engineering
+https://openalex.org/T10800,Forensic Toxicology and Drug Analysis,Toxicology
+https://openalex.org/T12553,Psychedelics and Drug Studies,Clinical Psychology
+https://openalex.org/T11131,Proteoglycans and glycosaminoglycans research,Cell Biology
+https://openalex.org/T10874,Electromagnetic Fields and Biological Effects,Biophysics
+https://openalex.org/T13397,Hallucinations in medical conditions,Cognitive Neuroscience
+https://openalex.org/T12061,Axon Guidance and Neuronal Signaling,Cellular and Molecular Neuroscience
+https://openalex.org/T11327,Acupuncture Treatment Research Studies,Complementary and alternative medicine
+https://openalex.org/T11399,Muscle metabolism and nutrition,Cell Biology
+https://openalex.org/T13551,Biochemical effects in animals,Physiology
+https://openalex.org/T10699,Primate Behavior and Ecology,Social Psychology
+https://openalex.org/T11214,Human-Animal Interaction Studies,Genetics
+https://openalex.org/T13294,Livestock and Poultry Management,Animal Science and Zoology
+https://openalex.org/T10365,Gastrointestinal motility and disorders,Gastroenterology
+https://openalex.org/T10552,Colorectal Cancer Screening and Detection,Oncology
+https://openalex.org/T10858,Clinical Nutrition and Gastroenterology,Nutrition and Dietetics
+https://openalex.org/T10838,Animal Behavior and Welfare Studies,Small Animals
+https://openalex.org/T12365,Effects of Environmental Stressors on Livestock,Animal Science and Zoology
+https://openalex.org/T10152,Animal Nutrition and Physiology,Animal Science and Zoology
+https://openalex.org/T10333,Meat and Animal Product Quality,Animal Science and Zoology
+https://openalex.org/T10199,Wildlife Ecology and Conservation,Ecology
+https://openalex.org/T10174,Animal Behavior and Reproduction,"Ecology, Evolution, Behavior and Systematics"
+https://openalex.org/T12644,Wildlife-Road Interactions and Conservation,Ecology
+https://openalex.org/T11665,Animal Vocal Communication and Behavior,Developmental Biology
+https://openalex.org/T10332,Amphibian and Reptile Biology,Global and Planetary Change
+https://openalex.org/T13803,Organizational Strategy and Culture,Organizational Behavior and Human Resource Management
+https://openalex.org/T12651,Halal products and consumer behavior,Sociology and Political Science
+https://openalex.org/T13839,"Tourism, Volunteerism, and Development",Demography
+https://openalex.org/T10066,Gut microbiota and health,Molecular Biology
+https://openalex.org/T13569,Microscopic Colitis,Epidemiology
+https://openalex.org/T10659,Marine animal studies overview,Ecology
+https://openalex.org/T11386,Bee Products Chemical Analysis,Insect Science
+https://openalex.org/T10423,Neurobiology and Insect Physiology Research,Cellular and Molecular Neuroscience
+https://openalex.org/T13557,Environmental and sustainability education,"Management, Monitoring, Policy and Law"
+https://openalex.org/T11021,ECG Monitoring and Analysis,Cardiology and Cardiovascular Medicine
+https://openalex.org/T11806,Service-Learning and Community Engagement,Education
+https://openalex.org/T14308,Psychological and Educational Research Studies,Experimental and Cognitive Psychology
+https://openalex.org/T10072,Science Education and Pedagogy,Education
+https://openalex.org/T10456,Multi-Agent Systems and Negotiation,Artificial Intelligence
+https://openalex.org/T12664,Clinical practice guidelines implementation,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T10804,"Health Systems, Economic Evaluations, Quality of Life",Economics and Econometrics
+https://openalex.org/T10912,Telemedicine and Telehealth Implementation,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11819,Data-Driven Disease Surveillance,Epidemiology
+https://openalex.org/T14074,Persona Design and Applications,Human-Computer Interaction
+https://openalex.org/T10901,Advanced Data Compression Techniques,Computer Vision and Pattern Recognition
+https://openalex.org/T10863,Voice and Speech Disorders,Physiology
+https://openalex.org/T10560,Diabetes Management and Research,"Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T11171,Diabetes and associated disorders,Genetics
+https://openalex.org/T10839,Pancreatic function and diabetes,Surgery
+https://openalex.org/T14100,Scientific Research and Technology,Computer Science Applications
+https://openalex.org/T10342,Circadian rhythm and melatonin,Endocrine and Autonomic Systems
+https://openalex.org/T12262,Hate Speech and Cyberbullying Detection,Artificial Intelligence
+https://openalex.org/T10528,"Adipokines, Inflammation, and Metabolic Diseases",Epidemiology
+https://openalex.org/T12964,"Diet, Metabolism, and Disease","Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T10445,Antioxidant Activity and Oxidative Stress,Biochemistry
+https://openalex.org/T14384,Ophthalmology and Visual Health Research,Ophthalmology
+https://openalex.org/T14110,Islamic Studies and Radicalism,Sociology and Political Science
+https://openalex.org/T12256,Facilities and Workplace Management,Social Psychology
+https://openalex.org/T10763,Digital Transformation in Industry,Industrial and Manufacturing Engineering
+https://openalex.org/T12722,Innovation Policy and R&D,Economics and Econometrics
+https://openalex.org/T10370,Traffic and Road Safety,"Safety, Risk, Reliability and Quality"
+https://openalex.org/T12095,Vehicle emissions and performance,Automotive Engineering
+https://openalex.org/T11942,Transportation and Mobility Innovations,Automotive Engineering
+https://openalex.org/T14056,Safety Warnings and Signage,Social Psychology
+https://openalex.org/T10298,Urban Transport and Accessibility,Transportation
+https://openalex.org/T10941,Musicology and Musical Analysis,Music
+https://openalex.org/T12143,Place Attachment and Urban Studies,Sociology and Political Science
+https://openalex.org/T13497,Hermeneutics and Narrative Identity,Philosophy
+https://openalex.org/T14273,"Cultural, Psychoanalytic, and Sociopolitical Reflections",Cultural Studies
+https://openalex.org/T12295,"Foucault, Power, and Ethics",Sociology and Political Science
+https://openalex.org/T11376,Geriatric Care and Nursing Homes,General Health Professions
+https://openalex.org/T13594,Healthcare innovation and challenges,Education
+https://openalex.org/T11944,Participatory Visual Research Methods,Sociology and Political Science
+https://openalex.org/T12462,Elder Abuse and Neglect,Demography
+https://openalex.org/T13048,Patient Dignity and Privacy,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T12869,Occupational Health and Burnout,Occupational Therapy
+https://openalex.org/T13296,Physical Education and Sports Studies,Sociology and Political Science
+https://openalex.org/T11967,Electrolyte and hormonal disorders,Pulmonary and Respiratory Medicine
+https://openalex.org/T10902,Complementary and Alternative Medicine Studies,Complementary and alternative medicine
+https://openalex.org/T10737,Health Literacy and Information Accessibility,General Health Professions
+https://openalex.org/T13224,Sports and Physical Education Research,"Physical Therapy, Sports Therapy and Rehabilitation"
+https://openalex.org/T10105,Osteoarthritis Treatment and Mechanisms,Rheumatology
+https://openalex.org/T11244,Climate Change and Health Impacts,"Health, Toxicology and Mutagenesis"
+https://openalex.org/T11474,Sport and Mega-Event Impacts,Sociology and Political Science
+https://openalex.org/T10942,"Sports, Gender, and Society",Gender Studies
+https://openalex.org/T10841,Economic and Environmental Valuation,Economics and Econometrics
+https://openalex.org/T12090,Language and cultural evolution,Cultural Studies
+https://openalex.org/T11350,Sex work and related issues,Sociology and Political Science
+https://openalex.org/T12289,Library Science and Administration,Library and Information Sciences
+https://openalex.org/T10712,Library Science and Information Literacy,Library and Information Sciences
+https://openalex.org/T12623,"Cultural, Media, and Literary Studies",Philosophy
+https://openalex.org/T13726,International Science and Diplomacy,Political Science and International Relations
+https://openalex.org/T14321,"Religion, Theology, and Education",Religious studies
+https://openalex.org/T12440,Karl Barth and Christian Theology,Philosophy
+https://openalex.org/T11507,Religion and Society Interactions,Sociology and Political Science
+https://openalex.org/T13167,"Historical, Literary, and Cultural Studies",Classics
+https://openalex.org/T11893,German Literature and Culture Studies,Literature and Literary Theory
+https://openalex.org/T13144,Theology and Philosophy of Evil,Philosophy
+https://openalex.org/T12409,Reformation and Early Modern Christianity,History
+https://openalex.org/T14451,Historical and Religious Studies of Rome,History
+https://openalex.org/T11985,Marine Toxins and Detection Methods,Environmental Chemistry
+https://openalex.org/T13001,Restraint-Related Deaths,Emergency Medicine
+https://openalex.org/T10949,Genetic Neurodegenerative Diseases,Cellular and Molecular Neuroscience
+https://openalex.org/T10291,Dialysis and Renal Disease Management,Nephrology
+https://openalex.org/T13376,Criminal Law and Policy,Sociology and Political Science
+https://openalex.org/T13275,Medical and Health Sciences Research,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T11163,Organ Donation and Transplantation,"Public Health, Environmental and Occupational Health"
+https://openalex.org/T14485,Language Acquisition and Education,Developmental and Educational Psychology
+https://openalex.org/T13730,"Martial Arts: Techniques, Psychology, and Education",Safety Research
+https://openalex.org/T13380,Sound Studies and Aurality,Experimental and Cognitive Psychology
+https://openalex.org/T11113,Music History and Culture,Music
+https://openalex.org/T13303,Asian Culture and Media Studies,Cultural Studies
+https://openalex.org/T14240,E-Learning and COVID-19,Education
+https://openalex.org/T12931,Educational Methods and Outcomes,Education
+https://openalex.org/T11116,"Trauma, Hemostasis, Coagulopathy, Resuscitation",Critical Care and Intensive Care Medicine
+https://openalex.org/T11880,Forest ecology and management,Nature and Landscape Conservation
+https://openalex.org/T10217,Cardiac electrophysiology and arrhythmias,Cardiology and Cardiovascular Medicine
+https://openalex.org/T10412,Microfluidic and Capillary Electrophoresis Applications,Biomedical Engineering
+https://openalex.org/T11700,Hemodynamic Monitoring and Therapy,Surgery
+https://openalex.org/T12840,Renal function and acid-base balance,Nephrology
+https://openalex.org/T10143,Chronic Obstructive Pulmonary Disease (COPD) Research,Pulmonary and Respiratory Medicine
+https://openalex.org/T12279,Body Composition Measurement Techniques,Physiology
+https://openalex.org/T13381,Heart rate and cardiovascular health,Cardiology and Cardiovascular Medicine
+https://openalex.org/T11109,Thermoregulation and physiological responses,Physiology
+https://openalex.org/T12157,Geochemistry and Geologic Mapping,Artificial Intelligence
+https://openalex.org/T10538,Data Mining Algorithms and Applications,Information Systems
+https://openalex.org/T10747,Disaster Management and Resilience,Sociology and Political Science
+https://openalex.org/T11430,Disaster Response and Management,Emergency Medical Services
+https://openalex.org/T10930,Flood Risk Assessment and Management,Global and Planetary Change
+https://openalex.org/T13022,Health and Medical Studies,General Health Professions
+https://openalex.org/T13307,Diverse Scientific and Engineering Research,Computational Mechanics
+https://openalex.org/T11489,Air Traffic Management and Optimization,Aerospace Engineering
+https://openalex.org/T12125,Aerospace and Aviation Technology,Aerospace Engineering
+https://openalex.org/T10344,Management and Organizational Studies,Organizational Behavior and Human Resource Management
+https://openalex.org/T12484,Retinopathy of Prematurity Studies,"Radiology, Nuclear Medicine and Imaging"
+https://openalex.org/T11675,Open Source Software Innovations,Computer Science Applications
+https://openalex.org/T10470,Usability and User Interface Design,Human-Computer Interaction
+https://openalex.org/T14147,Innovative Approaches in Technology and Social Development,Management of Technology and Innovation
+https://openalex.org/T10350,Electronic Health Records Systems,Health Information Management
+https://openalex.org/T10789,Interactive and Immersive Displays,Human-Computer Interaction
+https://openalex.org/T10250,Glaucoma and retinal disorders,Ophthalmology
+https://openalex.org/T10170,Retinal Diseases and Treatments,Ophthalmology
+https://openalex.org/T11622,Maritime Navigation and Safety,Ocean Engineering
+https://openalex.org/T11398,Hand Gesture Recognition Systems,Human-Computer Interaction
+https://openalex.org/T10326,Indoor and Outdoor Localization Technologies,Electrical and Electronic Engineering
+https://openalex.org/T10191,Robotics and Sensor-Based Localization,Aerospace Engineering
+https://openalex.org/T11981,Qualitative Research Methods and Ethics,Sociology and Political Science
+https://openalex.org/T10888,Augmented Reality Applications,Computer Vision and Pattern Recognition
+https://openalex.org/T11099,Autonomous Vehicle Technology and Safety,Automotive Engineering
+https://openalex.org/T11904,Spatial Cognition and Navigation,Automotive Engineering
+https://openalex.org/T12481,Digital Accessibility for Disabilities,Human Factors and Ergonomics
+https://openalex.org/T13874,Information Architecture and Usability,Information Systems
+https://openalex.org/T11605,Visual Attention and Saliency Detection,Computer Vision and Pattern Recognition
+https://openalex.org/T10627,Advanced Image and Video Retrieval Techniques,Computer Vision and Pattern Recognition
+https://openalex.org/T12546,Smart Parking Systems Research,Building and Construction
+https://openalex.org/T14248,Social impacts of COVID-19,Safety Research
+https://openalex.org/T13618,Regional Socio-Economic Development Trends,Demography
+https://openalex.org/T10027,"Diabetes, Cardiovascular Risks, and Lipoproteins","Endocrinology, Diabetes and Metabolism"
+https://openalex.org/T10764,Privacy-Preserving Technologies in Data,Artificial Intelligence
+https://openalex.org/T11704,Mobile Crowdsensing and Crowdsourcing,Computer Science Applications
+https://openalex.org/T13877,Law in Society and Culture,Law
+https://openalex.org/T12519,Cybercrime and Law Enforcement Studies,Information Systems
+https://openalex.org/T12908,"Media, Gender, and Advertising",Gender Studies
+https://openalex.org/T11548,Sexual Assault and Victimization Studies,Gender Studies
+https://openalex.org/T13728,"Crime, Deviance, and Social Control",Sociology and Political Science
+https://openalex.org/T11432,Gender Politics and Representation,Gender Studies
+https://openalex.org/T12275,Gender and Feminist Studies,Gender Studies
+https://openalex.org/T13155,Digital Communication and Language,Human-Computer Interaction
+https://openalex.org/T11252,Evolutionary Game Theory and Cooperation,Sociology and Political Science
+https://openalex.org/T12415,Employer Branding and e-HRM,Organizational Behavior and Human Resource Management
+https://openalex.org/T11696,Conflict Management and Negotiation,Sociology and Political Science
+https://openalex.org/T11303,Bayesian Modeling and Causal Inference,Artificial Intelligence
+https://openalex.org/T11106,Data Management and Algorithms,Signal Processing
+https://openalex.org/T11754,SARS-CoV-2 detection and testing,Infectious Diseases
+https://openalex.org/T10469,Psoriasis: Treatment and Pathogenesis,Immunology
+https://openalex.org/T11928,Genetic Syndromes and Imprinting,Genetics
+https://openalex.org/T12551,Forgiveness and Related Behaviors,Social Psychology
+https://openalex.org/T13370,Diverse Scientific and Economic Studies,Economics and Econometrics
+https://openalex.org/T11662,Legal Cases and Commentary,Reproductive Medicine
+https://openalex.org/T14023,Interdisciplinary Studies and Sociocultural Dynamics,Sociology and Political Science
+https://openalex.org/T14271,Educational Methods and Psychological Studies,Education
+https://openalex.org/T11239,Social Capital and Networks,Sociology and Political Science
+https://openalex.org/T14181,Academic Freedom and Politics,Political Science and International Relations
+https://openalex.org/T12925,Educational and Social Studies,Education
+https://openalex.org/T13402,Business Strategy and Innovation,Strategy and Management
+https://openalex.org/T12766,Interdisciplinary Research and Collaboration,Information Systems and Management
+https://openalex.org/T11031,Game Theory and Applications,Management Science and Operations Research
+https://openalex.org/T14350,"Innovation, Sustainability, Human-Machine Systems",Sociology and Political Science
+https://openalex.org/T12884,Educational Assessment and Pedagogy,Education
+https://openalex.org/T13405,Educational Assessment and Improvement,Information Systems and Management
+https://openalex.org/T12028,Knowledge Management and Sharing,Communication
+https://openalex.org/T14230,Occupational and Professional Licensing Regulation,Economics and Econometrics
+https://openalex.org/T10003,Innovation and Knowledge Management,Strategy and Management
+https://openalex.org/T13377,Ecosystem dynamics and resilience,Global and Planetary Change
+https://openalex.org/T13468,Educational Research and Science Teaching,General Agricultural and Biological Sciences
+https://openalex.org/T13087,Simone de Beauvoir and Sartre,Philosophy
+https://openalex.org/T10348,"Indigenous Health, Education, and Rights",Health

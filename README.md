@@ -10,6 +10,26 @@ Given that the data in OpenAlex is essentially all metadata relating to various 
 
 Since the available information about the published works includes details like citations and citation counts, reference counts, authors, related institutions, etc., I could use this data to answer questions about a given paper's impact or how similar papers relate across various statistics. Alternatively, I could instead analyze authors or institutions, investigating things like publication frequency or how similar papers from the same author or institution are.
 
+### Scenario
+
+You are building a literature-mapping tool for new graduate students. It needs works, authors, and the citation links between them to suggest what to read next.
+
+### Schema
+
+My database consists of 12 tables, representing 6 entities and 6 many-to-many relationships. The entity tables are `works`, `authors`, `sources`, `institutions`, `funders`, and `topics`, and each of the relationships tables, `citations`, `authorships`, `locations`, `affiliations`, `funding`, and `work_topics`, is a relation between `works` and another entity (including `works` itself). There are no other relationships in the database.
+
+### Data subset
+
+Since there are over 7 million works in Psychology available on OpenAlex, and the API only allows for 1000 requests per day, with each request only returning at most 200 results, I use a subset of the data slice. Namely, a seeded sample of 800 works in Psychology published in 2025 plus up to the first 200 works they each reference is used to fill `works`. The other entity tables are all filled from their relationships to the pulled works (e.g. `authors` contains only those authors who wrote one of the pulled works, `institutions` contains only those institutions which are affiliated with one of the pulled works, etc.). This yields a total 12648 works, 40052 authors, 7627 institutions, 4727 sources, 2029 topics, and 2523 funders, plus the numerous relationships between them.
+
+### Loading data
+
+Running `uv run --env-file .env load.py` automatically pulls the data from the OpenAlex API, stores it as 12 separate csv files in `data/raw`, saves the 1000-row samples in `data/samples` and then copies that data into the PostgreSQL database. Note that the raw csv files do not necessarily follow the schema. In particular, duplicate PKs may be present, which are resolved when uploading to the database by ignoring conflicting rows (`INSERT ... ON CONFLICT DO NOTHING`).
+
+### Data caveats
+
+As already mentioned, the data features some duplicate keys. Some of these are introduced when fetching the data from the API, but others are naturally present. For example, a work may list the same author twice under a slight name variation. Other caveats present in the data include works citing themselves, authors lacking IDs, and invalid IDs (a work references another work which does not exist in the API). In general, these issues are resolved by not storing the offending row.
+
 ## Installation / Setup
 
 To install `uv` on Windows, run
@@ -22,10 +42,14 @@ in Powershell. Then, in the project directory, run the following to setup the en
 
 ```
 uv init
-uv add duckdb pandas
-uv add --optional postgres "psycopg[binary]"
+uv add duckdb pandas "psycopg[binary]"
+uv add optional postgres
 uv sync
 ```
+
+### Running Queries
+
+To run one of the queries, first run `set -a; source .env; set +a` to define `$DATABASE_URL`, and then run `psql "$DATABASE_URL" -f queries/q01.sql`, changing the filename to the desired query.
 
 ## Parquet vs CSV
 
