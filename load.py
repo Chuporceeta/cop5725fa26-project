@@ -15,6 +15,7 @@ def fetch_data():
                  "&select=id,title,type,language,publication_date,authorships,locations,topics,funders"
                  "&per_page=200")
     
+    os.makedirs("data/raw/", exist_ok=True)
     for filename in ["works", "authors", "authorships", "institutions", "affiliations", "sources", "locations", "topics", "work_topics", "citations", "funders", "funding"]:
         if os.path.exists(f"data/raw/{filename}.csv"):
             os.remove(f"data/raw/{filename}.csv")
