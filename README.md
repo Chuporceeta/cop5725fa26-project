@@ -38,18 +38,11 @@ To install `uv` on Windows, run
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-in Powershell. Then, in the project directory, run the following to setup the environment:
-
-```
-uv init
-uv add duckdb pandas "psycopg[binary]"
-uv add optional postgres
-uv sync
-```
+in Powershell. Then, in the project directory, run `uv sync` to setup the environment.
 
 ### Running Queries
 
-To run one of the queries, first run `set -a; source .env; set +a` to define `$DATABASE_URL`, and then run `psql "$DATABASE_URL" -f queries/q01.sql`, changing the filename to the desired query.
+To run one of the queries, first run `set -a; source .env; set +a` to define `$DATABASE_URL`, and then run `psql "$DATABASE_URL" -f queries/q01.sql`, changing the filename to the desired query. On Windows, add DATABASE_URL to the environment variables, then run `psql "$env:DATABASE_URL" -f queries/q01.sql`
 
 ## Parquet vs CSV
 
