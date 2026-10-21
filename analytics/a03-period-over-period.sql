@@ -16,10 +16,6 @@ WITH author_counts AS (
     FROM all_years y
     LEFT JOIN author_counts c ON y.year = c.publication_year
     GROUP BY y.year
-),
-yearly_comparison AS (
-    SELECT year, avg_cnt, LAG(avg_cnt) OVER (ORDER BY year) AS previous_year_avg
-    FROM yearly_avgs
 )
 SELECT year, avg_cnt, avg_cnt - LAG(avg_cnt) OVER (ORDER BY year) as yearly_change
 FROM yearly_avgs
