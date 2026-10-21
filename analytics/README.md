@@ -50,3 +50,21 @@ Note: the analytics questions and purposes are written as if all the data were a
 | 1927 | 0       | 0             |
 
 - Interesting result: The early years don't say much due to the data sparsity. We see a gradual trend of an increasing number of authors over the years, but the change from one year to the next still is negative fairly often despite the increasing trend. In particular, the average dropped by 0.6 authors from 2023 to 2024.
+
+## a04: cumulative distribution
+
+- Question: Which works rank in the top 25% of topic-relevance scores for all of their >1 related topics?
+- Purpose: Identifies works that are strongly associated in several research topics (what works are strongly cross-disciplinary).
+- Technique: cume_dist()
+- Sample result:
+
+| id                               | title                                                                                                                                                                                   | min | max |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+| https://openalex.org/W4382865021 | Neurofeedback as neuroempowerment technique for affective regulation and interoceptive awareness in adolescence: preliminary considerations applied to a psychogenic pseudosyncope case | 1   | 1   |
+| https://openalex.org/W3168701861 | "Digital health, big data and smart technologies for the care of patients with systemic autoimmune diseases: Where do we stand?"                                                        | 1   | 1   |
+| https://openalex.org/W2807326971 | Partial least squares-discriminant analysis (PLS-DA) for classification of high-dimensional (HD) data: a review of contemporary practice strategies and knowledge gaps                  | 1   | 1   |
+| https://openalex.org/W4200157762 | How does regulatory framework impact sectoral performance? A systematic literature review                                                                                               | 1   | 1   |
+| https://openalex.org/W2045403074 | Phenomenology of Perception                                                                                                                                                             | 1   | 1   |
+
+- Interesting result: Only 668 rows are returned of the total 12000+ works in the database, showing that this is a fairly stringent requirement, especially when considering that the sparsity of data makes it such that some works have a low topic-relevance score that is still high in the distribution. A surprising number of works are at the top of the distribution in all their topics (93 total), but this is likely due to the aforementioned sparsity.
+
