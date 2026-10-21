@@ -3,7 +3,7 @@ Note: the analytics questions and purposes are written as if all the data were a
 ## a01: running totals
 
 - Question: How has the number of published works accumulated year-over-year?
-- Purpose: Shows how the field has grown/shrunk over the years.
+- Purpose: Shows how the field has grown/shrunk over the years (how many works are "old", is the field getting washed out with lots of new works or is it dying).
 - Technique: window aggregate with explicit frame
 - Sample result:
 
@@ -20,7 +20,7 @@ Note: the analytics questions and purposes are written as if all the data were a
 ## a02: top 3 per group
 
 - Question: Which 3 authors have the most citations in each topic? (citation in a topic means the cited work is in that topic)
-- Purpose: Identifies influential authors in each research topic.
+- Purpose: Identifies influential authors in each research topic (who should you look into to get started in a topic).
 - Technique: row_number() with PARTITION_BY
 - Sample result:
 
@@ -33,3 +33,20 @@ Note: the analytics questions and purposes are written as if all the data were a
 | AI and HR Technologies       | Artem Barger                    | 1             |
 
 - Interesting result: Many topics do not have an author with more than 1 citation, likely due to the sparse data. The topics with authors that have many (> ~10) citations tend to be under Psychology, which makes sense given the slice and how the data was fetched.
+
+## a03: period-over-period
+
+- Question: How did the average number of authors per work change each year, compared to the previous year?
+- Purpose: Identifies the prevalence and stability of collaboration (is there a tendency towards big works with lots of authors or small works by individuals).
+- Technique: lag()
+- Sample result:
+
+| year | avg_cnt | yearly_change |
+| ---- | ------- | ------------- |
+| 1923 | 1       | \<null>       |
+| 1924 | 0       | -1            |
+| 1925 | 0       | 0             |
+| 1926 | 0       | 0             |
+| 1927 | 0       | 0             |
+
+- Interesting result: The early years don't say much due to the data sparsity. We see a gradual trend of an increasing number of authors over the years, but the change from one year to the next still is negative fairly often despite the increasing trend. In particular, the average dropped by 0.6 authors from 2023 to 2024.
