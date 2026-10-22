@@ -117,3 +117,19 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 - Interesting result: Not all works are available with open access, which is fairly expected. However, there are also some works that aren't published anywhere, which is surprising since all works in the database are from 2025 or earlier. Additionally, some works' publication status is simply unknown (NULL), which is presumably a failing of the original data source (aka OpenAlex).
 
+## a09: additional
+- Question: For each institution, how does it publication output each year compare to its historical average up to that point?
+- Purpose: Identify periods of high or low institutional activity (when did this institution do most of its work, is it still doing research).
+- Technique: CTEs, window aggregate
+- Sample result:
+
+| name                                        | year | cnt | hist_avg | p_change |
+|---------------------------------------------|------|-----|----------|----------|
+| """Dunarea de Jos"" University of Galati"   | 2025 | 1   | \<null>  | \<null>  |
+| 23andMe (United States)                     | 2016 | 1   | \<null>  | \<null>  |
+| 3M (United States)                          | 2021 | 1   | \<null>  | \<null>  |
+| 424 General Military Hospital               | 2023 | 1   | \<null>  | \<null>  |
+| A*STAR-NUS Clinical Imaging Research Centre | 2017 | 1   | \<null>  | \<null>  |
+
+- Interesting result: Naturally, institutions with only one year of activity have no history to compare to. A surprising number fall into this category. The publication numbers are generally all very low, with occasional spikes. A more complete dataset would provide better, more meaningful results.
+
