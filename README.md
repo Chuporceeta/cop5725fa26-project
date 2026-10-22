@@ -40,10 +40,18 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 
 in Powershell. Then, in the project directory, run `uv sync` to setup the environment.
 
-### Running Queries
+### Running Basic Queries
 
 To run one of the queries, first run `set -a; source .env; set +a` to define `$DATABASE_URL`, and then run `psql "$DATABASE_URL" -f queries/q01.sql`, changing the filename to the desired query. On Windows, add DATABASE_URL to the environment variables, then run `psql "$env:DATABASE_URL" -f queries/q01.sql`
 
 ## Parquet vs CSV
 
 Parquet is a column-oriented data file format. Data stored in a Parquet file is compressed column-wise, allowing for different encoding and compression schemes to be used for columns storing different data types. This allows Parquet to store data much more efficiently than CSV, which just stores everything as text. Additionally, column-wise organization allows for optimizing queries that only require specific columns instead of entire rows. In general Parquet is better for larger databases where storage space and query speed are important, whereas CSV remains useful for smaller databases where the performance gains are less meaningful and the human-readable format is preferable.
+
+## Project 2 Analytics
+
+The analytics queries primarily focus on identifying the most important or relevant works for some given criteria, as well as identifying patterns in publication output. Together, they use all entities and relationships except for funders and funding, with a large emphasis on works and topics.
+
+An individual query can be run in the same way as described above. To run all the queries, use `uv run --env-file .env analytics/run_queries.py`.
+
+Full details are available in [analytics/README.md](analytics/README.md)
