@@ -84,3 +84,20 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 - Interesting result: Despite not limiting the number of works returned per topic pair, the similarity requirement is strict enough that most pairs yield only 1 work, if any. Additionally, topics pairs that overlap in one topic will occasionally yield the same work. Both of these results are likely impacted by the data sparsity. For use in an actual recommendation system, likely some sort of metric should be computed from the scores, number of citations, and number of authors to be able to give more weight to the latter two metrics in the ranking.
 
+## a07: naive vs window comparison
+- Question: What are the 3 topics with the most works in each subfield?
+- Purpose: Identifies the most active research topics in each subfield (what are researchers in the subfield focused on).
+- Techniques: correlated subquery and RANK() OVER (PARTITION ... ORDER BY ...)
+- EXPLAIN ANALYZE results: naive has a cost of 96423 and an actual time of 1171ms, window has a cost of 1998 and an actual time of 102ms, showing that the window function is just over 10x faster than the naive solution. 
+- Sample result:
+
+| subfield              | name                                               | cnt |
+|-----------------------|----------------------------------------------------|-----|
+| Accounting            | Corporate Finance and Governance                   | 28  |
+| Accounting            | "Financial Literacy, Pension, Retirement Analysis" | 17  |
+| Accounting            | "Auditing, Earnings Management, Governance"        | 15  |
+| Aerospace Engineering | Military Technology and Strategies                 | 3   |
+| Aerospace Engineering | Robotics and Sensor-Based Localization             | 3   |
+
+- Interesting result: Despite the slice being works in Psychology, a large number of subfields listed are clearly from other fields, meaning the Psychology works are citing works in other fields, which is expected but surprising when some of those other works are, for example, Architecture or Oceanography. Naturally, the subfields of Psychology have many more works listed under them, and some of these other subfields don't even have enough works to have 3 topics listed.
+
