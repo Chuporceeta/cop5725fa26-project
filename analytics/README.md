@@ -68,3 +68,19 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 - Interesting result: Only 668 rows are returned of the total 12000+ works in the database, showing that this is a fairly stringent requirement, especially when considering that the sparsity of data makes it such that some works have a low topic-relevance score that is still high in the distribution. A surprising number of works are at the top of the distribution in all their topics (93 total), but this is likely due to the aforementioned sparsity.
 
+## a06: CTE pipeline
+- Question: For any pair of topics, what are relevant works with a high number of citations and authors?
+- Purpose: Identifies recommended papers to read for a student interested in the given topics.
+- Technique: CTE pipeline
+- Sample result:
+
+| topic1                                             | topic2                                       | title                                                                                                                         | score1              | score2               | num_citations | num_authors |
+|----------------------------------------------------|----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|---------------------|----------------------|---------------|-------------|
+| Job Satisfaction and Organizational Behavior       | Innovation and Knowledge Management          | Effects of B2B partnerships on the role stressors and well-being of alliance officers: A multi-level investigation            | 0.9696999788284302  | 0.9595999717712402   | 1             | 3           |
+| Corporate Finance and Governance                   | Job Satisfaction and Organizational Behavior | Does a Customer on the Board of Directors Affect Business-to-Business Firm Performance?                                       | 0.9994000196456909  | 0.9771999716758728   | 1             | 4           |
+| EFL/ESL Teaching and Learning                      | Teacher Education and Leadership Studies     | Getting to the heart of the matter: Discursive negotiations of emotions within literacy coaching interactions                 | 0.9764999747276306  | 0.9682999849319458   | 1             | 1           |
+| Schizophrenia research and treatment               | Dementia and Cognitive Impairment Research   | Neuroanatomical correlates and predictors of psychotic symptoms in Alzheimer's disease: A systematic review and meta-analysis | 0.0731000006198883  | 0.7853000164031982   | 1             | 5           |
+| "Diabetes, Cardiovascular Risks, and Lipoproteins" | "Obesity, Physical Activity, Diet"           | "Depression and body mass index, a u-shaped association"                                                                      | 0.01549999974668026 | 0.016699999570846558 | 1             | 5           |
+
+- Interesting result: Despite not limiting the number of works returned per topic pair, the similarity requirement is strict enough that most pairs yield only 1 work, if any. Additionally, topics pairs that overlap in one topic will occasionally yield the same work. Both of these results are likely impacted by the data sparsity. For use in an actual recommendation system, likely some sort of metric should be computed from the scores, number of citations, and number of authors to be able to give more weight to the latter two metrics in the ranking.
+
