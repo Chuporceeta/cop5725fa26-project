@@ -101,3 +101,19 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 - Interesting result: Despite the slice being works in Psychology, a large number of subfields listed are clearly from other fields, meaning the Psychology works are citing works in other fields, which is expected but surprising when some of those other works are, for example, Architecture or Oceanography. Naturally, the subfields of Psychology have many more works listed under them, and some of these other subfields don't even have enough works to have 3 topics listed.
 
+## a08: deduplication by key
+- Question: For each work, which of the available locations is the best one to access it?
+- Purpose: Get a canonical preferred source to use for a reading list.
+- Technique: row_number() = 1 pattern
+- Sample result: 
+
+| title                                                                                                                                 | name                                               | is_published | is_oa |
+|---------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|--------------|-------|
+| """Gratitude Is With Me All the Time"": How Gratitude Relates to Wisdom"                                                              | The Journals of Gerontology Series B               | true         | true  |
+| """O Soul, Come Back!"" A Study in The Changing Conceptions of The Soul and Afterlife in Pre-Buddhist China"                          | Harvard Journal of Asiatic Studies                 | true         | false |
+| """The Holding Environment"" And The Therapeutic Action Of Psychoanalysis"                                                            | Journal of the American Psychoanalytic Association | true         | false |
+| "#Sleepyteens: Social media use in adolescence is associated with poor sleep quality, anxiety, depression and low self‐esteem"        | Journal of Adolescence                             | true         | false |
+| 'Bearly' Changing with the Seasons: Bears of Five Species Show Few Behavioral Changes Across Seasons and at Varying Visitor Densities | Animal Behavior and Cognition                      | true         | true  |
+
+- Interesting result: Not all works are available with open access, which is fairly expected. However, there are also some works that aren't published anywhere, which is surprising since all works in the database are from 2025 or earlier. Additionally, some works' publication status is simply unknown (NULL), which is presumably a failing of the original data source (aka OpenAlex).
+
