@@ -103,7 +103,7 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 ## a08: deduplication by key
 - Question: For each work, which of the available locations is the best one to access it?
-- Purpose: Get a canonical preferred source to use for a reading list.
+- Purpose: Gets a canonical preferred source to use for a reading list.
 - Technique: row_number() = 1 pattern
 - Sample result: 
 
@@ -119,7 +119,7 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 ## a09: additional
 - Question: For each institution, how does it publication output each year compare to its historical average up to that point?
-- Purpose: Identify periods of high or low institutional activity (when did this institution do most of its work, is it still doing research).
+- Purpose: Identifies periods of high or low institutional activity (when did this institution do most of its work, is it still doing research).
 - Technique: CTEs, window aggregate
 - Sample result:
 
@@ -133,3 +133,18 @@ Note: the analytics questions and purposes are written as if all the data were a
 
 - Interesting result: Naturally, institutions with only one year of activity have no history to compare to. A surprising number fall into this category. The publication numbers are generally all very low, with occasional spikes. A more complete dataset would provide better, more meaningful results.
 
+## a10: additional
+- Question: For each year, which work was cited the most by works published that year in each subfield? (tiebreak w/total reference count)
+- Purpose: Identifies the most important work each year for each subfield (what works have been most impactful).
+- Technique: CTEs and RANK with PARTITION BY
+- Sample result:
+
+| year | subfield                   | title                                                                                                          | cnt |
+|------|----------------------------|----------------------------------------------------------------------------------------------------------------|-----|
+| 2025 | Animal Science and Zoology | Fitting Linear Mixed-Effects Models Using lme4                                                                 | 1   |
+| 2025 | Applied Psychology         | "G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences" | 2   |
+| 2025 | Applied Psychology         | The PHQ-9                                                                                                      | 2   |
+| 2025 | Archeology                 | Tefsir Metodolojisinde Anlam-Yorum Ayrımının Temelleri                                                         | 1   |
+| 2025 | Archeology                 | Türkiye'de İşârî Tefsir Üzerine Yayınlanan Akademik Çalışmaların Bibliyometrik Analizi (1925-2023)             | 1   |
+
+- Interesting result: Since the data only contains works from 2025 and the works they reference, the query only yields results for 2025. Additionally, the citation counts are very small since, for a given work, most of the works that cite it are not included in the data. Naturally, the subfields in Psychology have works with higher counts than the others.
