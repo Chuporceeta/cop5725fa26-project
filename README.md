@@ -52,6 +52,10 @@ Parquet is a column-oriented data file format. Data stored in a Parquet file is 
 
 The analytics queries primarily focus on identifying the most important or relevant works for some given criteria, as well as identifying patterns in publication output. Together, they use all entities and relationships except for funders and funding, with a large emphasis on works and topics.
 
-An individual query can be run in the same way as described above. To run all the queries, use `uv run --env-file .env analytics/run_queries.py`.
+An individual query can be run in the same way as described above. To run all the queries, run the following from the project directory:
 
-Full details are available in [analytics/README.md](analytics/README.md)
+```
+uv run --env-file .env analytics/run_queries.py
+```
+
+Full query details are available in [analytics/README.md](analytics/README.md)
