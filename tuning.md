@@ -56,6 +56,18 @@ PostgreSQL runs on the CISE Storm server. This is a shared server, and is a diff
 
 ## Workload Summary
 
+The questions for the 7 benchmark queries are:
+
+- (Point lookup) Which author has id https://openalex.org/A51121292698?
+- (Point lookup) When was "Gazing rituals in body dysmorphic disorder18" published?
+- (Range query) How many works were published in each of the last 6 months of 2025?
+- (Range query) Which works-topic pairs have a topic score above 0.8?
+- (Aggregation) How many works are categorized under each topic?
+- (Aggregation) How many works are there of each type?
+- (Join) Who is the corresponding author for each work?
+
+These queries meet all the pattern requirements and fit the design scenario of a literature-mapping tool for students. Any such tool must surely support searches of works or authors by id or name, getting counts of works, either over a range or in a specific category, is common for showing the number of results in a search and showing the size of a category, filtering by topic score allows students to find highly relevant works, and the works-authorships join is required for anything involving both a work and its authors.
+
 ## Initial Measurements
 
 ## Hypotheses and Interventions
