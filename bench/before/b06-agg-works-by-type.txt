@@ -1,14 +1,14 @@
-Sort  (cost=18028.61..18028.67 rows=22 width=16) (actual time=243.696..243.699 rows=22 loops=1)
+Sort  (cost=18028.61..18028.67 rows=22 width=16) (actual time=239.790..239.794 rows=22 loops=1)
   Output: type, (count(*))
   Sort Key: (count(*)) DESC
   Sort Method: quicksort  Memory: 26kB
-  Buffers: shared hit=481 read=10232
-  ->  HashAggregate  (cost=18027.90..18028.12 rows=22 width=16) (actual time=243.674..243.679 rows=22 loops=1)
+  Buffers: shared hit=1186 read=9527
+  ->  HashAggregate  (cost=18027.90..18028.12 rows=22 width=16) (actual time=239.768..239.772 rows=22 loops=1)
         Output: type, count(*)
         Group Key: works.type
-        Buffers: shared hit=481 read=10232
-        ->  Seq Scan on public.works  (cost=0.00..15589.60 rows=487660 width=8) (actual time=0.010..110.857 rows=487660 loops=1)
+        Buffers: shared hit=1186 read=9527
+        ->  Seq Scan on public.works  (cost=0.00..15589.60 rows=487660 width=8) (actual time=0.010..107.730 rows=487660 loops=1)
               Output: id, title, type, language, publication_date
-              Buffers: shared hit=481 read=10232
-Planning time: 0.085 ms
-Execution time: 243.735 ms
+              Buffers: shared hit=1186 read=9527
+Planning time: 0.084 ms
+Execution time: 239.829 ms

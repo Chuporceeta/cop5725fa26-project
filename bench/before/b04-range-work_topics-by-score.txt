@@ -1,12 +1,12 @@
-Sort  (cost=25130.94..25386.65 rows=102287 width=70) (actual time=194.612..221.372 rows=102086 loops=1)
+Sort  (cost=25130.94..25386.65 rows=102287 width=70) (actual time=337.120..388.172 rows=102086 loops=1)
   Output: work_id, topic_id, score
   Sort Key: work_topics.score
   Sort Method: external merge  Disk: 8168kB
-  Buffers: shared hit=128 read=6045, temp read=1025 written=1025
-  ->  Seq Scan on public.work_topics  (cost=0.00..12423.00 rows=102287 width=70) (actual time=0.042..109.093 rows=102086 loops=1)
+  Buffers: shared hit=448 read=5725, temp read=1025 written=1025
+  ->  Seq Scan on public.work_topics  (cost=0.00..12423.00 rows=102287 width=70) (actual time=0.052..187.860 rows=102086 loops=1)
         Output: work_id, topic_id, score
         Filter: (work_topics.score > '0.8'::double precision)
         Rows Removed by Filter: 397914
-        Buffers: shared hit=128 read=6045
-Planning time: 0.105 ms
-Execution time: 228.217 ms
+        Buffers: shared hit=448 read=5725
+Planning time: 0.170 ms
+Execution time: 401.137 ms

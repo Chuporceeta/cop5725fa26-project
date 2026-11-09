@@ -1,19 +1,19 @@
-Sort  (cost=102621.84..103184.39 rows=225018 width=38) (actual time=1099.158..1174.259 rows=460490 loops=1)
+Sort  (cost=102621.84..103184.39 rows=225018 width=38) (actual time=1099.289..1174.436 rows=460490 loops=1)
   Output: topic_id, (count(*))
   Sort Key: (count(*)) DESC
   Sort Method: external merge  Disk: 22512kB
-  Buffers: shared hit=288 read=5885, temp read=5286 written=5286
-  ->  GroupAggregate  (cost=70464.92..76465.10 rows=225018 width=38) (actual time=547.162..918.772 rows=460490 loops=1)
+  Buffers: shared hit=608 read=5565, temp read=5286 written=5286
+  ->  GroupAggregate  (cost=70464.92..76465.10 rows=225018 width=38) (actual time=541.443..918.248 rows=460490 loops=1)
         Output: topic_id, count(*)
         Group Key: work_topics.topic_id
-        Buffers: shared hit=288 read=5885, temp read=2471 written=2471
-        ->  Sort  (cost=70464.92..71714.92 rows=500000 width=30) (actual time=547.153..754.894 rows=500000 loops=1)
+        Buffers: shared hit=608 read=5565, temp read=2471 written=2471
+        ->  Sort  (cost=70464.92..71714.92 rows=500000 width=30) (actual time=541.434..752.012 rows=500000 loops=1)
               Output: topic_id
               Sort Key: work_topics.topic_id
               Sort Method: external merge  Disk: 19672kB
-              Buffers: shared hit=288 read=5885, temp read=2471 written=2471
-              ->  Seq Scan on public.work_topics  (cost=0.00..11173.00 rows=500000 width=30) (actual time=0.043..112.184 rows=500000 loops=1)
+              Buffers: shared hit=608 read=5565, temp read=2471 written=2471
+              ->  Seq Scan on public.work_topics  (cost=0.00..11173.00 rows=500000 width=30) (actual time=0.053..104.951 rows=500000 loops=1)
                     Output: topic_id
-                    Buffers: shared hit=288 read=5885
-Planning time: 0.093 ms
-Execution time: 1206.455 ms
+                    Buffers: shared hit=608 read=5565
+Planning time: 0.096 ms
+Execution time: 1206.481 ms

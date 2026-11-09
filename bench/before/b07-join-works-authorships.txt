@@ -1,18 +1,18 @@
-Hash Join  (cost=31210.35..61167.12 rows=235983 width=163) (actual time=445.507..749.107 rows=234584 loops=1)
+Hash Join  (cost=31210.35..61167.12 rows=235983 width=163) (actual time=436.240..738.077 rows=234584 loops=1)
   Output: w.id, w.title, a.author_id
   Hash Cond: (a.work_id = w.id)
-  Buffers: shared hit=772 read=16596, temp read=8928 written=8866
-  ->  Seq Scan on public.authorships a  (cost=0.00..11655.00 rows=235983 width=65) (actual time=0.043..112.975 rows=234584 loops=1)
+  Buffers: shared hit=1636 read=15732, temp read=8928 written=8866
+  ->  Seq Scan on public.authorships a  (cost=0.00..11655.00 rows=235983 width=65) (actual time=0.027..109.684 rows=234584 loops=1)
         Output: a.author_id, a.work_id
         Filter: a.is_corresponding
         Rows Removed by Filter: 265416
-        Buffers: shared hit=130 read=6525
-  ->  Hash  (cost=15589.60..15589.60 rows=487660 width=130) (actual time=445.046..445.046 rows=487660 loops=1)
+        Buffers: shared hit=290 read=6365
+  ->  Hash  (cost=15589.60..15589.60 rows=487660 width=130) (actual time=435.810..435.810 rows=487660 loops=1)
         Output: w.id, w.title
         Buckets: 32768  Batches: 32  Memory Usage: 2686kB
-        Buffers: shared hit=642 read=10071, temp written=8717
-        ->  Seq Scan on public.works w  (cost=0.00..15589.60 rows=487660 width=130) (actual time=0.010..158.461 rows=487660 loops=1)
+        Buffers: shared hit=1346 read=9367, temp written=8717
+        ->  Seq Scan on public.works w  (cost=0.00..15589.60 rows=487660 width=130) (actual time=0.010..152.981 rows=487660 loops=1)
               Output: w.id, w.title
-              Buffers: shared hit=642 read=10071
-Planning time: 0.311 ms
-Execution time: 763.764 ms
+              Buffers: shared hit=1346 read=9367
+Planning time: 0.340 ms
+Execution time: 752.782 ms

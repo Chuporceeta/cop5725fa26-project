@@ -1,8 +1,8 @@
 query,runs,cold_execution_ms,warm_median_execution_ms
-b01-lookup-author-by-id,5,0.15,0.04
-b02-lookup-work-by-title,5,304.11,236.56
-b03-range-works-by-year,5,245.46,214.31
-b04-range-work_topics-by-score,5,305.17,237.21
-b05-agg-work_topics-by-topic,5,1219.22,1212.70
-b06-agg-works-by-type,5,244.03,243.91
-b07-join-works-authorships,5,778.27,762.76
+b01-lookup-author-by-id,5,0.12,0.05
+b02-lookup-work-by-title,5,307.41,255.16
+b03-range-works-by-year,5,252.92,221.85
+b04-range-work_topics-by-score,5,312.21,428.23
+b05-agg-work_topics-by-topic,5,1421.18,1208.81
+b06-agg-works-by-type,5,241.05,239.92
+b07-join-works-authorships,5,1061.65,753.45
