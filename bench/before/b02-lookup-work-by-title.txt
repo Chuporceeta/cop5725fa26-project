@@ -1,0 +1,7 @@
+Seq Scan on public.works  (cost=0.00..16808.75 rows=1 width=134) (actual time=215.746..215.746 rows=0 loops=1)
+  Output: id, title, publication_date
+  Filter: (works.title = 'Music and Brain Circuitry: Strategies for Strengthening Evidence-Based Research for Music-Based Interventions'::text)
+  Rows Removed by Filter: 487660
+  Buffers: shared hit=161 read=10552
+Planning time: 0.109 ms
+Execution time: 215.773 ms
