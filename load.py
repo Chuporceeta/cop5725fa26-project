@@ -4,9 +4,10 @@ import psycopg
 import json
 import urllib.request
 import pandas as pd
+import time
 
 
-def fetch_data():
+def fetch_data(max_rows):
     WORKS = ("https://api.openalex.org/works?filter=primary_topic.field.id:fields/32,publication_year:2025"
         "&select=id,title,type,language,publication_date,authorships,locations,topics,funders"
         "&sample=800&seed=5725&per_page=200&page=%s")
@@ -30,6 +31,8 @@ def fetch_data():
     source_ids = set()
     topic_ids = set()
     funder_ids = set()
+    
+    num_rows = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     
     for i in range(1, 5):
         works = []
@@ -86,44 +89,70 @@ def fetch_data():
                     funders.append({"id":funder["id"], "name":funder["display_name"]})
                 funding.append({"work_id":work["id"], "funder_id":funder["id"]})
 
+        for attempt1 in range(1,4):
+            try:
+                with urllib.request.urlopen(WORKS % i) as response:
+                    loaded = json.load(response)
 
-        with urllib.request.urlopen(WORKS % i) as response:
-            loaded = json.load(response)
-
-            for work in loaded["results"]:
-                process(work)
-                                
-                with urllib.request.urlopen(CITATIONS % work['id'][21:]) as response:
-                    for reference in json.load(response)['results']:
-                        process(reference)
-                        references.append({"work_id":work["id"], "reference_id":reference['id']})
-                        num_references += 1
-                        print(f'\rProgress: {progress}/{loaded["meta"]["count"]} works fetched + {num_references} referenced works', end='', flush=True)
-                progress += 1
-                print(f'\rProgress: {progress}/{loaded["meta"]["count"]} works fetched + {num_references} referenced works', end='', flush=True)
-
+                    for work in loaded["results"]:
+                        process(work)
+                        
+                        for attempt2 in range(1,4):
+                            try:
+                                with urllib.request.urlopen(CITATIONS % work['id'][21:]) as response:
+                                    for reference in json.load(response)['results']:
+                                        process(reference)
+                                        references.append({"work_id":work["id"], "reference_id":reference['id']})
+                                        num_references += 1
+                                        print(f'\rProgress: {progress}/{loaded["meta"]["count"]} works fetched + {num_references} referenced works', end='', flush=True)
+                                progress += 1
+                                print(f'\rProgress: {progress}/{loaded["meta"]["count"]} works fetched + {num_references} referenced works', end='', flush=True)
+                                break
+                            except OSError:
+                                if attempt2 == 3:
+                                    raise
+                                time.sleep(2*attempt2)
+                break
+            except OSError:
+                if attempt1 == 3:
+                    raise
+                time.sleep(2*attempt1)
 
         pd.DataFrame(works).to_csv("data/raw/works.csv", mode='a',index=False,header=write_header)
+        num_rows[0] += len(works)
         pd.DataFrame(authors).to_csv("data/raw/authors.csv", mode='a',index=False,header=write_header)
+        num_rows[1] += len(authors)
         pd.DataFrame(authorships).to_csv("data/raw/authorships.csv", mode='a',index=False,header=write_header)
+        num_rows[2] += len(authorships)
         pd.DataFrame(institutions).to_csv("data/raw/institutions.csv", mode='a',index=False,header=write_header)
+        num_rows[3] += len(institutions)
         pd.DataFrame(affiliations).to_csv("data/raw/affiliations.csv", mode='a',index=False,header=write_header)
+        num_rows[4] += len(affiliations)
         pd.DataFrame(sources).to_csv("data/raw/sources.csv", mode='a',index=False,header=write_header)
+        num_rows[5] += len(sources)
         pd.DataFrame(locations).to_csv("data/raw/locations.csv", mode='a',index=False,header=write_header)
+        num_rows[6] += len(locations)
         pd.DataFrame(topics).to_csv("data/raw/topics.csv", mode='a',index=False,header=write_header)
+        num_rows[7] += len(topics)
         pd.DataFrame(work_topics).to_csv("data/raw/work_topics.csv", mode='a',index=False,header=write_header)
+        num_rows[8] += len(work_topics)
         pd.DataFrame(references).to_csv("data/raw/citations.csv", mode='a',index=False,header=write_header)
+        num_rows[9] += len(references)
         pd.DataFrame(funders).to_csv("data/raw/funders.csv", mode='a',index=False,header=write_header)
+        num_rows[10] += len(funders)
         pd.DataFrame(funding).to_csv("data/raw/funding.csv", mode='a',index=False,header=write_header)
+        num_rows[11] += len(funding)
         write_header = False
+        
+        if max(num_rows) > max_rows:
+            break
 
     print()
     for filename in ["works", "authors", "authorships", "institutions", "affiliations", "sources", "locations", "topics", "work_topics", "citations", "funders", "funding"]:
         with open(f"data/raw/{filename}.csv", 'r', encoding='utf-8') as f:
             print(f"{filename}: {sum(1 for line in f)-1} total rows fetched")
     print()
-
-
+    
 def get_samples():
     for filename in ["works", "authors", "authorships", "institutions", "affiliations", "sources", "locations", "topics", "work_topics", "citations", "funders", "funding"]:
         with open(f"data/raw/{filename}.csv", 'r', encoding='utf-8') as f:
@@ -131,9 +160,39 @@ def get_samples():
         with open(f"data/samples/{filename}.csv", 'w', encoding='utf-8') as f:
             f.write(sample)
 
+def augment_query(table, max_rows, rowcount):
+    multiply_count = (max_rows - rowcount) // rowcount
+    add_count = max_rows - rowcount
+    if table == 'works':
+        return f'INSERT INTO works SELECT id || n, title || n, type, language, publication_date FROM works CROSS JOIN generate_series(1, {multiply_count}) AS n'
+    if table == 'authors':
+        return f'INSERT INTO authors SELECT id || n, name || n FROM authors CROSS JOIN generate_series(1, {multiply_count}) AS n'
+    if table == 'sources':
+        return f'INSERT INTO sources SELECT id || n, name || n, type FROM sources CROSS JOIN generate_series(1, {multiply_count}) AS n'
+    if table == 'institutions':
+        return f'INSERT INTO institutions SELECT id || n, name || n, type FROM institutions CROSS JOIN generate_series(1, {multiply_count}) AS n'
+    if table == 'funders':
+        return f'INSERT INTO funders SELECT id || n, name || n FROM funders CROSS JOIN generate_series(1, {multiply_count}) AS n'
+    if table == 'topics':
+        return f'INSERT INTO topics SELECT id || n, name || n, subfield FROM topics CROSS JOIN generate_series(1, {multiply_count}) AS n'
+    if table == 'authorships':
+        return f"INSERT INTO authorships SELECT w.id, a.id, 'first', random()>0.5 FROM works w CROSS JOIN authors a WHERE NOT EXISTS (SELECT 1 FROM authorships existing WHERE existing.work_id = w.id AND existing.author_id = a.id) LIMIT {add_count}"
+    if table == 'affiliations':
+        return f"INSERT INTO affiliations SELECT w.id, i.id FROM works w CROSS JOIN institutions i WHERE NOT EXISTS (SELECT 1 FROM affiliations existing WHERE existing.work_id = w.id AND existing.institution_id = i.id) LIMIT {add_count}"
+    if table == 'locations':
+        return f"INSERT INTO locations SELECT w.id, s.id, random()>0.5, random()>0.5 FROM works w CROSS JOIN sources s WHERE NOT EXISTS (SELECT 1 FROM locations existing WHERE existing.work_id = w.id AND existing.source_id = s.id) LIMIT {add_count}"
+    if table == 'work_topics':
+        return f"INSERT INTO work_topics SELECT w.id, t.id, random() FROM works w CROSS JOIN topics t WHERE NOT EXISTS (SELECT 1 FROM work_topics existing WHERE existing.work_id = w.id AND existing.topic_id = t.id) LIMIT {add_count}"
+    if table == 'citations':
+        return f"INSERT INTO citations SELECT w.id, r.id FROM works w CROSS JOIN works r WHERE NOT EXISTS (SELECT 1 FROM citations existing WHERE existing.work_id = w.id AND existing.reference_id = r.id) AND w.id <> r.id LIMIT {add_count}"
+    if table == 'funding':
+        return f"INSERT INTO funding SELECT w.id, f.id FROM works w CROSS JOIN funders f WHERE NOT EXISTS (SELECT 1 FROM funding existing WHERE existing.work_id = w.id AND existing.funder_id = f.id) LIMIT {add_count}"
+    
+
 if __name__ == "__main__":
+    max_rows = int(os.environ.get("MAX_ROWS"))
     if "--no_fetch" not in sys.argv:
-        fetch_data()
+        fetch_data(max_rows)
         get_samples()
     
     with open("./schema.sql") as f:
@@ -143,6 +202,7 @@ if __name__ == "__main__":
         conn.execute(schema)
         conn.execute('SET client_encoding TO UTF8')        
         for table in ["works", "authors", "authorships", "institutions", "affiliations", "sources", "locations", "topics", "work_topics", "citations", "funders", "funding"]:
+            rowcount = 0
             with open(f"data/raw/{table}.csv", 'r', encoding='utf-8') as f:
                 conn.execute(f'CREATE TEMP TABLE tmp_{table} ON COMMIT DROP AS SELECT * FROM {table} WITH NO DATA')
                 with conn.cursor().copy(f"COPY tmp_{table} FROM STDIN WITH (FORMAT csv, HEADER)") as copy:
@@ -150,4 +210,13 @@ if __name__ == "__main__":
                         copy.write(line)
                 with conn.cursor() as cur:
                     cur.execute(f'INSERT INTO {table} SELECT * FROM tmp_{table} ON CONFLICT DO NOTHING')
-                    print(f'{cur.rowcount} rows inserted into table {table}')
+                    rowcount = cur.rowcount
+
+            if rowcount < max_rows:
+                with conn.cursor() as cur:
+                    cur.execute(augment_query(table, max_rows, rowcount))
+                    print(f'{rowcount} + {cur.rowcount} rows inserted into table {table}')
+            else:
+                print(f'{rowcount} rows inserted into table {table}')
+
+    
