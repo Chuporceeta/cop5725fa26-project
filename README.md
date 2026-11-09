@@ -58,4 +58,10 @@ An individual query can be run in the same way as described above. To run all th
 uv run --env-file .env analytics/run_queries.py
 ```
 
-Full query details are available in [analytics/README.md](analytics/README.md)
+Full query details are available in [analytics/README.md](analytics/README.md).
+
+## Project 3 Tuning
+
+The size of the tables in the database were too small for an index to be meaningful (tables ranged from ~2,000 to ~50,000 rows), so they were artificially scaled up to `MAX_ROWS=500000` (or slightly below it). All relationship tables were scaled up to exactly 500,000 rows, and the entity tables are similarly sized, with the two smallest being `authors` at 485,400 rows and `works` at 487,660 rows.
+
+Full details are available in [tuning.md](tuning.md).
