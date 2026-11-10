@@ -70,7 +70,31 @@ These queries meet all the pattern requirements and fit the design scenario of a
 
 ## Initial Measurements
 
+| Query                          | Plan                                                                                        | Bottleneck                                                                                                                                                        | Cold Time | Median Warm Time |
+| ------------------------------ | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- | ---------------- |
+| b01-lookup-author-by-id        | Index Scan using authors_pkey                                                               | The Index Scan, since there are no other steps to the query.                                                                                                      | 0.12ms    | 0.05ms           |
+| b02-lookup-work-by-title       | Seq Scan                                                                                    | The Seq Scan, since there are no other steps to the query.                                                                                                        | 307.41ms  | 255.16ms         |
+| b03-range-works-by-year        | Seq Scan followed by a HashAggregate and then a Sort                                        | The Seq Scan, which took ~193/201 of the total time.                                                                                                              | 252.92ms  | 221.85ms         |
+| b04-range-work_topics-by-score | Seq Scan followed by a Sort                                                                 | The Sort, which spilled to disk and took ~200/388 of the total time. This is only slightly more time than the Seq Scan though, so both steps were similarly slow. | 312.21ms  | 428.23ms         |
+| b05-agg-work_topics-by-topic   | a Seq Scan followed by a Sort, then a GroupAggregate, and then another Sort                 | The first Sort, which spilled to disk and took ~647/1174 of the total time.                                                                                       | 1421.18ms | 1208.81ms        |
+| b06-agg-works-by-type          | Seq Scan followed by a HashAggregate and then a Sort                                        | The HashAggregate, which took ~132/240 of the total time. The Seq Scan accounts for basically the rest of the time, at ~108/240.                                  | 241.05ms  | 239.92ms         |
+| b07-join-works-authorships     | Seq Scan on `works` followed by a Hash and a SeqScan on `authorships`, and then a Hash Join | The Hash, which took 32 batches and ~282/738 of the total time. The next-longest step was the Hash Join, which took ~193/738 of the total time.                   | 1061.65ms | 753.45ms         |
+
 ## Hypotheses and Interventions
+
+### b01-lookup-author-by-id
+
+### b02-lookup-work-by-title
+
+### b03-range-works-by-year
+
+### b04-range-work_topics-by-score
+
+### b05-agg-work_topics-by-topic
+
+### b06-agg-works-by-type
+
+### b07-join-works-authorships
 
 ## Final Measurements
 
