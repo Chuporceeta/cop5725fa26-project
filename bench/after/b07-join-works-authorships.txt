@@ -1,0 +1,14 @@
+Merge Join  (cost=11063.39..53310.90 rows=234400 width=163) (actual time=0.014..214.327 rows=234584 loops=1)
+  Output: w.id, w.title, a.author_id
+  Merge Cond: (w.id = a.work_id)
+  Buffers: shared hit=12590
+  ->  Index Only Scan using idx_works_id_title on public.works w  (cost=0.55..37822.45 rows=487660 width=130) (actual time=0.005..85.180 rows=487625 loops=1)
+        Output: w.id, w.title
+        Heap Fetches: 0
+        Buffers: shared hit=9890
+  ->  Index Only Scan using idx_authorships_corresponding on public.authorships a  (cost=0.42..11727.42 rows=234400 width=65) (actual time=0.005..41.321 rows=234584 loops=1)
+        Output: a.work_id, a.author_id
+        Heap Fetches: 0
+        Buffers: shared hit=2700
+Planning time: 0.347 ms
+Execution time: 225.867 ms

@@ -1,0 +1,6 @@
+Index Scan using idx_works_title on public.works  (cost=0.55..6.57 rows=1 width=134) (actual time=0.023..0.024 rows=1 loops=1)
+  Output: id, title, publication_date
+  Index Cond: (works.title = 'Gazing rituals in body dysmorphic disorder18'::text)
+  Buffers: shared hit=5
+Planning time: 0.147 ms
+Execution time: 0.055 ms

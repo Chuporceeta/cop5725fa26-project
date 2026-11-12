@@ -1,0 +1,8 @@
+query,runs,cold_execution_ms,warm_median_execution_ms
+b01-lookup-author-by-name,5,0.19,0.05
+b02-lookup-work-by-title,5,0.23,0.06
+b03-range-works-by-year,5,19.57,17.77
+b04-range-work_topics-by-score,5,306.77,139.47
+b05-agg-work_topics-by-topic,5,1085.79,539.94
+b06-agg-works-by-type,5,134.53,117.24
+b07-join-works-authorships,5,337.85,228.13

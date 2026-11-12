@@ -1,0 +1,6 @@
+Index Scan using idx_work_topics_score on public.work_topics  (cost=0.42..21083.18 rows=104738 width=70) (actual time=0.036..133.570 rows=102086 loops=1)
+  Output: work_id, topic_id, score
+  Index Cond: (work_topics.score > '0.8'::double precision)
+  Buffers: shared hit=100081
+Planning time: 0.201 ms
+Execution time: 146.072 ms

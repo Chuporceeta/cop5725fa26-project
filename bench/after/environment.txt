@@ -1,0 +1,56 @@
+client_os                            Windows-11-10.0.26300-SP0
+client_python                        3.13.1
+postgresql_version                   PostgreSQL 9.6.24 on x86_64-pc-linux-gnu (Debian 9.6.24-1.pgdg90+1), compiled by gcc (Debian 6.3.0-18+deb9u1) 6.3.0 20170516, 64-bit
+database                             cop5725fa26_project
+database_size                        1464 MB
+server_started                       2026-11-06 15:04:23.862647+00
+autovacuum                           on
+default_statistics_target            100
+effective_cache_size                 4GB
+effective_io_concurrency             1
+enable_bitmapscan                    on
+enable_indexscan                     on
+enable_seqscan                       on
+huge_pages                           try
+maintenance_work_mem                 64MB
+max_connections                      100
+max_parallel_workers_per_gather      0
+max_worker_processes                 8
+random_page_cost                     3
+seq_page_cost                        1
+server_version                       9.6.24
+shared_buffers                       128MB
+track_io_timing                      off
+work_mem                             4MB
+table:affiliations                   500000 rows, 106 MB, last analyze 2026-11-12 01:24:04.126192+00
+table:authors                        485400 rows, 92 MB, last analyze 2026-11-12 01:24:03.203747+00
+table:authorships                    500000 rows, 133 MB, last analyze 2026-11-12 01:24:03.639685+00
+table:citations                      500000 rows, 109 MB, last analyze 2026-11-12 01:24:05.097767+00
+table:funders                        498060 rows, 89 MB, last analyze 2026-11-12 01:24:05.578241+00
+table:funding                        500000 rows, 116 MB, last analyze 2026-11-12 01:24:05.738833+00
+table:institutions                   493650 rows, 89 MB, last analyze 2026-11-12 01:24:03.974115+00
+table:locations                      500000 rows, 106 MB, last analyze 2026-11-12 01:24:04.592424+00
+table:sources                        496512 rows, 94 MB, last analyze 2026-11-12 01:24:04.427151+00
+table:topics                         499647 rows, 96 MB, last analyze 2026-11-12 01:24:04.763759+00
+table:work_topics                    500000 rows, 147 MB, last analyze 2026-11-12 01:24:04.944819+00
+table:works                          487660 rows, 279 MB, last analyze 2026-11-12 01:24:05.423281+00
+index:affiliations_pkey              affiliations, 58 MB
+index:authors_pkey                   authors, 35 MB
+index:authorships_pkey               authorships, 59 MB
+index:citations_pkey                 citations, 61 MB
+index:funders_pkey                   funders, 39 MB
+index:funding_pkey                   funding, 68 MB
+index:idx_authors_name               authors, 18 MB
+index:idx_authorships_corresponding  authorships, 21 MB
+index:idx_work_topics_score          work_topics, 11 MB
+index:idx_work_topics_topic          work_topics, 24 MB
+index:idx_works_id_title             works, 79 MB
+index:idx_works_title                works, 60 MB
+index:idx_works_type                 works, 11 MB
+index:idx_works_year                 works, 10 MB
+index:institutions_pkey              institutions, 37 MB
+index:locations_pkey                 locations, 58 MB
+index:sources_pkey                   sources, 39 MB
+index:topics_pkey                    topics, 35 MB
+index:work_topics_pkey               work_topics, 65 MB
+index:works_pkey                     works, 35 MB

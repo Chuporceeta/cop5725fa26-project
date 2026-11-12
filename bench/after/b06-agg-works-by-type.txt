@@ -1,0 +1,15 @@
+Sort  (cost=13960.29..13960.35 rows=21 width=16) (actual time=124.415..124.417 rows=22 loops=1)
+  Output: type, (count(*))
+  Sort Key: (count(*)) DESC
+  Sort Method: quicksort  Memory: 26kB
+  Buffers: shared hit=1397
+  ->  GroupAggregate  (cost=0.42..13959.83 rows=21 width=16) (actual time=92.517..124.398 rows=22 loops=1)
+        Output: type, count(*)
+        Group Key: works.type
+        Buffers: shared hit=1397
+        ->  Index Only Scan using idx_works_type on public.works  (cost=0.42..11521.32 rows=487660 width=8) (actual time=0.015..58.688 rows=487660 loops=1)
+              Output: type
+              Heap Fetches: 0
+              Buffers: shared hit=1397
+Planning time: 0.087 ms
+Execution time: 124.446 ms

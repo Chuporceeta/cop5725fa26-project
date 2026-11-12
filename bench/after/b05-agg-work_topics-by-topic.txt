@@ -1,0 +1,15 @@
+Sort  (cost=45804.50..46350.75 rows=218501 width=38) (actual time=436.996..513.458 rows=460490 loops=1)
+  Output: topic_id, (count(*))
+  Sort Key: (count(*)) DESC
+  Sort Method: external merge  Disk: 22512kB
+  Buffers: shared hit=3016, temp read=2815 written=2815
+  ->  GroupAggregate  (cost=0.42..21302.43 rows=218501 width=38) (actual time=0.025..254.485 rows=460490 loops=1)
+        Output: topic_id, count(*)
+        Group Key: work_topics.topic_id
+        Buffers: shared hit=3016
+        ->  Index Only Scan using idx_work_topics_topic on public.work_topics  (cost=0.42..16617.42 rows=500000 width=30) (actual time=0.020..76.427 rows=500000 loops=1)
+              Output: topic_id
+              Heap Fetches: 0
+              Buffers: shared hit=3016
+Planning time: 0.109 ms
+Execution time: 540.551 ms
