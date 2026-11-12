@@ -64,4 +64,22 @@ Full query details are available in [analytics/README.md](analytics/README.md).
 
 The size of the tables in the database were too small for an index to be meaningful (tables ranged from ~2,000 to ~50,000 rows), so they were artificially scaled up to `MAX_ROWS=500000` (or slightly below it). All relationship tables were scaled up to exactly 500,000 rows, and the entity tables are similarly sized, with the two smallest being `authors` at 485,400 rows and `works` at 487,660 rows.
 
+To run the before and after benchmarks on a fresh database, run the following commands (on Linux):
+
+```
+cp .env.example .env            # then edit DATABASE_URL
+uv sync
+uv run --env-file .env load.py  # Project 1 loader, into an empty database
+uv run --env-file .env bench/benchmark.py before
+set -a; source .env; set +a
+psql "$DATABASE_URL" -f schema-changes.sql
+uv run --env-file .env bench/benchmark.py after
+```
+
+The top three query improvements, based on the percent change in the median warm time are:
+
+1. b01-lookup-author-by-name: 191.39ms to 0.05ms (99.97% decrease) after a btree index
+2. b02-lookup-work-by-title: 231.28ms to 0.06ms (99.97% decrease) after a btree index
+3. b03-range-works-by-year: 259.19ms to 17.77ms (93.14% decrease) after a btree index
+
 Full details are available in [tuning.md](tuning.md).
