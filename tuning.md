@@ -82,19 +82,37 @@ These queries meet all the pattern requirements and fit the design scenario of a
 
 ## Hypotheses and Interventions
 
-### b01-lookup-author-by-id
+\*Note: The setup of this project does not allow for changing `work_mem` for one query without that change also affecting all the other queries (doing so would require making the change inside the query file, but then the before/after benchmark won't work), so any potential improvements using `work_mem` mentioned here are ommitted in the actual changes. Changing `random_page_cost` faces this same issue, but it doesn't slow down any of my queries, so that change is allowed.
+
+### b01-lookup-author-by-name
+
+The bottleneck was the Seq Scan, so I created a btree index on `author.name`. This changed the Seq Scan to an Index Scan, which significantly improved the timing.
 
 ### b02-lookup-work-by-title
 
+The bottleneck was the Seq Scan, so I created a btree index on `works.title`. This changed the Seq Scan to an Index Scan, which significantly improved the timing.
+
 ### b03-range-works-by-year
+
+The bottleneck was the Seq Scan, so I created a btree index on `works.publication_date`. This changed the Seq Scan to a Bitmap Index Scan followed by a Bitmap Heap Scan, which significantly improved the timing.
 
 ### b04-range-work_topics-by-score
 
+The bottleneck was the Sort, though the Seq Scan was similarly slow. I created a btree index on `work_topics.score` to change the Seq Scan to a Bitmap Index Scan and Bitmap Heap Scan, which meaningfully improved the timing but remained slow due to the Sort. Increasing `work_mem` would allow the Sort to not spill to disk so much (or at all), improving the timing. Alternatively, if random reads are fast enough (and the random page cost is lowered accordingly), PostgreSQL finds that just using an Index Scan yields even greater speedup.
+
 ### b05-agg-work_topics-by-topic
+
+The bottleneck was the first Sort. Creating a btree index on `work_topics.topic` changed the Seq Scan and Sort to an Index Only Scan. This improved the time significantly, but the query remains somewhat slow due to the second Sort (the only one now), since it spills to disk. Notably, the Index Only Scan was initially still fetching everything from the heap, so the speedup was much smaller; running VACUUM helped PostgreSQL use the index properly, causing heap fetches to go to 0 and providing a much better timing improvement. Increasing `work_mem` to speed up the Sort ends up slowing down the whole query, since the planner switches back to the old plan, instead of using the index.
 
 ### b06-agg-works-by-type
 
+The bottleneck was the HashAggregate, though the Seq Scan was similarly slow. Creating a btree index on `works.type` changed the Seq Scan and HashAggregate to an Index Only Scan and GroupAggregate, which halved the time needed. Notably, creating the index initially did nothing; similary to the previous query, running VACUUM after creating the index was necessary for the planner to realize it could do an Index Only Scan.
+
 ### b07-join-works-authorships
+
+The bottleneck was the Hash, since it spilled to disk. Increasing `work_mem` to 128MB allows the Hash to run in a single batch without spilling to disk, though at a much higher memory cost. Interestingly, while this does speed up the Hash, it does not do so significantly (283ms -> 224ms); the Hash Join is also now able to run without spilling to disk at all, so it also sees some speedup - in fact, more than the Hash (193ms -> 95ms).
+
+Creating a partial index on `authorships.work_id` and `authorships.author_id` where `authorships.is_corresponding` did nothing - the plan stayed the same. However, disabling Seq Scans to force the planner to use a Merge Join with an Index Only Scan on `authorships` and an Index Scan on `works` showed that this plan was in fact faster, but PostgreSQL estimated its cost to be higher than the other plan. Additionally creating a multicolumn index on `works.id` and `works.title` so as to be able to use two Index Only Scans sped it up even more, but cost estimate remained higher, so the planner continued to choose the same plan with Seq Scans and a Hash Join. Rather than permanently disabling Seq Scans, I found that lowering the random page cost from 4 to 3 (the same change as for b04) causes the estimated cost of the Merge Join plan to be lower and thus lets the planner choose that plan, providing significant speedup.
 
 ## Final Measurements
 
