@@ -22,18 +22,18 @@ server_version                   9.6.24
 shared_buffers                   128MB
 track_io_timing                  off
 work_mem                         4MB
-table:affiliations               500000 rows, 106 MB, last analyze 2026-11-09 19:39:03.897341+00
-table:authors                    485400 rows, 74 MB, last analyze 2026-11-09 19:37:46.797622+00
-table:authorships                500000 rows, 111 MB, last analyze 2026-11-09 19:38:07.569569+00
-table:citations                  500000 rows, 109 MB, last analyze 2026-11-09 19:40:43.995856+00
-table:funders                    498060 rows, 89 MB, last analyze 2026-11-09 19:41:09.507457+00
-table:funding                    500000 rows, 116 MB, last analyze 2026-11-09 19:41:22.186254+00
-table:institutions               493650 rows, 89 MB, last analyze 2026-11-09 19:38:28.4598+00
-table:locations                  500000 rows, 106 MB, last analyze 2026-11-09 19:39:47.356096+00
-table:sources                    496512 rows, 94 MB, last analyze 2026-11-09 19:39:15.347395+00
-table:topics                     499647 rows, 96 MB, last analyze 2026-11-09 19:40:19.062194+00
-table:work_topics                500000 rows, 113 MB, last analyze 2026-11-09 19:40:27.665034+00
-table:works                      487660 rows, 118 MB, last analyze 2026-11-09 19:41:32.070792+00
+table:affiliations               500000 rows, 106 MB, last analyze 2026-11-12 01:23:17.112118+00
+table:authors                    485400 rows, 74 MB, last analyze 2026-11-12 01:23:16.305764+00
+table:authorships                500000 rows, 111 MB, last analyze 2026-11-12 01:23:16.668186+00
+table:citations                  500000 rows, 109 MB, last analyze 2026-11-12 01:23:18.020398+00
+table:funders                    498060 rows, 89 MB, last analyze 2026-11-12 01:23:18.393596+00
+table:funding                    500000 rows, 116 MB, last analyze 2026-11-12 01:23:18.547516+00
+table:institutions               493650 rows, 89 MB, last analyze 2026-11-12 01:23:16.964534+00
+table:locations                  500000 rows, 106 MB, last analyze 2026-11-12 01:23:17.54313+00
+table:sources                    496512 rows, 94 MB, last analyze 2026-11-12 01:23:17.380415+00
+table:topics                     499647 rows, 96 MB, last analyze 2026-11-12 01:23:17.708551+00
+table:work_topics                500000 rows, 113 MB, last analyze 2026-11-12 01:23:17.869024+00
+table:works                      487660 rows, 118 MB, last analyze 2026-11-12 01:23:18.23571+00
 index:affiliations_pkey          affiliations, 58 MB
 index:authors_pkey               authors, 35 MB
 index:authorships_pkey           authorships, 59 MB

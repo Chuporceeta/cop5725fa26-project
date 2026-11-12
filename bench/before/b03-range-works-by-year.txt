@@ -1,16 +1,16 @@
-Sort  (cost=18483.33..18494.60 rows=4507 width=16) (actual time=201.067..201.067 rows=6 loops=1)
+Sort  (cost=18472.47..18483.56 rows=4436 width=16) (actual time=242.556..242.556 rows=6 loops=1)
   Output: (date_part('month'::text, (publication_date)::timestamp without time zone)), (count(*))
   Sort Key: (date_part('month'::text, (works.publication_date)::timestamp without time zone))
   Sort Method: quicksort  Memory: 25kB
-  Buffers: shared hit=1026 read=9687
-  ->  HashAggregate  (cost=18142.20..18209.81 rows=4507 width=16) (actual time=201.039..201.053 rows=6 loops=1)
+  Buffers: shared hit=290 read=10423
+  ->  HashAggregate  (cost=18137.22..18203.76 rows=4436 width=16) (actual time=242.518..242.533 rows=6 loops=1)
         Output: (date_part('month'::text, (publication_date)::timestamp without time zone)), count(*)
         Group Key: date_part('month'::text, (works.publication_date)::timestamp without time zone)
-        Buffers: shared hit=1026 read=9687
-        ->  Seq Scan on public.works  (cost=0.00..18085.05 rows=11430 width=8) (actual time=0.041..192.707 rows=13616 loops=1)
+        Buffers: shared hit=290 read=10423
+        ->  Seq Scan on public.works  (cost=0.00..18082.56 rows=10932 width=8) (actual time=0.109..231.874 rows=13616 loops=1)
               Output: date_part('month'::text, (publication_date)::timestamp without time zone)
               Filter: ((works.publication_date >= '2025-07-01'::date) AND (works.publication_date <= '2025-12-31'::date))
               Rows Removed by Filter: 474044
-              Buffers: shared hit=1026 read=9687
-Planning time: 0.186 ms
-Execution time: 201.123 ms
+              Buffers: shared hit=290 read=10423
+Planning time: 0.270 ms
+Execution time: 242.630 ms

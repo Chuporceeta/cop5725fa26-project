@@ -26,18 +26,18 @@ PostgreSQL runs on the CISE Storm server. This is a shared server, and is a diff
 
 | Table        | Size                | Last Analyze                  |
 | ------------ | ------------------- | ----------------------------- |
-| affiliations | 500000 rows, 106 MB | 2026-11-09 19:39:03.897341+00 |
-| authors      | 485400 rows, 74 MB  | 2026-11-09 19:37:46.797622+00 |
-| authorships  | 500000 rows, 111 MB | 2026-11-09 19:38:07.569569+00 |
-| citations    | 500000 rows, 109 MB | 2026-11-09 19:40:43.995856+00 |
-| funders      | 498060 rows, 89 MB  | 2026-11-09 19:41:09.507457+00 |
-| funding      | 500000 rows, 116 MB | 2026-11-09 19:41:22.186254+00 |
-| institutions | 493650 rows, 89 MB  | 2026-11-09 19:38:28.4598+00   |
-| locations    | 500000 rows, 106 MB | 2026-11-09 19:39:47.356096+00 |
-| sources      | 496512 rows, 94 MB  | 2026-11-09 19:39:15.347395+00 |
-| topics       | 499647 rows, 96 MB  | 2026-11-09 19:40:19.062194+00 |
-| work_topics  | 500000 rows, 113 MB | 2026-11-09 19:40:27.665034+00 |
-| works        | 487660 rows, 118 MB | 2026-11-09 19:41:32.070792+00 |
+| affiliations | 500000 rows, 106 MB | 2026-11-12 01:23:17.112118+00 |
+| authors      | 485400 rows, 74 MB  | 2026-11-12 01:23:16.305764+00 |
+| authorships  | 500000 rows, 111 MB | 2026-11-12 01:23:16.668186+00 |
+| citations    | 500000 rows, 109 MB | 2026-11-12 01:23:18.020398+00 |
+| funders      | 498060 rows, 89 MB  | 2026-11-12 01:23:18.393596+00 |
+| funding      | 500000 rows, 116 MB | 2026-11-12 01:23:18.547516+00 |
+| institutions | 493650 rows, 89 MB  | 2026-11-12 01:23:16.964534+00 |
+| locations    | 500000 rows, 106 MB | 2026-11-12 01:23:17.54313+00  |
+| sources      | 496512 rows, 94 MB  | 2026-11-12 01:23:17.380415+00 |
+| topics       | 499647 rows, 96 MB  | 2026-11-12 01:23:17.708551+00 |
+| work_topics  | 500000 rows, 113 MB | 2026-11-12 01:23:17.869024+00 |
+| works        | 487660 rows, 118 MB | 2026-11-12 01:23:18.23571+00  |
 
 | Index             | Table        | Size  |
 | ----------------- | ------------ | ----- |
@@ -66,19 +66,19 @@ The questions for the 7 benchmark queries are:
 - (Aggregation) How many works are there of each type?
 - (Join) Who is the corresponding author for each work?
 
-These queries meet all the pattern requirements and fit the design scenario of a literature-mapping tool for students. Any such tool must surely support searches of works or authors by name, getting counts of works, either over a range or in a specific category, is common for showing the number of results in a search and showing the size of a category, filtering by topic score allows students to find highly relevant works, and the works-authorships join is required for anything involving both a work and its authors, for example, when finding the corresponding author to reach out to with questions about the work.
+These queries meet all the pattern requirements and fit the design scenario of a literature-mapping tool for students. Any such tool must surely support searches of works or authors by name; getting counts of works, either over a range or in a specific category, is common for showing the number of results in a search and showing the size of a category; filtering by topic score allows students to find highly relevant works; and, the works-authorships join is required for anything involving both a work and its authors, for example, when finding the corresponding author to reach out to with questions about the work.
 
 ## Initial Measurements
 
-| Query                          | Plan                                                                                        | Bottleneck                                                                                                                                                        | Cold Time | Median Warm Time |
-| ------------------------------ | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- | ---------------- |
-| b01-lookup-author-by-id        | Index Scan using authors_pkey                                                               | The Index Scan, since there are no other steps to the query.                                                                                                      | 0.12ms    | 0.05ms           |
-| b02-lookup-work-by-title       | Seq Scan                                                                                    | The Seq Scan, since there are no other steps to the query.                                                                                                        | 307.41ms  | 255.16ms         |
-| b03-range-works-by-year        | Seq Scan followed by a HashAggregate and then a Sort                                        | The Seq Scan, which took ~193/201 of the total time.                                                                                                              | 252.92ms  | 221.85ms         |
-| b04-range-work_topics-by-score | Seq Scan followed by a Sort                                                                 | The Sort, which spilled to disk and took ~200/388 of the total time. This is only slightly more time than the Seq Scan though, so both steps were similarly slow. | 312.21ms  | 428.23ms         |
-| b05-agg-work_topics-by-topic   | a Seq Scan followed by a Sort, then a GroupAggregate, and then another Sort                 | The first Sort, which spilled to disk and took ~647/1174 of the total time.                                                                                       | 1421.18ms | 1208.81ms        |
-| b06-agg-works-by-type          | Seq Scan followed by a HashAggregate and then a Sort                                        | The HashAggregate, which took ~132/240 of the total time. The Seq Scan accounts for basically the rest of the time, at ~108/240.                                  | 241.05ms  | 239.92ms         |
-| b07-join-works-authorships     | Seq Scan on `works` followed by a Hash and a SeqScan on `authorships`, and then a Hash Join | The Hash, which took 32 batches and ~282/738 of the total time. The next-longest step was the Hash Join, which took ~193/738 of the total time.                   | 1061.65ms | 753.45ms         |
+| Query                          | Plan                                                                                        | Bottleneck                                                                                                     | Cold Time | Median Warm Time |
+| ------------------------------ | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------- | ---------------- |
+| b01-lookup-author-by-name      | Seq Scan                                                                                    | The Seq Scan, since there are no other steps to the plan.                                                      | 192.59ms  | 191.39ms         |
+| b02-lookup-work-by-title       | Seq Scan                                                                                    | The Seq Scan, since there are no other steps to the plan.                                                      | 277.3ms   | 231.28ms         |
+| b03-range-works-by-year        | Seq Scan followed by a HashAggregate and then a Sort                                        | The Seq Scan, which took ~232/243ms.                                                                           | 316.18ms  | 259.19ms         |
+| b04-range-work_topics-by-score | Seq Scan followed by a Sort                                                                 | The Sort spilled to disk but is only 5ms slower than the Seq Scan, so both steps are slow.                     | 329.69ms  | 269.86ms         |
+| b05-agg-work_topics-by-topic   | Seq Scan followed by a Sort, then a GroupAggregate, and then another Sort                   | The first Sort, which spilled to disk and took ~651/1182ms.                                                    | 1232.76ms | 1214.97ms        |
+| b06-agg-works-by-type          | Seq Scan followed by a HashAggregate and then a Sort                                        | The HashAggregate, which took ~133/241ms. The Seq Scan accounts for basically the rest of the time, at ~108ms. | 242ms     | 241.55ms         |
+| b07-join-works-authorships     | Seq Scan on `works` followed by a Hash and a SeqScan on `authorships`, and then a Hash Join | The Hash, which took 32 batches and ~288/730ms. The next-longest step was the Hash Join, which took ~188ms.    | 803.33ms  | 897.87ms         |
 
 ## Hypotheses and Interventions
 

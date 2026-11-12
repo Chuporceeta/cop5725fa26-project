@@ -1,0 +1,7 @@
+Seq Scan on public.authors  (cost=0.00..11063.50 rows=1 width=18) (actual time=0.668..190.751 rows=1 loops=1)
+  Output: name
+  Filter: (authors.name = 'Kate N. Bishop4'::text)
+  Rows Removed by Filter: 485399
+  Buffers: shared hit=128 read=4868
+Planning time: 0.170 ms
+Execution time: 190.794 ms

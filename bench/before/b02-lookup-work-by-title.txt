@@ -1,7 +1,7 @@
-Seq Scan on public.works  (cost=0.00..16808.75 rows=1 width=134) (actual time=123.419..231.740 rows=1 loops=1)
+Seq Scan on public.works  (cost=0.00..16808.75 rows=1 width=134) (actual time=105.745..208.308 rows=1 loops=1)
   Output: id, title, publication_date
   Filter: (works.title = 'Gazing rituals in body dysmorphic disorder18'::text)
   Rows Removed by Filter: 487659
-  Buffers: shared hit=866 read=9847
-Planning time: 0.119 ms
-Execution time: 231.773 ms
+  Buffers: shared hit=130 read=10583
+Planning time: 0.145 ms
+Execution time: 208.348 ms
