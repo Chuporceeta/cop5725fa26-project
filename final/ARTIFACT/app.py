@@ -110,7 +110,7 @@ if __name__ == '__main__':
         )
         line = alt.Chart(authors).mark_line().encode(
             x=alt.X("year:Q"),
-            y=alt.Y("avg_cnt:Q", title="Number of Authors"),
+            y=alt.Y("avg_cnt:Q", title="Avg Number of Authors per Work"),
             tooltip=["year:Q", "avg_cnt:Q"]
         )
         st.altair_chart(alt.layer(bars, line))
