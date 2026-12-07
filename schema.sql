@@ -47,7 +47,7 @@ CREATE TABLE authorships (
     work_id text REFERENCES works(id) NOT NULL,
     author_id text REFERENCES authors(id) NOT NULL,
     PRIMARY KEY (work_id, author_id),
-    author_position text NOT NULL,
+    author_position text,
     is_corresponding boolean NOT NULL
 );
 COMMENT ON TABLE authorships IS 'An authorship is the join between a work and one of its authors.';

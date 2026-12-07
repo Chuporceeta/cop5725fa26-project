@@ -22,6 +22,8 @@ My database consists of 12 tables, representing 6 entities and 6 many-to-many re
 
 Since there are over 7 million works in Psychology available on OpenAlex, and the API only allows for 1000 requests per day, with each request only returning at most 200 results, I use a subset of the data slice. Namely, a seeded sample of 800 works in Psychology published in 2025 plus up to the first 200 works they each reference is used to fill `works`. The other entity tables are all filled from their relationships to the pulled works (e.g. `authors` contains only those authors who wrote one of the pulled works, `institutions` contains only those institutions which are affiliated with one of the pulled works, etc.). This yields a total 12648 works, 40052 authors, 7627 institutions, 4727 sources, 2029 topics, and 2523 funders, plus the numerous relationships between them.
 
+Update 12/7: The same sample + referenced works now yields 15730 works, 45916 authors, 7077 institutions, 6228 sources, 1769 topics, and 2805 funders. The seed for the sample remains the same, so the changes must come from OpenAlex changing/updating their data in some way.
+
 ### Loading data
 
 Running `uv run --env-file .env load.py` automatically pulls the data from the OpenAlex API, stores it as 12 separate csv files in `data/raw`, saves the 1000-row samples in `data/samples` and then copies that data into the PostgreSQL database. Note that the raw csv files do not necessarily follow the schema. In particular, duplicate PKs may be present, which are resolved when uploading to the database by ignoring conflicting rows (`INSERT ... ON CONFLICT DO NOTHING`).

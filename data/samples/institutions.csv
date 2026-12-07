@@ -1,1001 +1,1001 @@
 id,name,type
-https://openalex.org/I72872986,Universidade Federal do Pampa,education
-https://openalex.org/I16371252,Universidade de Passo Fundo,education
-https://openalex.org/I99297268,University of Hassan II Casablanca,education
-https://openalex.org/I16269868,Santa Clara University,education
-https://openalex.org/I110525433,"Islamic Azad University, Tehran",education
-https://openalex.org/I41775361,Islamic Azad University Central Tehran Branch,education
-https://openalex.org/I140172145,University of Connecticut,education
-https://openalex.org/I87482320,University of Management and Technology,education
-https://openalex.org/I16076960,COMSATS University Islamabad,education
-https://openalex.org/I160968435,University of Sargodha,education
-https://openalex.org/I5343935,Guilin University of Electronic Technology,education
-https://openalex.org/I9736820,École de Technologie Supérieure,education
-https://openalex.org/I23075662,Taibah University,education
-https://openalex.org/I29891158,University of Sharjah,education
-https://openalex.org/I105094715,National Institute of Technology Kurukshetra,education
-https://openalex.org/I154851008,Indian Institute of Technology Roorkee,education
-https://openalex.org/I99729588,Indian Institute of Technology Bhubaneswar,education
-https://openalex.org/I4391012626,King Salman International University,education
-https://openalex.org/I63601056,Menoufia University,education
-https://openalex.org/I142024983,Prince Sultan University,education
-https://openalex.org/I106778892,Princess Nourah bint Abdulrahman University,education
-https://openalex.org/I332011152,Universidad Distrital Francisco José de Caldas,education
-https://openalex.org/I16292982,National Institute of Technology Rourkela,education
-https://openalex.org/I121883995,Johannes Kepler University of Linz,education
-https://openalex.org/I1322300227,Audi (Germany),company
-https://openalex.org/I4210106192,Technische Hochschule Ingolstadt,education
-https://openalex.org/I1294671590,Centre National de la Recherche Scientifique,government
-https://openalex.org/I21491767,Aix-Marseille Université,education
-https://openalex.org/I268709337,PSA Peugeot Citroën (France),company
-https://openalex.org/I4210129871,Institut des Sciences du Mouvement Etienne-Jules Marey,facility
-https://openalex.org/I154632036,Misr University for Science and Technology,education
-https://openalex.org/I253188195,Deenbandhu Chhotu Ram University of Science and Technology,education
-https://openalex.org/I80543232,K. N. Toosi University of Technology,education
-https://openalex.org/I4405287318,"Institute of Industrial Science, The University of Tokyo",facility
-https://openalex.org/I74801974,The University of Tokyo,education
-https://openalex.org/I4210110524,Nissan (Japan),company
-https://openalex.org/I145286018,SRM Institute of Science and Technology,education
-https://openalex.org/I138876546,Vels University,education
-https://openalex.org/I43814544,Sathyabama Institute of Science and Technology,education
-https://openalex.org/I75357094,National Yunlin University of Science and Technology,education
-https://openalex.org/I4210121980,École Normale Supérieure de l'Enseignement Technique de Mohammedia,education
-https://openalex.org/I4210164065,Université Hassan II Mohammedia,education
-https://openalex.org/I185852735,University of Lancashire,education
-https://openalex.org/I4210095320,Thales (Canada),company
-https://openalex.org/I43406934,Université Laval,education
-https://openalex.org/I204722609,Queen's University,education
-https://openalex.org/I2800753926,Kingston General Hospital,healthcare
-https://openalex.org/I4210146563,Centre intégré de santé et de services sociaux de Chaudière-Appalaches,healthcare
-https://openalex.org/I4392738268,Centre intégré universitaire de santé et de services sociaux de la Capitale-Nationale,healthcare
-https://openalex.org/I4405276890,Centre de recherche de Santé Québec Chaudière-Appalaches,facility
-https://openalex.org/I4405287090,VITAM - Centre de recherche en santé durable,facility
-https://openalex.org/I205133468,Universitas Airlangga,education
-https://openalex.org/I142899784,University of Sfax,education
-https://openalex.org/I4210119561,Digital Research Centre of Sfax,facility
-https://openalex.org/I4210119061,Institut de Recherche en Informatique de Toulouse,facility
-https://openalex.org/I4387153255,"École Nationale Supérieure d'Électrotechnique, d'Électronique, d'Informatique, d'Hydraulique et des Télécommunications",education
-https://openalex.org/I4405258862,Université de Toulouse,education
-https://openalex.org/I95793202,Otto-von-Guericke-Universität Magdeburg,education
-https://openalex.org/I119856527,Cadi Ayyad University,education
-https://openalex.org/I4210145365,Université Hassan 1er,education
-https://openalex.org/I39555362,University of Warwick,education
-https://openalex.org/I4405277610,Veritas University College,education
-https://openalex.org/I4405276630,Institut Studi Islam Muhammadiyah Pacitan,education
-https://openalex.org/I91633459,Middle East University,education
-https://openalex.org/I130343225,Universiti Putra Malaysia,education
-https://openalex.org/I82724352,Universiti Teknologi MARA,education
-https://openalex.org/I4210138650,Universiti Teknologi MARA System,education
-https://openalex.org/I885383172,National University of Malaysia,education
-https://openalex.org/I4405276407,Sekolah Tinggi Ilmu Agama Buddha Smaratungga,education
-https://openalex.org/I153562115,Syarif Hidayatullah State Islamic University Jakarta,education
-https://openalex.org/I16197041,Cyprus International University,education
-https://openalex.org/I103703290,Sakarya University,education
-https://openalex.org/I4405258144,Sekolah Tinggi Agama Buddha Negeri Raden Wijaya Wonogiri,education
-https://openalex.org/I23758234,Universitas Negeri Surabaya,education
-https://openalex.org/I4387154281,Institut Nalanda,education
-https://openalex.org/I4210142845,Hanyang University Seoul Hospital,healthcare
-https://openalex.org/I51226738,Dong-A University,education
-https://openalex.org/I4210160144,The Catholic University of Korea Seoul St. Mary's Hospital,healthcare
-https://openalex.org/I87111246,Catholic University of Korea,education
-https://openalex.org/I170201317,University of Pittsburgh,education
-https://openalex.org/I19648265,Wright State University,education
-https://openalex.org/I2802221309,Kettering Medical Center,healthcare
-https://openalex.org/I4210131414,Dayton VA Medical Center,healthcare
-https://openalex.org/I28166907,Karolinska Institutet,education
+https://openalex.org/I200777214,National and Kapodistrian University of Athens,education
+https://openalex.org/I4210101191,Euromedica,healthcare
+https://openalex.org/I40479246,Technological Educational Institute of Athens,education
+https://openalex.org/I4405276226,Universitas Panca Sakti Bekasi,education
+https://openalex.org/I181085462,Sunan Kalijaga State Islamic University Yogyakarta,education
+https://openalex.org/I3133421993,State University of Jakarta,education
+https://openalex.org/I4210090826,Universitas Pendidikan Ganesha,education
+https://openalex.org/I245308123,Universitas Negeri Padang,education
+https://openalex.org/I4429535,State University of Makassar,education
+https://openalex.org/I9341345,University of Lübeck,education
+https://openalex.org/I76835614,University of Missouri,education
+https://openalex.org/I96673099,Technical University of Denmark,education
+https://openalex.org/I864998749,Indian Institute of Management Mumbai,education
+https://openalex.org/I98461037,Tecnológico de Monterrey,education
+https://openalex.org/I151746483,University of Waterloo,education
+https://openalex.org/I132118926,AIT Austrian Institute of Technology GmbH,facility
+https://openalex.org/I3149230897,Institute For Defense Analyses,nonprofit
+https://openalex.org/I205158640,University of Skövde,education
+https://openalex.org/I73417466,Coventry University,education
+https://openalex.org/I131729948,University of Salerno,education
+https://openalex.org/I1174212,University of Southern California,education
 https://openalex.org/I90267481,Umeå University,education
-https://openalex.org/I4210128080,Keimyung University Dongsan Medical Center,healthcare
-https://openalex.org/I4405261187,Keimyung University Dongsan Hospital,healthcare
-https://openalex.org/I52010207,Keimyung University,education
-https://openalex.org/I901861585,Vanderbilt University Medical Center,healthcare
-https://openalex.org/I1304127598,Group Health Cooperative,nonprofit
+https://openalex.org/I174878644,University of Patras,education
+https://openalex.org/I2801240073,University Medical Center Freiburg,healthcare
+https://openalex.org/I4210149039,Karl Landsteiner University of Health Sciences,education
+https://openalex.org/I121345201,Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento,nonprofit
+https://openalex.org/I4387154462,Centro de Ciências do Mar do Algarve,nonprofit
+https://openalex.org/I71503853,University of Algarve,education
+https://openalex.org/I79238269,Universidad de Sevilla,education
+https://openalex.org/I2802076133,University of Koblenz and Landau,education
+https://openalex.org/I4387153937,Universität Koblenz,education
+https://openalex.org/I114112103,Leibniz University Hannover,education
+https://openalex.org/I173268674,Texas A&M University System,education
+https://openalex.org/I91045830,Texas A&M University,education
+https://openalex.org/I74525822,Hubei University of Technology,education
+https://openalex.org/I4210138650,Universiti Teknologi MARA System,education
+https://openalex.org/I82724352,Universiti Teknologi MARA,education
+https://openalex.org/I885383172,National University of Malaysia,education
+https://openalex.org/I2738502077,Nokia (Finland),company
+https://openalex.org/I4665924,University of Rostock,education
+https://openalex.org/I4528857,University of Kuala Lumpur,education
+https://openalex.org/I55141112,National Defence University of Malaysia,education
+https://openalex.org/I207073550,Ono Academic College,education
+https://openalex.org/I4210159718,Scheer IMC,company
+https://openalex.org/I21449261,Masaryk University,education
+https://openalex.org/I1330342723,Mayo Clinic,healthcare
+https://openalex.org/I55732556,Arizona State University,education
+https://openalex.org/I180670191,"University of California, San Francisco",education
+https://openalex.org/I4210095493,Institut National de Santé Publique du Québec,government
+https://openalex.org/I31746571,UNSW Sydney,education
+https://openalex.org/I56590836,Monash University,education
+https://openalex.org/I27837315,University of Michigan,education
+https://openalex.org/I78577930,Columbia University,education
+https://openalex.org/I4210089966,London School of Hygiene & Tropical Medicine,education
+https://openalex.org/I4210122617,Health Foundation,nonprofit
+https://openalex.org/I39555362,University of Warwick,education
+https://openalex.org/I23625684,Saskatchewan Health Authority,healthcare
+https://openalex.org/I4405293236,Wascana Rehabilitation Centre,healthcare
+https://openalex.org/I32625721,University of Saskatchewan,education
+https://openalex.org/I129902397,Dalhousie University,education
+https://openalex.org/I1293811555,Department of Health,government
+https://openalex.org/I154526488,Inserm,government
+https://openalex.org/I204730241,Université Paris Cité,education
+https://openalex.org/I4210091642,Centre Population et Développement,facility
+https://openalex.org/I4210166444,Institut de Recherche pour le Développement,government
+https://openalex.org/I4403386569,"Santé, vulnérabilités et relations de genre au Sud",facility
+https://openalex.org/I1294671590,Centre National de la Recherche Scientifique,government
+https://openalex.org/I165283593,École des Hautes Études en Santé Publique,education
+https://openalex.org/I4210127917,Center for South Asian Studies,facility
+https://openalex.org/I4387155702,"Arènes: politique, santé publique, environnement, médias",facility
+https://openalex.org/I56067802,Université de Rennes,education
+https://openalex.org/I4387156284,Université Paris Descartes,education
+https://openalex.org/I204722609,Queen's University,education
+https://openalex.org/I4210136552,International Rescue Committee,nonprofit
+https://openalex.org/I136199984,Harvard University,education
+https://openalex.org/I1325899441,University Health Network,healthcare
+https://openalex.org/I2801845744,Toronto General Hospital,healthcare
+https://openalex.org/I4210155067,The Wilson Centre,facility
+https://openalex.org/I530967,Toronto Metropolitan University,education
+https://openalex.org/I185261750,University of Toronto,education
+https://openalex.org/I1297363086,St. Michael's Hospital,healthcare
+https://openalex.org/I4210089665,St Michael’s Hospital,healthcare
+https://openalex.org/I4210131164,St Michael's Hospital,healthcare
+https://openalex.org/I4405292432,Li Ka Shing Knowledge Institute,facility
+https://openalex.org/I169521973,University of New Mexico,education
+https://openalex.org/I203172682,Northern Arizona University,education
+https://openalex.org/I39854758,Auckland University of Technology,education
+https://openalex.org/I4210114313,St John New Zealand,nonprofit
+https://openalex.org/I1286490081,Boston Medical Center,healthcare
+https://openalex.org/I1288882113,Boston Children's Hospital,healthcare
 https://openalex.org/I200719446,Vanderbilt University,education
-https://openalex.org/I193775966,Yonsei University,education
+https://openalex.org/I901861585,Vanderbilt University Medical Center,healthcare
+https://openalex.org/I1289490764,Centers for Disease Control and Prevention,government
+https://openalex.org/I4210121439,National Center for Emerging and Zoonotic Infectious Diseases,facility
+https://openalex.org/I158011677,Sonoma State University,education
+https://openalex.org/I166722992,University of Massachusetts Chan Medical School,education
+https://openalex.org/I4210122022,Doctors of the World,nonprofit
+https://openalex.org/I32971472,Yale University,education
+https://openalex.org/I4210087865,University of Chicago Medical Center,healthcare
+https://openalex.org/I52357470,The Ohio State University,education
+https://openalex.org/I40347166,University of Chicago,education
+https://openalex.org/I130769515,Pennsylvania State University,education
+https://openalex.org/I143302722,University of Kentucky,education
+https://openalex.org/I142767807,St. Catherine University,education
+https://openalex.org/I2799648416,AdventHealth Orlando,healthcare
+https://openalex.org/I4396570563,Encompass Health (United States),company
+https://openalex.org/I170201317,University of Pittsburgh,education
+https://openalex.org/I4405275125,Institut Kesehatan dan Teknologi Graha Medika,education
+https://openalex.org/I4388891759,Rajagiri College of Social Sciences (Autonomous),education
+https://openalex.org/I98677209,University of Edinburgh,education
+https://openalex.org/I157725225,University of Illinois Urbana-Champaign,education
+https://openalex.org/I165779595,The University of Melbourne,education
+https://openalex.org/I4405293228,Nossal Institute for Global Health,nonprofit
+https://openalex.org/I68435313,Australian Psychological Society,other
+https://openalex.org/I63739035,All India Institute of Medical Sciences,education
+https://openalex.org/I699696,National Institute of Mental Health and Neurosciences,healthcare
+https://openalex.org/I183935753,King's College London,education
+https://openalex.org/I4210137306,Stanford Medicine,healthcare
+https://openalex.org/I97018004,Stanford University,education
+https://openalex.org/I1338135719,Centre for Addiction and Mental Health,healthcare
+https://openalex.org/I4405280014,Campbell Family Mental Health Research Institute,facility
+https://openalex.org/I47508984,Imperial College London,education
+https://openalex.org/I84884186,Newcastle University,education
+https://openalex.org/I2801153603,East London NHS Foundation Trust,healthcare
+https://openalex.org/I124574311,Cambridge Health Alliance,healthcare
+https://openalex.org/I4210105654,World Health Organization,government
+https://openalex.org/I95457486,"University of California, Berkeley",education
+https://openalex.org/I129801699,University of Tasmania,education
+https://openalex.org/I7877124,Charité – Universitätsmedizin Berlin,healthcare
+https://openalex.org/I1282776028,German Institute for Economic Research,nonprofit
+https://openalex.org/I197323543,Johannes Gutenberg University Mainz,education
+https://openalex.org/I75951250,Freie Universität Berlin,education
+https://openalex.org/I157773358,Sun Yat-sen University,education
+https://openalex.org/I63525965,Western Sydney University,education
+https://openalex.org/I5023651,McGill University,education
+https://openalex.org/I4210150047,Santé Québec Centre-Sud-de-l’Île-de-Montréal – Universitaire,healthcare
+https://openalex.org/I4392738111,Centre intégré universitaire de santé et de services sociaux du Nord-de-l’Île-de-Montréal,healthcare
+https://openalex.org/I4405287088,Institut universitaire SHERPA,facility
+https://openalex.org/I70931966,Université de Montréal,education
+https://openalex.org/I32597200,Ghent University,education
+https://openalex.org/I161593684,Stockholm University,education
+https://openalex.org/I28166907,Karolinska Institutet,education
+https://openalex.org/I4210151485,Centre for Health Equity Studies,healthcare
+https://openalex.org/I4210112050,MRC/CSO Social and Public Health Sciences Unit,facility
+https://openalex.org/I7882870,University of Glasgow,education
+https://openalex.org/I183111857,Malmö University,education
+https://openalex.org/I913958620,Erasmus University Rotterdam,education
+https://openalex.org/I161318765,"University of California, Los Angeles",education
+https://openalex.org/I138216421,Eastern Michigan University,education
+https://openalex.org/I4210117484,Institute for Research on Population and Social Policies,facility
+https://openalex.org/I4210155236,National Research Council,nonprofit
+https://openalex.org/I131651094,University of Denver,education
+https://openalex.org/I83519826,Nanjing Medical University,education
+https://openalex.org/I177969490,University of Southern Denmark,education
+https://openalex.org/I124055696,University of Copenhagen,education
+https://openalex.org/I28407311,University of Manchester,education
+https://openalex.org/I102134673,Linköping University,education
+https://openalex.org/I2800731441,Government of Kerala,government
+https://openalex.org/I163151501,Hangzhou Normal University,education
+https://openalex.org/I24943067,Fudan University,education
+https://openalex.org/I3923682,Soochow University,education
+https://openalex.org/I106165777,University of Central Florida,education
+https://openalex.org/I79272384,"University of Maryland, Baltimore County",education
+https://openalex.org/I115475287,Oklahoma State University,education
+https://openalex.org/I114027177,University of North Carolina at Chapel Hill,education
+https://openalex.org/I1299303238,National Institutes of Health,government
+https://openalex.org/I145311948,Johns Hopkins University,education
+https://openalex.org/I4210144228,Eunice Kennedy Shriver National Institute of Child Health and Human Development,facility
+https://openalex.org/I4210145867,National Institute on Minority Health and Health Disparities,government
+https://openalex.org/I58956616,Case Western Reserve University,education
+https://openalex.org/I2801508603,Cambridge Hospital,healthcare
+https://openalex.org/I27577105,University College Cork,education
+https://openalex.org/I4210113004,National Center for Chronic Disease Prevention and Health Promotion,facility
+https://openalex.org/I4210088099,National Center for Injury Prevention and Control,other
+https://openalex.org/I117965899,University of Hawaiʻi at Mānoa,education
+https://openalex.org/I4210109585,National Center on Birth Defects and Developmental Disabilities,facility
+https://openalex.org/I170897317,Duke University,education
+https://openalex.org/I100005738,Brigham Young University,education
+https://openalex.org/I4210166271,"Center for Surveillance, Epidemiology, and Laboratory Services",facility
+https://openalex.org/I4210104539,Shenzhen Maternity and Child Healthcare Hospital,healthcare
+https://openalex.org/I4210087915,Massachusetts General Hospital,healthcare
+https://openalex.org/I4405258921,Institute for Social Research,other
+https://openalex.org/I4405260683,Kaiser Permanente Bernard J. Tyson School of Medicine,education
+https://openalex.org/I12834331,University of Wyoming,education
+https://openalex.org/I161548249,Bangor University,education
+https://openalex.org/I4210087753,Public Health Wales,healthcare
+https://openalex.org/I4210099008,World Health Organization Regional Office for Europe,government
+https://openalex.org/I4210104216,World Health Organization - Denmark,government
+https://openalex.org/I3125347698,Babeș-Bolyai University,education
+https://openalex.org/I4210117042,Ministry of Health of the Russian Federation,government
+https://openalex.org/I4210145664,Federal Medical Research Centre for Psychiatry and Narcology,facility
+https://openalex.org/I4210135335,Institute of Public Health of Serbia,healthcare
+https://openalex.org/I173212132,Vilnius University,education
+https://openalex.org/I4210144474,PHI University Psychiatric Clinic - Skopje,healthcare
+https://openalex.org/I3124161356,University of South Bohemia in České Budějovice,education
+https://openalex.org/I4210136027,Kyiv International Institute of Sociology (Ukraine),company
+https://openalex.org/I25254941,Beijing Normal University,education
+https://openalex.org/I57093077,Swinburne University of Technology,education
+https://openalex.org/I201448701,University of Washington,education
+https://openalex.org/I130238516,University of Minnesota,education
+https://openalex.org/I33434090,University of Massachusetts Boston,education
+https://openalex.org/I86519309,The University of Texas at Austin,education
+https://openalex.org/I7947594,University of Maine,education
+https://openalex.org/I100930933,University College Dublin,education
+https://openalex.org/I8087733,University of Tübingen,education
+https://openalex.org/I2802547023,Rose Medical Center,healthcare
+https://openalex.org/I921990950,University of Colorado Denver,education
+https://openalex.org/I51713134,University of Colorado Anschutz,education
+https://openalex.org/I186335123,East Carolina University,education
+https://openalex.org/I57206974,New York University,education
+https://openalex.org/I155781252,University of South Carolina,education
+https://openalex.org/I189196454,The University of Texas at Arlington,education
+https://openalex.org/I185443292,Wayne State University,education
+https://openalex.org/I2801148111,McLean Hospital,healthcare
+https://openalex.org/I24185976,Sichuan University,education
+https://openalex.org/I4210089761,West China Hospital of Sichuan University,healthcare
+https://openalex.org/I20350369,Alliance University,education
+https://openalex.org/I128409426,University of Southern Indiana,education
+https://openalex.org/I74022624,Oklahoma State University Center for Health Sciences,healthcare
+https://openalex.org/I2801637956,Cherokee Nation,government
+https://openalex.org/I8692664,University of Oklahoma,education
+https://openalex.org/I107672454,Dartmouth College,education
+https://openalex.org/I126688049,Dartmouth Institute for Health Policy and Clinical Practice,healthcare
+https://openalex.org/I161057412,University of New Hampshire,education
+https://openalex.org/I11874761,University of North Florida,education
+https://openalex.org/I27650515,Kobe Gakuin University,education
+https://openalex.org/I146416000,University of Kansas,education
+https://openalex.org/I110220311,Wako University,education
+https://openalex.org/I43579087,University of Wisconsin–Milwaukee,education
+https://openalex.org/I79072001,International University of Health and Welfare,education
+https://openalex.org/I878213199,Savitribai Phule Pune University,education
+https://openalex.org/I92446798,Colorado State University,education
+https://openalex.org/I90767664,Persian Gulf University,education
+https://openalex.org/I55769427,Indiana University – Purdue University Indianapolis,education
 https://openalex.org/I12315562,Texas Tech University,education
+https://openalex.org/I29606459,University of Mississippi Medical Center,healthcare
+https://openalex.org/I241749,University of Cambridge,education
+https://openalex.org/I4210158500,National Institute of Mental Health,facility
+https://openalex.org/I150468666,Emory University,education
+https://openalex.org/I181565077,Georgia State University,education
+https://openalex.org/I4210126298,Duke Medical Center,healthcare
+https://openalex.org/I129975664,Albert Einstein College of Medicine,education
+https://openalex.org/I1335289525,Montefiore Medical Center,healthcare
+https://openalex.org/I24571045,University of North Dakota,education
+https://openalex.org/I4388891851,New York State Psychiatric Institute,healthcare
+https://openalex.org/I82767444,Universidad de Málaga,education
+https://openalex.org/I111236770,University of Vermont,education
+https://openalex.org/I2801980284,University of Vermont Medical Center,healthcare
+https://openalex.org/I2801952686,Erasmus MC,healthcare
+https://openalex.org/I865915315,Vrije Universiteit Amsterdam,education
+https://openalex.org/I2801795740,Hospital de Sant Pau,healthcare
+https://openalex.org/I4210090703,Centro de Investigación Biomédica en Red de Salud Mental,facility
+https://openalex.org/I123044942,Universitat Autònoma de Barcelona,education
+https://openalex.org/I18014758,Simon Fraser University,education
+https://openalex.org/I4210162161,Child and Family Research Institute,facility
+https://openalex.org/I1340179700,NewYork–Presbyterian Hospital,healthcare
+https://openalex.org/I4387153466,Weill Cornell Medicine,education
+https://openalex.org/I154570441,"University of California, Santa Barbara",education
+https://openalex.org/I1298154867,Kennedy Krieger Institute,nonprofit
+https://openalex.org/I2799853436,Johns Hopkins Medicine,healthcare
+https://openalex.org/I223822909,Heidelberg University,education
+https://openalex.org/I4210105615,Central Institute of Mental Health,healthcare
+https://openalex.org/I15704514,Greater Manchester Mental Health NHS Foundation Trust,healthcare
+https://openalex.org/I2799725268,Manchester Academic Health Science Centre,healthcare
+https://openalex.org/I86695891,Australian Catholic University,education
+https://openalex.org/I4210163195,Behavioral Tech,other
+https://openalex.org/I76569877,Southeast University,education
+https://openalex.org/I111979921,Northwestern University,education
+https://openalex.org/I4210150290,Murdoch Children's Research Institute,nonprofit
+https://openalex.org/I196829312,La Trobe University,education
+https://openalex.org/I1321649718,Royal Children's Hospital,healthcare
+https://openalex.org/I66946132,"University of Maryland, College Park",education
+https://openalex.org/I140172145,University of Connecticut,education
+https://openalex.org/I75929689,UConn Health,healthcare
+https://openalex.org/I59553526,Stony Brook University,education
+https://openalex.org/I219193219,Purdue University West Lafayette,education
+https://openalex.org/I4210160792,National Institute of Mental Health,government
+https://openalex.org/I919571938,The University of Texas Health Science Center at Houston,education
+https://openalex.org/I112862951,University of Messina,education
+https://openalex.org/I154387261,Vita-Salute San Raffaele University,education
+https://openalex.org/I48018076,Christ University,education
+https://openalex.org/I129604602,The University of Sydney,education
+https://openalex.org/I44461941,University of Houston,education
+https://openalex.org/I121820613,Louisiana State University,education
+https://openalex.org/I4387153978,Medizinische Fakultät Mannheim,education
+https://openalex.org/I52099693,University of York,education
+https://openalex.org/I69768126,Hull York Medical School,education
+https://openalex.org/I114090438,Goethe University Frankfurt,education
+https://openalex.org/I125749732,Western University,education
+https://openalex.org/I1281400175,Oslo University Hospital,healthcare
+https://openalex.org/I4210141471,Lovisenberg Diakonale Sykehus,healthcare
+https://openalex.org/I184942183,University of Oslo,education
+https://openalex.org/I2801939835,Region Stockholm,government
+https://openalex.org/I145608581,University of Miami,education
+https://openalex.org/I114832834,Tulane University,education
+https://openalex.org/I37076085,Health Service Executive,healthcare
+https://openalex.org/I4210135595,National Suicide Research Foundation,nonprofit
+https://openalex.org/I4210123783,St. Finbarr's Hospital,healthcare
+https://openalex.org/I255234318,Universidad de Zaragoza,education
+https://openalex.org/I4210136512,Instituto de Investigación Sanitaria Aragón,other
+https://openalex.org/I10902133,Universitat Jaume I,education
+https://openalex.org/I2801357902,Instituto de Salud Carlos III,nonprofit
+https://openalex.org/I2801724371,Spanish Biomedical Research Centre in Physiopathology of Obesity and Nutrition,facility
+https://openalex.org/I130442723,Universidade Federal do Rio Grande do Sul,education
+https://openalex.org/I4210117246,Minneapolis VA Health Care System,healthcare
+https://openalex.org/I4210140408,Minneapolis VA Medical Center,healthcare
+https://openalex.org/I76973811,Bolu Abant İzzet Baysal University,education
+https://openalex.org/I1351752,Koç University,education
+https://openalex.org/I160368002,Lebanese University,education
+https://openalex.org/I135117807,Université de Sherbrooke,education
+https://openalex.org/I4210105070,Hôpital Charles-Le Moyne,healthcare
+https://openalex.org/I114457229,University of Geneva,education
+https://openalex.org/I4210106256,University Hospital of Geneva,healthcare
+https://openalex.org/I126533617,Alliant University,education
+https://openalex.org/I4210140760,Universidad Peruana Unión,education
+https://openalex.org/I161171246,West Chester University,education
+https://openalex.org/I187531555,Lund University,education
+https://openalex.org/I4210141687,International University of Chabahar,education
+https://openalex.org/I2802194831,Samsung Medical Center,healthcare
+https://openalex.org/I848706,Sungkyunkwan University,education
+https://openalex.org/I1293718874,Tri-Service General Hospital,healthcare
+https://openalex.org/I68171755,National Defense Medical Center,healthcare
+https://openalex.org/I114982161,Isfahan University of Medical Sciences,education
+https://openalex.org/I157913058,Generalitat de Catalunya,government
+https://openalex.org/I4210147006,"Islamic Azad University, Azadshahr Branch",education
+https://openalex.org/I4210106312,Faculdade da Serra Gaúcha,education
+https://openalex.org/I45643870,Pontifícia Universidade Católica do Rio Grande do Sul,education
+https://openalex.org/I3018325552,"Instituto Federal de Educação, Ciência e Tecnologia do Ceará",government
+https://openalex.org/I157674565,University of Liège,education
+https://openalex.org/I4210086811,Islamic Azad University Sari Branch,education
+https://openalex.org/I26347476,Loma Linda University,education
+https://openalex.org/I106157433,University of Kassel,education
+https://openalex.org/I32389192,University of Alabama at Birmingham,education
+https://openalex.org/I17301866,University of Alabama,education
+https://openalex.org/I4388446366,Indiana University Indianapolis,education
+https://openalex.org/I4394709130,Indiana University School of Medicine,education
+https://openalex.org/I48379061,Shahid Beheshti University,education
+https://openalex.org/I106460735,Philadelphia College of Osteopathic Medicine,education
+https://openalex.org/I1336338359,Department of National Defence,government
+https://openalex.org/I2799797123,Canadian Armed Forces,other
+https://openalex.org/I3798612,Andong Science University,education
+https://openalex.org/I66974923,Doowon Technical University College,education
+https://openalex.org/I165507594,Kangwon National University,education
+https://openalex.org/I4210151833,Amsterdam UMC,healthcare
+https://openalex.org/I887064364,University of Amsterdam,education
+https://openalex.org/I4387154308,Centre de Recherche Épidémiologie et Statistique,facility
+https://openalex.org/I120125038,Bond University,education
+https://openalex.org/I4405291058,Institute for Evidence-Based Healthcare,education
+https://openalex.org/I165951966,The University of Texas at San Antonio Health Science Center,education
+https://openalex.org/I153718931,University of Ottawa,education
+https://openalex.org/I98251732,McMaster University,education
+https://openalex.org/I98635879,American University of Beirut,education
+https://openalex.org/I165690674,Oregon Health & Science University,education
+https://openalex.org/I4388482656,Ottawa Hospital Research Institute,healthcare
+https://openalex.org/I2801498763,Odense University Hospital,healthcare
+https://openalex.org/I4210139775,Cochrane,other
+https://openalex.org/I2800722420,Ottawa Hospital,healthcare
+https://openalex.org/I1283280774,Brigham and Women's Hospital,healthcare
+https://openalex.org/I4391767969,BMJ Group (United Kingdom),company
+https://openalex.org/I4210119109,Indiana University Bloomington,education
+https://openalex.org/I592451,Indiana University,education
+https://openalex.org/I36234482,University of Bristol,education
+https://openalex.org/I45129253,University College London,education
+https://openalex.org/I4399598460,Unity Health Toronto,healthcare
+https://openalex.org/I4210145570,Bruyère,healthcare
+https://openalex.org/I27804330,Brown University,education
+https://openalex.org/I188815454,Oita University,education
+https://openalex.org/I104946051,Nihon University,education
+https://openalex.org/I22299242,Kyoto University,education
+https://openalex.org/I146824383,Hallym University,education
+https://openalex.org/I4210144982,National Evidenc- based healthcare Collaborating Agency,government
+https://openalex.org/I4210147999,Kangdong Sacred Heart Hospital,healthcare
+https://openalex.org/I139264467,Seoul National University,education
+https://openalex.org/I4210134376,CHA University Bundang Medical Center,healthcare
+https://openalex.org/I4210148737,CHA University,education
+https://openalex.org/I152238500,Chosun University,education
+https://openalex.org/I57664883,Ajou University,education
+https://openalex.org/I4210166749,Universitäre Psychiatrische Kliniken Basel,healthcare
+https://openalex.org/I9927081,Aalto University,education
+https://openalex.org/I39624965,Finnish Institute for Health and Welfare,government
+https://openalex.org/I133731052,University of Helsinki,education
+https://openalex.org/I2802448837,San Joaquin General Hospital,healthcare
+https://openalex.org/I121797337,Leiden University,education
+https://openalex.org/I4210104016,St. Louis VA Medical Center,healthcare
+https://openalex.org/I47838141,Saint Louis University,education
+https://openalex.org/I36258959,University of California San Diego,education
+https://openalex.org/I26538001,San Diego State University,education
+https://openalex.org/I4210099595,VA San Diego Healthcare System,healthcare
+https://openalex.org/I4210136305,Institute on Aging,nonprofit
+https://openalex.org/I4210143334,Jewish Home,other
+https://openalex.org/I911458345,Amsterdam UMC Location Vrije Universiteit Amsterdam,healthcare
+https://openalex.org/I161046081,University of Freiburg,education
+https://openalex.org/I2801039369,Marconi University,education
+https://openalex.org/I118564535,University of Bern,education
+https://openalex.org/I2802408685,Tan Tock Seng Hospital,healthcare
+https://openalex.org/I4405257834,National Healthcare Group,healthcare
+https://openalex.org/I165932596,National University of Singapore,education
+https://openalex.org/I117331123,Weifang Medical University,education
+https://openalex.org/I173304897,Universidad de Granada,education
+https://openalex.org/I50760025,Hangzhou Dianzi University,education
+https://openalex.org/I4432739,University of Bergen,education
+https://openalex.org/I139660479,Central South University,education
+https://openalex.org/I4210156904,Third Xiangya Hospital,healthcare
+https://openalex.org/I14243506,Hong Kong Polytechnic University,education
+https://openalex.org/I47519274,Taipei Medical University,education
+https://openalex.org/I4210098629,En Chu Kong Hospital,healthcare
+https://openalex.org/I4210102636,Zuoying Armed Forces General Hospital,healthcare
+https://openalex.org/I4210118607,Kaohsiung Armed Forces General Hospital,healthcare
+https://openalex.org/I2802331550,Taipei Medical University Hospital,healthcare
+https://openalex.org/I4210142271,Wan Fang Hospital,healthcare
+https://openalex.org/I4210158385,Taipei Medical University-Shuang Ho Hospital,healthcare
+https://openalex.org/I51226738,Dong-A University,education
+https://openalex.org/I52010207,Keimyung University,education
+https://openalex.org/I130701444,Georgia Institute of Technology,education
+https://openalex.org/I4210113474,Kyungil University,education
+https://openalex.org/I189442560,Gyeongsang National University,education
+https://openalex.org/I66514158,Hacettepe University,education
+https://openalex.org/I67900169,Chung-Ang University,education
+https://openalex.org/I104338594,Inje University,education
+https://openalex.org/I77079311,Wonkwang University,education
+https://openalex.org/I104906788,Catholic University of Pusan,education
+https://openalex.org/I206597221,Kongju National University,education
+https://openalex.org/I4210138454,Nakhon Sawan Rajabhat University,education
+https://openalex.org/I129488602,Burapha University,education
+https://openalex.org/I4210150439,Bandung Islamic University,education
+https://openalex.org/I81365321,Old Dominion University,education
+https://openalex.org/I135310074,University of Wisconsin–Madison,education
+https://openalex.org/I4210152878,GFZ Helmholtz Centre for Geosciences,facility
+https://openalex.org/I4210111827,CMCC Foundation - Euro-Mediterranean Center on Climate Change,nonprofit
+https://openalex.org/I77170853,Palm Beach Atlantic University,education
+https://openalex.org/I74973139,Carnegie Mellon University,education
+https://openalex.org/I4405268621,International Statistical Institute,nonprofit
+https://openalex.org/I130785548,Clark University,education
+https://openalex.org/I146583814,Mykolas Romeris University,education
+https://openalex.org/I113306721,Hiroshima University,education
+https://openalex.org/I4405258781,Institut für Medizinische Psychologie,education
+https://openalex.org/I8204097,Ludwig-Maximilians-Universität München,education
+https://openalex.org/I169381384,University of Groningen,education
+https://openalex.org/I1295876152,Houston Methodist,healthcare
+https://openalex.org/I4210092521,Canandaigua VA Medical Center,healthcare
+https://openalex.org/I161103922,Philipps University of Marburg,education
+https://openalex.org/I155660961,University of Turku,education
+https://openalex.org/I141945490,University of British Columbia,education
 https://openalex.org/I154057602,Henry Ford Health,nonprofit
 https://openalex.org/I2803043754,Henry Ford Hospital,healthcare
 https://openalex.org/I149910238,Kent State University,education
-https://openalex.org/I26437253,Örebro University,education
-https://openalex.org/I4210140862,SBU - Swedish Agency for Health Technology Assessment and Assessment of Social Services,government
-https://openalex.org/I4210091643,Hôpital du Saint-Sacrement,healthcare
-https://openalex.org/I4210093650,Centre hospitalier universitaire de Québec,healthcare
-https://openalex.org/I4405253332,Centre hospitalier affilié universitaire de Québec,healthcare
-https://openalex.org/I49663120,Université du Québec,education
-https://openalex.org/I169381384,University of Groningen,education
-https://openalex.org/I145872427,Radboud University Nijmegen,education
-https://openalex.org/I148297040,Netherlands Organisation for Applied Scientific Research,nonprofit
-https://openalex.org/I865915315,Vrije Universiteit Amsterdam,education
-https://openalex.org/I207789805,Lahore University of Management Sciences,education
-https://openalex.org/I139322472,Universiti Sains Malaysia,education
-https://openalex.org/I152269853,Qilu University of Technology,education
-https://openalex.org/I4210142748,Shandong Academy of Sciences,education
-https://openalex.org/I178450904,Universidad Nacional de Educación a Distancia,education
-https://openalex.org/I130194489,University of Alicante,education
-https://openalex.org/I141945490,University of British Columbia,education
-https://openalex.org/I171494771,Shiga University,education
-https://openalex.org/I22299242,Kyoto University,education
-https://openalex.org/I198423848,National Institute for Occupational Safety and Health,facility
-https://openalex.org/I221716585,The University of Texas at Tyler,education
-https://openalex.org/I90436673,The University of Texas Health Science Center at Tyler,healthcare
-https://openalex.org/I1313416372,US Forest Service,government
-https://openalex.org/I1336096307,United States Department of Agriculture,government
-https://openalex.org/I4210115267,Southern Research Station,government
-https://openalex.org/I4210104409,Alaska Marine Safety Education Association,education
-https://openalex.org/I59130452,University of Nebraska Medical Center,healthcare
-https://openalex.org/I94722563,University of Jyväskylä,education
-https://openalex.org/I146824383,Hallym University,education
-https://openalex.org/I4210159787,Hallym University Sacred Heart Hospital,healthcare
-https://openalex.org/I205490536,Dongguk University,education
-https://openalex.org/I4405286694,University of Medicine and Dentistry of New Jersey,education
-https://openalex.org/I4210164424,Hallym University Chuncheon Sacred Heart Hospital,healthcare
-https://openalex.org/I159176309,Universität Hamburg,education
-https://openalex.org/I193662353,Utrecht University,education
-https://openalex.org/I193700539,Tilburg University,education
-https://openalex.org/I161593684,Stockholm University,education
-https://openalex.org/I123387679,Uppsala University,education
-https://openalex.org/I127591826,University of Dayton,education
-https://openalex.org/I63135867,University of Cincinnati,education
-https://openalex.org/I1925986,Loyola University Chicago,education
-https://openalex.org/I87531838,Teikyo University,education
-https://openalex.org/I121797337,Leiden University,education
-https://openalex.org/I161046081,University of Freiburg,education
-https://openalex.org/I2801240073,University Medical Center Freiburg,healthcare
-https://openalex.org/I79576946,University of Pennsylvania,education
-https://openalex.org/I887064364,University of Amsterdam,education
-https://openalex.org/I110017253,Université de Tours,education
-https://openalex.org/I185839726,Institut Universitaire de France,education
-https://openalex.org/I4405258657,Qualité de vie et Santé psychologique,facility
-https://openalex.org/I60158472,Concordia University,education
-https://openalex.org/I63341726,Université du Québec à Trois-Rivières,education
-https://openalex.org/I4400008974,"Cognition, Santé, Société",facility
-https://openalex.org/I96226040,Université de Reims Champagne-Ardenne,education
-https://openalex.org/I108290504,University of Pisa,education
-https://openalex.org/I4405269449,Wake Forest University Health Sciences,nonprofit
-https://openalex.org/I47251452,Wake Forest University,education
-https://openalex.org/I2799970807,Severance Hospital,healthcare
-https://openalex.org/I4210160791,Yonsei University Health System,healthcare
-https://openalex.org/I2802194831,Samsung Medical Center,healthcare
-https://openalex.org/I4405258769,Yonsei University Mirae Campus,education
-https://openalex.org/I4575257,Hanyang University,education
-https://openalex.org/I177969490,University of Southern Denmark,education
-https://openalex.org/I4210134815,National Research Centre for the Working Environment,government
-https://openalex.org/I161318765,"University of California, Los Angeles",education
-https://openalex.org/I4210124285,Amsterdam Public Health,facility
-https://openalex.org/I911458345,Amsterdam UMC Location Vrije Universiteit Amsterdam,healthcare
-https://openalex.org/I205640436,Curtin University,education
-https://openalex.org/I9360294,University of Bologna,education
-https://openalex.org/I154130895,University of Auckland,education
-https://openalex.org/I178535277,University of the West of England,education
-https://openalex.org/I80046288,Walden University,education
-https://openalex.org/I43439940,University of Southampton,education
-https://openalex.org/I142263535,University of Nottingham,education
-https://openalex.org/I39238937,Delhi Pharmaceutical Science and Research University,education
-https://openalex.org/I63739035,All India Institute of Medical Sciences,education
-https://openalex.org/I32389192,University of Alabama at Birmingham,education
-https://openalex.org/I4210099985,Research Unit on Children's Psychosocial Maladjustment,other
-https://openalex.org/I70931966,Université de Montréal,education
-https://openalex.org/I121847817,"The Graduate Center, CUNY",education
-https://openalex.org/I174216632,City University of New York,education
-https://openalex.org/I165143802,The University of Queensland,education
-https://openalex.org/I11701301,Griffith University,education
-https://openalex.org/I31746571,UNSW Sydney,education
-https://openalex.org/I119439378,University of Verona,education
-https://openalex.org/I4210116322,Krankenhaus Meran,healthcare
-https://openalex.org/I155976169,Witten/Herdecke University,education
-https://openalex.org/I51601045,University of Bath,education
-https://openalex.org/I2802171185,Oxford Health NHS Foundation Trust,healthcare
-https://openalex.org/I36234482,University of Bristol,education
-https://openalex.org/I4210155983,Glasgow Centre for Population Health,healthcare
-https://openalex.org/I7882870,University of Glasgow,education
-https://openalex.org/I868834043,University of the West of Scotland,education
-https://openalex.org/I160993911,Queensland University of Technology,education
-https://openalex.org/I55143463,University of Turin,education
-https://openalex.org/I66752286,University of Milano-Bicocca,education
-https://openalex.org/I103320735,Università Cattolica del Sacro Cuore,education
-https://openalex.org/I2802557943,Agostino Gemelli University Polyclinic,healthcare
-https://openalex.org/I138689650,University of Padua,education
-https://openalex.org/I4210099715,Azienda Unità Sanitaria Locale di Ferrara,healthcare
-https://openalex.org/I39387349,University of Chieti-Pescara,education
-https://openalex.org/I4210086903,Azienda Ospedaliera Citta' della Salute e della Scienza di Torino,healthcare
-https://openalex.org/I27897274,Istituto Superiore di Sanità,government
-https://openalex.org/I154387261,Vita-Salute San Raffaele University,education
-https://openalex.org/I4210133214,IRCCS Ospedale San Raffaele,healthcare
-https://openalex.org/I4387155925,IRCCS San Raffaele Roma,healthcare
-https://openalex.org/I124601658,University of Parma,education
-https://openalex.org/I5561750,University of Bari Aldo Moro,education
-https://openalex.org/I197809005,"University of Campania ""Luigi Vanvitelli""",education
-https://openalex.org/I1118541,University of East Anglia,education
-https://openalex.org/I4210086869,Connecting to Care,healthcare
-https://openalex.org/I4210104282,CARE Canada,nonprofit
-https://openalex.org/I143804889,Loughborough University,education
-https://openalex.org/I111455621,"Queens College, CUNY",education
-https://openalex.org/I129604602,The University of Sydney,education
-https://openalex.org/I4210144495,Canteen,other
-https://openalex.org/I230495080,University of Limerick,education
-https://openalex.org/I4210122227,Family Carers Ireland,other
-https://openalex.org/I201537933,Tohoku University,education
-https://openalex.org/I4210098918,Tokyo Metropolitan Institute of Medical Science,facility
-https://openalex.org/I4210139815,MRC Unit for Lifelong Health and Ageing,facility
-https://openalex.org/I45129253,University College London,education
-https://openalex.org/I20231570,Peking University,education
-https://openalex.org/I80947539,Fuzhou University,education
-https://openalex.org/I177955009,China University of Political Science and Law,education
-https://openalex.org/I202697423,University of Zurich,education
-https://openalex.org/I3132934759,Kalaidos University of Applied Sciences,education
-https://openalex.org/I1850255,University of Basel,education
-https://openalex.org/I165779595,The University of Melbourne,education
-https://openalex.org/I223532165,University of Utah,education
-https://openalex.org/I2801159745,Huntsman Cancer Institute,healthcare
-https://openalex.org/I138006243,University of Arizona,education
-https://openalex.org/I4390039223,University of Arizona Cancer Center,healthcare
-https://openalex.org/I198183736,Konan Women's University,education
-https://openalex.org/I98285908,The University of Osaka,education
-https://openalex.org/I188760350,Ollscoil na Gaillimhe – University of Galway,education
-https://openalex.org/I4405287095,UNESCO Child and Family Research Centre,facility
-https://openalex.org/I4405392,Boğaziçi University,education
-https://openalex.org/I2800562746,Hospital Universitario La Paz,healthcare
-https://openalex.org/I2802335433,Aarhus University Hospital,healthcare
-https://openalex.org/I4405271615,Steno Diabetes Center Aarhus,healthcare
-https://openalex.org/I141591182,University of Aizu,education
-https://openalex.org/I51556381,University of Virginia,education
-https://openalex.org/I131651094,University of Denver,education
-https://openalex.org/I59553526,Stony Brook University,education
-https://openalex.org/I32971472,Yale University,education
-https://openalex.org/I79619799,University of Birmingham,education
-https://openalex.org/I98677209,University of Edinburgh,education
-https://openalex.org/I126231945,Queen's University Belfast,education
-https://openalex.org/I102322142,"Rutgers, The State University of New Jersey",education
-https://openalex.org/I129975664,Albert Einstein College of Medicine,education
-https://openalex.org/I24354313,Universidad de Buenos Aires,education
-https://openalex.org/I4210100158,Fundación para la Lucha contra las Enfermedades Neurológicas de la Infancia,nonprofit
-https://openalex.org/I13955877,Bar-Ilan University,education
-https://openalex.org/I35778689,California Institute of Integral Studies,education
-https://openalex.org/I5188418,Laurea University of Applied Sciences,education
-https://openalex.org/I913958620,Erasmus University Rotterdam,education
-https://openalex.org/I102248843,Vienna University of Economics and Business,education
-https://openalex.org/I102272798,INSEAD,education
-https://openalex.org/I130154697,International Institute for Management Development,education
-https://openalex.org/I204250578,"University of California, Irvine",education
-https://openalex.org/I130769515,Pennsylvania State University,education
-https://openalex.org/I169199633,Aston University,education
-https://openalex.org/I91136226,University of Sheffield,education
-https://openalex.org/I63098007,Liverpool John Moores University,education
-https://openalex.org/I28290843,University of Surrey,education
-https://openalex.org/I67415387,Lancaster University,education
-https://openalex.org/I111979921,Northwestern University,education
-https://openalex.org/I202963720,University of St.Gallen,education
-https://openalex.org/I51195161,École de management de Lyon,education
-https://openalex.org/I9927081,Aalto University,education
-https://openalex.org/I102502594,Northern Illinois University,education
-https://openalex.org/I116067653,University of Rome Tor Vergata,education
-https://openalex.org/I24943067,Fudan University,education
-https://openalex.org/I241749,University of Cambridge,education
-https://openalex.org/I125749732,Western University,education
-https://openalex.org/I1516879,Tarbiat Modares University,education
-https://openalex.org/I51532219,University of Lincoln,education
-https://openalex.org/I931913249,Norwegian School of Economics,education
-https://openalex.org/I180519160,Copenhagen Business School,education
-https://openalex.org/I4210106845,Rajamangala University of Technology Suvarnabhumi,education
-https://openalex.org/I4210134201,IRCCS Istituto Auxologico Italiano,healthcare
-https://openalex.org/I4210135669,Centro Universitário Una,education
-https://openalex.org/I10902133,Universitat Jaume I,education
-https://openalex.org/I60053951,Universitat Politècnica de València,education
-https://openalex.org/I1334415907,University Medical Center Groningen,healthcare
-https://openalex.org/I181565077,Georgia State University,education
-https://openalex.org/I145311948,Johns Hopkins University,education
-https://openalex.org/I69356397,Xi’an Jiaotong-Liverpool University,education
-https://openalex.org/I146655781,University of Liverpool,education
-https://openalex.org/I36443711,Magna Graecia University,education
-https://openalex.org/I112862951,University of Messina,education
-https://openalex.org/I5388228,University of Rochester,education
-https://openalex.org/I124055696,University of Copenhagen,education
-https://openalex.org/I83467386,IT University of Copenhagen,education
-https://openalex.org/I39470171,Ontario Tech University,education
-https://openalex.org/I166825849,Tampere University,education
-https://openalex.org/I4387153886,University of Tampere,education
-https://openalex.org/I8204097,Ludwig-Maximilians-Universität München,education
-https://openalex.org/I200763008,Justus-Liebig-Universität Gießen,education
-https://openalex.org/I52357470,The Ohio State University,education
-https://openalex.org/I155660961,University of Turku,education
-https://openalex.org/I28792581,University of Rochester Medicine,healthcare
-https://openalex.org/I86695891,Australian Catholic University,education
-https://openalex.org/I197347611,Korea University,education
-https://openalex.org/I32597200,Ghent University,education
-https://openalex.org/I130238516,University of Minnesota,education
-https://openalex.org/I81365321,Old Dominion University,education
-https://openalex.org/I889458895,University of Hong Kong,education
-https://openalex.org/I76835614,University of Missouri,education
-https://openalex.org/I198089087,Ball State University,education
-https://openalex.org/I33849332,University of Malaya,education
-https://openalex.org/I1174212,University of Southern California,education
-https://openalex.org/I135310074,University of Wisconsin–Madison,education
-https://openalex.org/I929597975,National University of Sciences and Technology,education
-https://openalex.org/I4210114974,IMEC,nonprofit
-https://openalex.org/I99464096,KU Leuven,education
-https://openalex.org/I4576418,University of Technology Malaysia,education
-https://openalex.org/I121980950,Utah State University,education
-https://openalex.org/I870124129,Mount Royal University,education
-https://openalex.org/I4402554014,Forschungsanstalt für Waldökologie und Forstwirtschaft Rheinland-Pfalz,government
-https://openalex.org/I4210122148,University of Education Freiburg,education
-https://openalex.org/I4210111868,Zurich University of Teacher Education,education
-https://openalex.org/I154864474,National Taiwan University of Science and Technology,education
-https://openalex.org/I134161618,National Taiwan Normal University,education
-https://openalex.org/I98381234,University of Oulu,education
-https://openalex.org/I4210106163,Corporación Universitaria Minuto de Dios,education
-https://openalex.org/I185523456,University of Southern Queensland,education
-https://openalex.org/I206895457,University of Siegen,education
-https://openalex.org/I9341345,University of Lübeck,education
-https://openalex.org/I56019348,Chia Nan University of Pharmacy and Science,education
-https://openalex.org/I91807558,National Cheng Kung University,education
-https://openalex.org/I45230691,Ladoke Akintola University of Technology,education
-https://openalex.org/I26092322,Stellenbosch University,education
+https://openalex.org/I1307195382,St Bartholomew's Hospital,healthcare
+https://openalex.org/I2801259928,Royal London Hospital,healthcare
+https://openalex.org/I17974374,Universidade de São Paulo,education
+https://openalex.org/I30338065,Universidade de Caxias do Sul,education
+https://openalex.org/I122140584,Universidade Federal do Rio de Janeiro,education
+https://openalex.org/I4210130349,Centro Universitário Serra dos Órgãos,education
+https://openalex.org/I134363262,Universidade Federal de Ciências da Saúde de Porto Alegre,education
+https://openalex.org/I879563668,Universidade Estadual Paulista (Unesp),education
+https://openalex.org/I123001628,Universidade Federal de Rondônia,education
+https://openalex.org/I151854742,Faculdade de Medicina de Marília,education
+https://openalex.org/I4210141135,Hôpital du Sacré-Cœur de Montréal,healthcare
+https://openalex.org/I19772626,Yeshiva University,education
+https://openalex.org/I139290212,Hofstra University,education
+https://openalex.org/I2803066836,Warneford Hospital,healthcare
 https://openalex.org/I40120149,University of Oxford,education
-https://openalex.org/I4210089617,"Laboratoire d'Automatique, de Mécanique et d'Informatique Industrielles et Humaines",facility
-https://openalex.org/I4387154098,INSA Hauts-de-France,education
-https://openalex.org/I70348806,Université Polytechnique Hauts-de-France,education
-https://openalex.org/I25254941,Beijing Normal University,education
-https://openalex.org/I2801444599,"Arab League Educational, Cultural and Scientific Organization",other
-https://openalex.org/I4210099699,University of Jeddah,education
-https://openalex.org/I21250087,Charles University,education
-https://openalex.org/I202391551,Czech Academy of Sciences,government
-https://openalex.org/I4210144394,"Czech Academy of Sciences, Institute of Psychology",facility
-https://openalex.org/I2802076133,University of Koblenz and Landau,education
-https://openalex.org/I4387153937,Universität Koblenz,education
-https://openalex.org/I157614274,University of Cape Town,education
-https://openalex.org/I99682543,University of Minho,education
-https://openalex.org/I165339363,Universidad de Oviedo,education
-https://openalex.org/I35928602,Kyung Hee University,education
-https://openalex.org/I39854758,Auckland University of Technology,education
-https://openalex.org/I32303042,Tajen University,education
-https://openalex.org/I189238007,Taras Shevchenko National University of Kyiv,education
-https://openalex.org/I1324682000,Regenstrief Institute,nonprofit
-https://openalex.org/I4388446366,Indiana University Indianapolis,education
-https://openalex.org/I4388891851,New York State Psychiatric Institute,healthcare
-https://openalex.org/I78577930,Columbia University,education
-https://openalex.org/I223822909,Heidelberg University,education
-https://openalex.org/I4405287202,Centre de recherche CERVO,facility
-https://openalex.org/I55302922,The University of Texas Medical Branch at Galveston,education
-https://openalex.org/I36258959,University of California San Diego,education
-https://openalex.org/I204866599,VA Palo Alto Health Care System,healthcare
-https://openalex.org/I4210158294,National Center for Post Traumatic Stress Disorder,facility
-https://openalex.org/I51504820,San Jose State University,education
-https://openalex.org/I111088046,Boston University,education
-https://openalex.org/I2801671727,VA Boston Healthcare System,healthcare
-https://openalex.org/I107672454,Dartmouth College,education
-https://openalex.org/I4210118357,White River Junction VA Medical Center,healthcare
-https://openalex.org/I1315708478,San Francisco VA Medical Center,healthcare
-https://openalex.org/I126533617,Alliant University,education
-https://openalex.org/I4210137306,Stanford Medicine,healthcare
-https://openalex.org/I97018004,Stanford University,education
-https://openalex.org/I2801824472,Jewish General Hospital,healthcare
-https://openalex.org/I4405267356,Lady Davis Institute for Medical Research,education
-https://openalex.org/I5023651,McGill University,education
-https://openalex.org/I56007636,Keele University,education
-https://openalex.org/I2801766832,McGill University Health Centre,healthcare
-https://openalex.org/I1288882113,Boston Children's Hospital,healthcare
-https://openalex.org/I136199984,Harvard University,education
-https://openalex.org/I4405259354,Centre de Recherche Public de la Santé,nonprofit
-https://openalex.org/I162487826,Centre Hospitalier de Luxembourg,healthcare
-https://openalex.org/I4210095859,Hôpital Kirchberg,healthcare
-https://openalex.org/I157674565,University of Liège,education
-https://openalex.org/I4387153245,Government College Women University Sialkot,government
-https://openalex.org/I166337079,Queen Mary University of London,education
-https://openalex.org/I165932596,National University of Singapore,education
-https://openalex.org/I36685595,Uniwersytet SWPS,education
-https://openalex.org/I1325899441,University Health Network,healthcare
-https://openalex.org/I185261750,University of Toronto,education
-https://openalex.org/I4210126516,Brain and Cognition Discovery Foundation,other
-https://openalex.org/I4405278099,Institute for Health Innovation & Technology,facility
-https://openalex.org/I4210150261,National University Health System,education
-https://openalex.org/I91044093,Zayed University,education
-https://openalex.org/I4210124532,NIHR MindTech MedTech Co-operative,facility
-https://openalex.org/I4405278607,Hebei University of Water Resources and Electric Engineering,education
-https://openalex.org/I2801952686,Erasmus MC,healthcare
-https://openalex.org/I4210109338,University of Tokyo Hospital,healthcare
-https://openalex.org/I4210143871,Nagano Children's Hospital,healthcare
-https://openalex.org/I204778367,Norwegian University of Science and Technology,education
-https://openalex.org/I875646752,Damascus University,education
-https://openalex.org/I107575416,University of Aleppo,education
-https://openalex.org/I4210119109,Indiana University Bloomington,education
-https://openalex.org/I592451,Indiana University,education
-https://openalex.org/I184840846,Virginia Commonwealth University,education
-https://openalex.org/I1298853749,University Hospital of North Norway,healthcare
-https://openalex.org/I23946033,University of Tehran,education
-https://openalex.org/I109358023,Franciscan University of Steubenville,education
-https://openalex.org/I154526488,Inserm,government
-https://openalex.org/I3018718406,Centre Hospitalier Universitaire de Lille,healthcare
-https://openalex.org/I4387155073,Lille Neurosciences & Cognition,facility
-https://openalex.org/I4210091279,Université Sorbonne Paris Nord,education
-https://openalex.org/I4210097159,Assistance Publique – Hôpitaux de Paris,healthcare
-https://openalex.org/I4210103698,Centre de recherche en Epidémiologie et Santé des Populations,facility
-https://openalex.org/I4210129146,Hôpital Avicenne,healthcare
-https://openalex.org/I4210165312,Fédération Hospitalière de France,healthcare
-https://openalex.org/I3130988169,Kyiv Medical University,education
-https://openalex.org/I126596746,Jagiellonian University,education
-https://openalex.org/I4210153931,DY Patil Deemed to be University,education
-https://openalex.org/I186995768,Università degli studi di Cassino e del Lazio Meridionale,education
-https://openalex.org/I56475706,Mid Sweden University,education
-https://openalex.org/I1308343090,Carle Foundation Hospital,healthcare
-https://openalex.org/I51216347,Anglia Ruskin University,education
-https://openalex.org/I31703152,Universidad del Tolima,education
-https://openalex.org/I4210099038,Clinton Health Access Initiative,nonprofit
-https://openalex.org/I165733156,University of Georgia,education
-https://openalex.org/I149743910,University of Liberia,education
-https://openalex.org/I64134780,Atatürk University,education
-https://openalex.org/I163074564,Gulf Medical University,education
-https://openalex.org/I4405260917,Westford University College,education
-https://openalex.org/I77920804,Albany Medical Center Hospital,healthcare
-https://openalex.org/I926076166,Texas Tech University Health Sciences Center,education
-https://openalex.org/I98251732,McMaster University,education
-https://openalex.org/I4210144925,Technological University Dublin,education
-https://openalex.org/I4387153685,Dublin Institute of Technology,education
-https://openalex.org/I63772739,Florida Atlantic University,education
-https://openalex.org/I189731429,Wellesley College,education
-https://openalex.org/I1322437667,Oregon Research Institute,nonprofit
-https://openalex.org/I66946132,"University of Maryland, College Park",education
-https://openalex.org/I2802709434,Rigshospitalet,healthcare
-https://openalex.org/I1285204247,Cincinnati Children's Hospital Medical Center,healthcare
-https://openalex.org/I1289784979,University College Hospital,healthcare
-https://openalex.org/I2802236040,University of Colorado System,education
-https://openalex.org/I1323778983,Yale New Haven Hospital,healthcare
-https://openalex.org/I67031392,Carleton University,education
-https://openalex.org/I151746483,University of Waterloo,education
-https://openalex.org/I4210158500,National Institute of Mental Health,facility
-https://openalex.org/I39343248,Humboldt-Universität zu Berlin,education
-https://openalex.org/I8087733,University of Tübingen,education
-https://openalex.org/I4210098165,Muthén & Muthén (United States),company
-https://openalex.org/I4210091437,Sorbonne Paris Cité,other
-https://openalex.org/I4210126712,Hôpital Robert-Debré,healthcare
-https://openalex.org/I4387154366,Université Paris Diderot,education
-https://openalex.org/I4387156284,Université Paris Descartes,education
-https://openalex.org/I181233156,University of Oregon,education
-https://openalex.org/I95457486,"University of California, Berkeley",education
-https://openalex.org/I153718931,University of Ottawa,education
-https://openalex.org/I192396691,LSU New Orleans,education
-https://openalex.org/I1333353642,Norwegian Institute of Public Health,government
-https://openalex.org/I129902397,Dalhousie University,education
-https://openalex.org/I2800394539,Izaak Walton Killam Health Centre,healthcare
-https://openalex.org/I1304278710,Children's Hospital of Orange County,healthcare
-https://openalex.org/I4210148509,Mission Hospital,healthcare
-https://openalex.org/I2801317318,Hospital for Sick Children,healthcare
-https://openalex.org/I21945476,Shanghai Normal University,education
-https://openalex.org/I19700959,Florida International University,education
-https://openalex.org/I32394136,Northumbria University,education
-https://openalex.org/I184942183,University of Oslo,education
-https://openalex.org/I2800006345,Leiden University Medical Center,funder
-https://openalex.org/I4387155322,The Norwegian Center for Child Behavioral Development,other
-https://openalex.org/I1327163397,State University of New York,education
-https://openalex.org/I392282,"University at Albany, State University of New York",education
-https://openalex.org/I130442723,Universidade Federal do Rio Grande do Sul,education
-https://openalex.org/I4210097146,Hospital de Clínicas de Porto Alegre,healthcare
-https://openalex.org/I114395901,University of Nebraska–Lincoln,education
-https://openalex.org/I192455969,York University,education
-https://openalex.org/I872945872,The University of Winnipeg,education
-https://openalex.org/I186803428,Brock University,education
-https://openalex.org/I27837315,University of Michigan,education
-https://openalex.org/I2799503643,Columbia University Irving Medical Center,healthcare
-https://openalex.org/I859038795,Virginia Tech,education
-https://openalex.org/I4210135293,St Andrew’s Hospital,healthcare
-https://openalex.org/I169541294,Flinders University,education
-https://openalex.org/I45084792,University of Florence,education
-https://openalex.org/I76198965,Friedrich Schiller University Jena,education
-https://openalex.org/I171543936,Free University of Bozen-Bolzano,education
-https://openalex.org/I4210109323,InteraXon (Canada),company
-https://openalex.org/I48018076,Christ University,education
-https://openalex.org/I4210153200,BC Children's Hospital,healthcare
-https://openalex.org/I188538660,University of Colorado Boulder,education
-https://openalex.org/I98704320,Icahn School of Medicine at Mount Sinai,education
-https://openalex.org/I1283280774,Brigham and Women's Hospital,healthcare
-https://openalex.org/I1316535847,Beth Israel Deaconess Medical Center,healthcare
-https://openalex.org/I2799748957,Spaulding Rehabilitation Hospital,healthcare
-https://openalex.org/I4210087915,Massachusetts General Hospital,healthcare
-https://openalex.org/I204465549,Washington University in St. Louis,education
-https://openalex.org/I86519309,The University of Texas at Austin,education
-https://openalex.org/I162577319,The University of Texas at Dallas,education
-https://openalex.org/I4210144023,VA Heart of Texas Health Care Network,healthcare
-https://openalex.org/I145608581,University of Miami,education
-https://openalex.org/I4210110613,Bruce W. Carter VA Medical Center,healthcare
-https://openalex.org/I192703390,Ming Chuan University,education
-https://openalex.org/I114150738,Fu Jen Catholic University,education
-https://openalex.org/I2801463291,Istituto Giannina Gaslini,healthcare
-https://openalex.org/I4210141686,Centro Hospitalar de Vila Nova de Gaia,healthcare
-https://openalex.org/I4405261575,Unidade Local de Saúde Gaia/Espinho,healthcare
-https://openalex.org/I4210103130,Helios Klinikum Krefeld,healthcare
-https://openalex.org/I76134821,Medical University of Vienna,education
-https://openalex.org/I4210159312,Institute of Biocybernetics and Biomedical Engineering,facility
-https://openalex.org/I99542240,Polish Academy of Sciences,government
-https://openalex.org/I189158943,University of Milan,education
-https://openalex.org/I2803066834,Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico,healthcare
-https://openalex.org/I4210152066,IRCCS Eugenio Medea,facility
-https://openalex.org/I2800129641,Great Ormond Street Hospital,healthcare
-https://openalex.org/I2800349819,Great Ormond Street Hospital for Children NHS Foundation Trust,healthcare
-https://openalex.org/I1321649718,Royal Children's Hospital,healthcare
-https://openalex.org/I4210150290,Murdoch Children's Research Institute,nonprofit
-https://openalex.org/I180670191,"University of California, San Francisco",education
-https://openalex.org/I3018483916,University Medical Center Utrecht,healthcare
-https://openalex.org/I84356168,Central Institute of Psychiatry,healthcare
-https://openalex.org/I4391768142,State Key Laboratory of Cognitive Neuroscience and Learning,facility
-https://openalex.org/I4210101790,VA Tennessee Valley Healthcare System,healthcare
-https://openalex.org/I4210103776,Nashville VA Medical Center,healthcare
-https://openalex.org/I1281400175,Oslo University Hospital,healthcare
-https://openalex.org/I2802281627,Sykehuset i Vestfold,healthcare
-https://openalex.org/I183935753,King's College London,education
-https://openalex.org/I68106152,Universidade Federal de Goiás,education
-https://openalex.org/I66513531,Fayoum University,education
-https://openalex.org/I71999127,Universitat de Barcelona,education
-https://openalex.org/I861853513,Sapienza University of Rome,education
-https://openalex.org/I4210147380,California Northstate University,education
-https://openalex.org/I6332465,Morehouse School of Medicine,education
-https://openalex.org/I133771110,University of Cape Coast,education
-https://openalex.org/I4405285823,Research and Grant Institute of Ghana,nonprofit
-https://openalex.org/I138690464,University of Ghana,education
-https://openalex.org/I97231232,Nelson Mandela African Institution of Science and Technology,education
-https://openalex.org/I141649380,Western Michigan University,education
-https://openalex.org/I122534668,Marche Polytechnic University,education
-https://openalex.org/I201324441,University of Ferrara,education
-https://openalex.org/I4210113215,IRCCS Ospedale Galeazzi - Sant'Ambrogio,healthcare
-https://openalex.org/I106165777,University of Central Florida,education
 https://openalex.org/I12097938,West Virginia University,education
-https://openalex.org/I151934421,University of Northern British Columbia,education
-https://openalex.org/I177639307,University of Dundee,education
-https://openalex.org/I168635309,University of Calgary,education
-https://openalex.org/I123534392,University of North Texas,education
-https://openalex.org/I103163165,Florida State University,education
-https://openalex.org/I103635307,"University of California, Riverside",education
-https://openalex.org/I114457229,University of Geneva,education
-https://openalex.org/I4654613,University of Warsaw,education
-https://openalex.org/I44852757,Liverpool Hope University,education
-https://openalex.org/I83809506,University of South Alabama,education
-https://openalex.org/I190082696,Durham University,education
-https://openalex.org/I204337017,Aarhus University,education
-https://openalex.org/I176453806,University of Potsdam,education
+https://openalex.org/I44260953,Heinrich Heine University Düsseldorf,education
+https://openalex.org/I39586589,Swansea University,education
+https://openalex.org/I4210109719,Bundeswehrkrankenhaus,healthcare
+https://openalex.org/I4210089997,Institut für Bewusstseins- und Traumforschung,facility
+https://openalex.org/I202697423,University of Zurich,education
+https://openalex.org/I99041443,Mississippi State University,education
+https://openalex.org/I4210166778,Canadian Sleep & Circadian Network,facility
+https://openalex.org/I2800875313,Mental Health Services,healthcare
+https://openalex.org/I4210145385,Capital Region of Denmark,government
+https://openalex.org/I20121455,Bielefeld University,education
+https://openalex.org/I4210145969,Max Planck Institute of Psychiatry,facility
+https://openalex.org/I4210089303,Arq Psychotrauma Expert Group,healthcare
+https://openalex.org/I4210105103,Foundation Centrum '45,healthcare
+https://openalex.org/I4210091510,International Psychoanalytic University Berlin,education
 https://openalex.org/I185103710,"University of California, Santa Cruz",education
-https://openalex.org/I24603500,University of Massachusetts Amherst,education
+https://openalex.org/I4210135193,Sleep and Human Health Institute,healthcare
+https://openalex.org/I97429440,University of Wales,education
+https://openalex.org/I186803428,Brock University,education
+https://openalex.org/I180825142,"City, University of London",education
+https://openalex.org/I177725633,Chinese University of Hong Kong,education
+https://openalex.org/I2799425052,Guangdong General Hospital,healthcare
+https://openalex.org/I4210145693,Guangdong Academy of Medical Sciences,healthcare
+https://openalex.org/I2800762105,Shatin Hospital,healthcare
+https://openalex.org/I1324220072,Mount Sinai Hospital,healthcare
+https://openalex.org/I881427289,University of Gothenburg,education
+https://openalex.org/I153455119,University of Zimbabwe,education
+https://openalex.org/I95023434,University of KwaZulu-Natal,education
+https://openalex.org/I2802171185,Oxford Health NHS Foundation Trust,healthcare
+https://openalex.org/I3018771216,LMU Klinikum,healthcare
+https://openalex.org/I1285301757,Rush University Medical Center,healthcare
+https://openalex.org/I4210099985,Research Unit on Children's Psychosocial Maladjustment,other
+https://openalex.org/I4210148263,GATA Haydarpaşa Eğitim Hastanesi,healthcare
+https://openalex.org/I138006243,University of Arizona,education
+https://openalex.org/I121934306,Tufts University,education
+https://openalex.org/I28792581,University of Rochester Medicine,healthcare
+https://openalex.org/I4210114695,Syracuse VA Medical Center,healthcare
+https://openalex.org/I5388228,University of Rochester,education
+https://openalex.org/I4210102758,GGz centraal,other
+https://openalex.org/I193662353,Utrecht University,education
+https://openalex.org/I29770179,Budapest University of Technology and Economics,education
+https://openalex.org/I7597260,Hungarian Academy of Sciences,government
+https://openalex.org/I227486990,University of Szeged,education
+https://openalex.org/I101202996,Semmelweis University,education
+https://openalex.org/I4405288601,Phoenix Australia - Centre for Posttraumatic Mental Health,nonprofit
+https://openalex.org/I2800453128,Austin Hospital,healthcare
+https://openalex.org/I4210163497,Austin Health,healthcare
+https://openalex.org/I4210157122,Heidelberg Repatriation Hospital,healthcare
+https://openalex.org/I304011483,Grigore T. Popa University of Medicine and Pharmacy,education
+https://openalex.org/I141649914,Nanchang University,education
+https://openalex.org/I20231570,Peking University,education
+https://openalex.org/I4210162420,Peking University Sixth Hospital,healthcare
+https://openalex.org/I4210164024,First Affiliated Hospital of Nanchang University,healthcare
+https://openalex.org/I204866599,VA Palo Alto Health Care System,healthcare
+https://openalex.org/I4210103836,National Center for PTSD,other
+https://openalex.org/I4210158294,National Center for Post Traumatic Stress Disorder,facility
+https://openalex.org/I162608824,University of Sussex,education
+https://openalex.org/I5681781,The University of Adelaide,education
+https://openalex.org/I196729704,SIU Medicine,education
+https://openalex.org/I175532246,University of Eastern Finland,education
+https://openalex.org/I4210089552,North Karelia Central Hospital,healthcare
+https://openalex.org/I2800394112,Helsinki University Hospital,healthcare
+https://openalex.org/I151808059,Colorado School of Public Health,education
+https://openalex.org/I153648349,University of Leicester,education
+https://openalex.org/I4210133394,Philadelphia VA Medical Center,healthcare
+https://openalex.org/I39422238,University of Illinois Chicago,education
+https://openalex.org/I79576946,University of Pennsylvania,education
+https://openalex.org/I22465464,University of Münster,education
+https://openalex.org/I4210108215,VA West Los Angeles Medical Center,healthcare
+https://openalex.org/I124227911,Ben-Gurion University of the Negev,education
+https://openalex.org/I154099455,Shandong University,education
+https://openalex.org/I2802351361,Centre Hospitalier Universitaire Sainte-Justine,healthcare
+https://openalex.org/I4405268511,CHU Sainte-Justine Research Center,facility
+https://openalex.org/I4210146953,St.-Johannes-Hospital Dortmund,healthcare
+https://openalex.org/I4405289425,University of Toronto Mississauga,education
+https://openalex.org/I4210118560,Max Planck Institute for Evolutionary Anthropology,facility
+https://openalex.org/I182078086,University of Dar es Salaam,education
+https://openalex.org/I4210097861,Laboratoire National de Santé Publique du Congo,healthcare
+https://openalex.org/I107639228,University of Notre Dame,education
+https://openalex.org/I133999245,"University of Nevada, Las Vegas",education
+https://openalex.org/I87208437,University of Tulsa,education
+https://openalex.org/I180923762,University of Cologne,education
+https://openalex.org/I4210149264,Krankenhaus Porz am Rhein,healthcare
+https://openalex.org/I111088046,Boston University,education
+https://openalex.org/I63190737,"University at Buffalo, State University of New York",education
+https://openalex.org/I100532134,Lyon 1 Université,education
+https://openalex.org/I4210095118,Centre de Recherche en Neurosciences de Lyon,facility
+https://openalex.org/I662221,Trent University,education
+https://openalex.org/I4210156450,University Medical Centre Mannheim,healthcare
+https://openalex.org/I1322918889,United States Department of Veterans Affairs,government
+https://openalex.org/I193531525,George Washington University,education
+https://openalex.org/I4210088910,James A. Haley Veterans' Hospital,healthcare
+https://openalex.org/I8248082,Florida Agricultural and Mechanical University,education
+https://openalex.org/I2613432,University of South Florida,education
+https://openalex.org/I4210147440,Waypoint Centre for Mental Health Care,healthcare
+https://openalex.org/I76903346,University of Coimbra,education
+https://openalex.org/I4210153856,Second Xiangya Hospital of Central South University,healthcare
+https://openalex.org/I14992734,Hunan University of Traditional Chinese Medicine,education
+https://openalex.org/I16609230,Hunan University,education
+https://openalex.org/I77396741,Hunan University of Technology and Business,education
+https://openalex.org/I102939073,Universidade Estadual do Ceará,education
+https://openalex.org/I63966007,Massachusetts Institute of Technology,education
+https://openalex.org/I4210097593,Hospital Roberto del Rio,healthcare
+https://openalex.org/I69737025,Universidad de Chile,education
+https://openalex.org/I95630760,Camden and Islington NHS Foundation Trust,healthcare
+https://openalex.org/I4210097146,Hospital de Clínicas de Porto Alegre,healthcare
+https://openalex.org/I51882195,Universidade Luterana do Brasil,education
+https://openalex.org/I79767729,Pontifícia Universidade Católica de Campinas,education
+https://openalex.org/I3017598443,Universidade de Franca,education
+https://openalex.org/I88273585,Universidade Federal de São Paulo,education
+https://openalex.org/I177909021,Universidade Federal de São Carlos,education
+https://openalex.org/I4405285979,Fiocruz Amazônia,facility
+https://openalex.org/I52325,Fundação Oswaldo Cruz,facility
+https://openalex.org/I47327664,Universidade Federal do Maranhão,education
+https://openalex.org/I110676245,Universidade Católica de Pelotas,education
+https://openalex.org/I169248161,Universidade Federal de Pelotas,education
+https://openalex.org/I162096671,Universidad de Los Andes,education
+https://openalex.org/I158937107,Swiss Tropical and Public Health Institute,facility
+https://openalex.org/I4210149340,"Centre universitaire de médecine générale et santé publique, Lausanne",healthcare
+https://openalex.org/I97565354,University of Lausanne,education
+https://openalex.org/I909854389,London School of Economics and Political Science,education
+https://openalex.org/I25112270,Universidade Federal de Pernambuco,education
+https://openalex.org/I16097986,Universitat de València,education
+https://openalex.org/I51235708,Universidade Federal do Espírito Santo,education
+https://openalex.org/I46247651,University of Manitoba,education
+https://openalex.org/I126158947,Universidade Federal da Bahia,education
+https://openalex.org/I132950312,Escola Bahiana de Medicina e Saúde Pública,education
+https://openalex.org/I4210141686,Centro Hospitalar de Vila Nova de Gaia,healthcare
+https://openalex.org/I155381812,University of Trás-os-Montes and Alto Douro,education
+https://openalex.org/I4210147797,Instituto Federal Farroupilha,education
+https://openalex.org/I3121799822,Universidade Federal do Piauí,education
+https://openalex.org/I40434647,Université Paris Nanterre,education
+https://openalex.org/I147238563,Hanseo University,education
+https://openalex.org/I177023625,Hansei University,education
+https://openalex.org/I4210167247,National Institute of Mental Health,facility
 https://openalex.org/I32021983,Christian-Albrechts-Universität zu Kiel,education
 https://openalex.org/I177802217,University of Mannheim,education
-https://openalex.org/I44260953,Heinrich Heine University Düsseldorf,education
-https://openalex.org/I4210085914,Canadian Fitness and Lifestyle Research Institute,nonprofit
-https://openalex.org/I2802384191,Children's Hospital at Westmead,healthcare
-https://openalex.org/I1289490764,Centers for Disease Control and Prevention,government
-https://openalex.org/I26538001,San Diego State University,education
-https://openalex.org/I4210166137,Urho Kaleva Kekkonen Institute,healthcare
-https://openalex.org/I23923803,University of Exeter,education
-https://openalex.org/I195460627,University of Aberdeen,education
-https://openalex.org/I180825142,"City, University of London",education
-https://openalex.org/I4401726869,"City St George's, University of London",education
-https://openalex.org/I84884186,Newcastle University,education
-https://openalex.org/I20581793,University of Kent,education
-https://openalex.org/I130828816,University of Leeds,education
-https://openalex.org/I2800495676,Bradford Royal Infirmary,healthcare
-https://openalex.org/I4210166758,Bradford Teaching Hospitals NHS Foundation Trust,healthcare
-https://openalex.org/I4405265246,Bradford Institute for Health Research,nonprofit
-https://openalex.org/I164389053,Fordham University,education
-https://openalex.org/I114090438,Goethe University Frankfurt,education
-https://openalex.org/I4401726842,Yum! Brands (United States),company
-https://openalex.org/I4210136254,Children’s Health Research Institute,healthcare
-https://openalex.org/I154425047,University of Alberta,education
-https://openalex.org/I4210131405,Women and Children’s Health Research Institute,facility
-https://openalex.org/I4210096394,Queens University,education
-https://openalex.org/I2799330578,Children's Hospital of Eastern Ontario,healthcare
-https://openalex.org/I4210112146,Canadian Society for Exercise Physiology,facility
-https://openalex.org/I4210164365,Institut Nacional d'Educació Física de Catalunya,education
-https://openalex.org/I88060688,Universidad Politécnica de Madrid,education
-https://openalex.org/I32625721,University of Saskatchewan,education
-https://openalex.org/I1323843004,Sunnybrook Health Science Centre,healthcare
-https://openalex.org/I4210130843,Sinai Health System,healthcare
-https://openalex.org/I4405274570,Canadian Association of Midwives,nonprofit
-https://openalex.org/I4210116946,Middlesex London Health Unit,healthcare
-https://openalex.org/I128807351,Camosun College,education
-https://openalex.org/I880615350,SUNY Cortland,education
-https://openalex.org/I206945453,Paderborn University,education
-https://openalex.org/I167360494,University of Wuppertal,education
-https://openalex.org/I8408910,Cardiff Metropolitan University,education
-https://openalex.org/I156087764,"University of California, Merced",education
-https://openalex.org/I204824540,University of Wollongong,education
-https://openalex.org/I4210091629,Illawarra Health and Medical Research Institute,facility
-https://openalex.org/I4210112802,National Research Center for Preventive Medicine,facility
-https://openalex.org/I177725633,Chinese University of Hong Kong,education
-https://openalex.org/I114027177,University of North Carolina at Chapel Hill,education
-https://openalex.org/I2800516725,Royal Victoria Infirmary,healthcare
-https://openalex.org/I2801663869,Newcastle upon Tyne Hospitals NHS Foundation Trust,healthcare
-https://openalex.org/I2800192669,Akershus University Hospital,healthcare
-https://openalex.org/I76283144,Norwegian School of Sport Sciences,education
-https://openalex.org/I2613432,University of South Florida,education
-https://openalex.org/I200650556,University of Agder,education
-https://openalex.org/I25974101,University of Würzburg,education
-https://openalex.org/I33213144,University of Florida,education
-https://openalex.org/I1325736334,Battelle,nonprofit
-https://openalex.org/I5740404,Tianjin Medical University,education
-https://openalex.org/I4210125036,Tianjin Central Hospital of Gynecology Obstetrics,healthcare
-https://openalex.org/I177877127,The University of Western Australia,education
-https://openalex.org/I4210130930,Peking University First Hospital,healthcare
-https://openalex.org/I52353378,Laurentian University,education
-https://openalex.org/I1319815248,Statistics Canada,government
-https://openalex.org/I177181097,Durban University of Technology,education
-https://openalex.org/I869660684,University of the Western Cape,education
-https://openalex.org/I95023434,University of KwaZulu-Natal,education
-https://openalex.org/I74899385,Central Queensland University,education
-https://openalex.org/I4210156754,Freemasons Foundation Centre for Men's Health,other
-https://openalex.org/I5681781,The University of Adelaide,education
-https://openalex.org/I169248161,Universidade Federal de Pelotas,education
-https://openalex.org/I177235860,Public Health Agency of Canada,government
-https://openalex.org/I113281461,Bishop's University,education
-https://openalex.org/I35926432,Mackay Medical University,education
-https://openalex.org/I25251306,Yuanpei University,education
-https://openalex.org/I183570559,National Chiayi University,education
-https://openalex.org/I4210102996,Far Eastern Memorial Hospital,healthcare
-https://openalex.org/I143302722,University of Kentucky,education
-https://openalex.org/I212119943,University of Victoria,education
-https://openalex.org/I94339441,Western Kentucky University,education
-https://openalex.org/I4210090959,Amhara Regional Health Bureau,government
-https://openalex.org/I8764889,University of Gondar,education
-https://openalex.org/I4210159389,St. Paul's Hospital Millennium Medical College,healthcare
-https://openalex.org/I200745827,Université TÉLUQ,education
-https://openalex.org/I57206974,New York University,education
-https://openalex.org/I78715868,University of Arkansas at Fayetteville,education
-https://openalex.org/I189774192,Colorado College,education
-https://openalex.org/I15766117,University of Graz,education
-https://openalex.org/I190249584,Universität Innsbruck,education
-https://openalex.org/I133837150,University of Huddersfield,education
-https://openalex.org/I11983389,Manchester Metropolitan University,education
-https://openalex.org/I1745920,University of Wisconsin–Platteville,education
-https://openalex.org/I4210112724,Center For Balanced Living,nonprofit
-https://openalex.org/I153901656,University of North Carolina Wilmington,education
-https://openalex.org/I43579087,University of Wisconsin–Milwaukee,education
-https://openalex.org/I201448701,University of Washington,education
-https://openalex.org/I123185442,Reykjavík University,education
-https://openalex.org/I1343052199,Kaiser Permanente,nonprofit
-https://openalex.org/I4210122929,Kaiser Permanente San Francisco Medical Center,healthcare
-https://openalex.org/I1336788258,California Department of Public Health,government
-https://openalex.org/I34352273,Maastricht University,education
-https://openalex.org/I126307644,University of Iowa,education
-https://openalex.org/I71838634,San Francisco State University,education
-https://openalex.org/I123946342,Binghamton University,education
-https://openalex.org/I63190737,"University at Buffalo, State University of New York",education
-https://openalex.org/I146416000,University of Kansas,education
-https://openalex.org/I888729015,University of Colorado Colorado Springs,education
-https://openalex.org/I162608824,University of Sussex,education
-https://openalex.org/I61032284,SUNY Fredonia,education
-https://openalex.org/I55732556,Arizona State University,education
-https://openalex.org/I75421653,University of Missouri–Kansas City,education
-https://openalex.org/I75027704,University of Tennessee at Knoxville,education
-https://openalex.org/I149704539,Deakin University,education
-https://openalex.org/I12912129,Northeastern University,education
-https://openalex.org/I4210132125,Hôpital Lapeyronie,healthcare
-https://openalex.org/I196829312,La Trobe University,education
-https://openalex.org/I24571045,University of North Dakota,education
-https://openalex.org/I185071736,Chapman University,education
-https://openalex.org/I87216513,Michigan State University,education
-https://openalex.org/I33434090,University of Massachusetts Boston,education
-https://openalex.org/I176790772,Murdoch University,education
-https://openalex.org/I4210102376,Centers for Disease Control and Prevention,government
-https://openalex.org/I4210145675,Centers for Disease Control and Prevention,government
-https://openalex.org/I154570441,"University of California, Santa Barbara",education
-https://openalex.org/I185443292,Wayne State University,education
-https://openalex.org/I16391192,Tel Aviv University,education
-https://openalex.org/I39422238,University of Illinois Chicago,education
-https://openalex.org/I152479009,Biola University,education
-https://openalex.org/I56590836,Monash University,education
-https://openalex.org/I74413500,University of Windsor,education
-https://openalex.org/I70030316,Juvenile Protective Association,nonprofit
-https://openalex.org/I1328723229,Planned Parenthood,nonprofit
-https://openalex.org/I4210119589,Durham VA Health Care System,healthcare
-https://openalex.org/I35711545,Catawba College,education
-https://openalex.org/I4498119,Connecticut College,education
-https://openalex.org/I4210109415,Universitas Muhammadiyah Aceh,education
-https://openalex.org/I187494767,Universitas Syiah Kuala,education
-https://openalex.org/I4405276486,Universitas Uluwiyah Mojokerto,education
-https://openalex.org/I4405276226,Universitas Panca Sakti Bekasi,education
-https://openalex.org/I4210094250,Universitas Dehasen Bengkulu,education
-https://openalex.org/I185163786,King Abdulaziz University,education
-https://openalex.org/I4210153780,Universidad Nacional de Chimborazo,education
-https://openalex.org/I157725225,University of Illinois Urbana-Champaign,education
-https://openalex.org/I39398033,Pontificia Universidad Católica del Ecuador,education
-https://openalex.org/I63634437,Universidad Autónoma de Madrid,education
-https://openalex.org/I4210127378,Universidad Indoamérica,education
-https://openalex.org/I4405277579,"Universidad Indoamérica, Sede Quito",education
-https://openalex.org/I4210090927,Universidad Estatal de Milagro,education
-https://openalex.org/I4210144088,Universidad Técnica de Ambato,education
-https://openalex.org/I214830159,Universidad Privada San Juan Bautista,education
-https://openalex.org/I4405284881,Pontificia Universidad Católica del Ecuador Sede Ambato,education
-https://openalex.org/I189914110,University of Cuenca,education
-https://openalex.org/I4210158921,Escuela Militar de Cadetes General José María Córdova,education
-https://openalex.org/I50441567,Universitat de les Illes Balears,education
-https://openalex.org/I129801699,University of Tasmania,education
-https://openalex.org/I78757542,University of Newcastle Australia,education
-https://openalex.org/I16667517,Black Dog Institute,healthcare
-https://openalex.org/I2799732068,Royal Prince Alfred Hospital,healthcare
-https://openalex.org/I4210140513,Sydney Local Health District,government
-https://openalex.org/I4210102099,VA Ann Arbor Healthcare System,healthcare
-https://openalex.org/I4210114783,VA Center for Clinical Management Research,healthcare
-https://openalex.org/I4210110978,Louis Stokes Cleveland VA Medical Center,healthcare
-https://openalex.org/I3143470655,Institute for Health Metrics and Evaluation,facility
-https://openalex.org/I141584323,University of Hertfordshire,education
-https://openalex.org/I4388482656,Ottawa Hospital Research Institute,healthcare
-https://openalex.org/I79765343,University of Vaasa,education
-https://openalex.org/I34771391,University of Cyprus,education
-https://openalex.org/I4405258728,National Drug and Alcohol Research Centre,facility
-https://openalex.org/I4210166710,Schizophrenia Research Institute,facility
-https://openalex.org/I28407311,University of Manchester,education
-https://openalex.org/I156216236,Qassim University,education
-https://openalex.org/I2800201399,NHS Greater Glasgow and Clyde,healthcare
-https://openalex.org/I4210105605,Queensland Centre for Mental Health Research,facility
-https://openalex.org/I42131985,National Health and Medical Research Council,government
-https://openalex.org/I4210118716,Trimbos Institute,facility
-https://openalex.org/I170429926,European Science Foundation,nonprofit
-https://openalex.org/I118347636,Australian National University,education
-https://openalex.org/I4405269967,National Drug Research Institute,facility
-https://openalex.org/I4210108821,Prince of Wales Hospital,healthcare
-https://openalex.org/I874055015,Teesside University,education
-https://openalex.org/I4210145369,Arkin,healthcare
-https://openalex.org/I4210139202,GGZ inGeest,funder
-https://openalex.org/I4210151833,Amsterdam University Medical Centers,healthcare
-https://openalex.org/I4210109446,Amsterdam Institute for Addiction Research,facility
-https://openalex.org/I4210137740,South Australian Health and Medical Research Institute,healthcare
-https://openalex.org/I4210140905,Central Coast Local Health District,healthcare
-https://openalex.org/I2801351115,Government of New South Wales,government
-https://openalex.org/I153297377,Medical University of South Carolina,education
-https://openalex.org/I4210150356,University of Washington Tacoma,education
-https://openalex.org/I92446798,Colorado State University,education
-https://openalex.org/I84392919,Temple University,education
-https://openalex.org/I1298353152,SRI International,nonprofit
-https://openalex.org/I118353179,DePaul University,education
-https://openalex.org/I4210144839,Hamad bin Khalifa University,education
-https://openalex.org/I3121641575,Yasouj University,education
-https://openalex.org/I106118109,Eötvös Loránd University,education
-https://openalex.org/I216306336,J. Selye University,education
-https://openalex.org/I66108857,Gallaudet University,education
-https://openalex.org/I155173764,Rochester Institute of Technology,education
-https://openalex.org/I10052268,New Mexico State University,education
-https://openalex.org/I66514158,Hacettepe University,education
-https://openalex.org/I137996928,Selçuk University,education
-https://openalex.org/I202671389,University of Applied Sciences Landshut,education
-https://openalex.org/I172780181,University of the Punjab,education
-https://openalex.org/I71966907,University of Northern Colorado,education
-https://openalex.org/I95781656,Western Oregon University,education
-https://openalex.org/I4403386715,"Education, Discours et Apprentissages",facility
-https://openalex.org/I530967,Toronto Metropolitan University,education
-https://openalex.org/I149768937,University of Namur,education
-https://openalex.org/I129774422,University of Vienna,education
-https://openalex.org/I32062511,Heriot-Watt University,education
-https://openalex.org/I205274468,Trinity College Dublin,education
-https://openalex.org/I192619145,University of the Witwatersrand,education
-https://openalex.org/I2799725268,Manchester Academic Health Science Centre,healthcare
-https://openalex.org/I4210092852,Manchester University NHS Foundation Trust,healthcare
-https://openalex.org/I4403386473,"Islamic Azad University, West Tehran Branch",education
-https://openalex.org/I118501908,National Research University Higher School of Economics,education
-https://openalex.org/I195575238,Middlebury College,education
-https://openalex.org/I4405273978,Universitas Muhammadiyah Pringsewu,education
-https://openalex.org/I166459259,Shiraz University,education
-https://openalex.org/I28285804,The University of Dodoma,education
-https://openalex.org/I43480833,Kyambogo University,education
-https://openalex.org/I61174481,University of Akureyri,education
-https://openalex.org/I149919469,California Polytechnic State University,education
-https://openalex.org/I878454856,Hasselt University,education
-https://openalex.org/I4210121274,Manipal University College Malaysia,education
-https://openalex.org/I897542642,University of Plymouth,education
-https://openalex.org/I164861460,Manipal Academy of Higher Education,education
-https://openalex.org/I4210111977,Sikkim Manipal University,education
-https://openalex.org/I81433678,Sikkim Manipal University,education
-https://openalex.org/I82951845,RMIT University,education
-https://openalex.org/I63525965,Western Sydney University,education
-https://openalex.org/I177097968,University of Tennessee at Chattanooga,education
-https://openalex.org/I155707491,Haverford College,education
-https://openalex.org/I141450709,Monmouth University,education
-https://openalex.org/I205783295,Cornell University,education
-https://openalex.org/I54648344,Bronx Community College,education
-https://openalex.org/I4210115145,"University of Minnesota, Duluth",education
-https://openalex.org/I2800403580,University of Minnesota System,education
-https://openalex.org/I129826125,Södertörn University,education
-https://openalex.org/I196679149,Lander University,education
-https://openalex.org/I430641,United States Air Force Academy,government
-https://openalex.org/I254571519,Bartin University,education
-https://openalex.org/I223669574,Shahid Sadoughi University of Medical Sciences and Health Services,education
-https://openalex.org/I4210137384,Centre for Health Technology and Services Research,facility
-https://openalex.org/I60858718,University of Aveiro,education
-https://openalex.org/I56125125,Universidade Politécnica de Viseu,education
-https://openalex.org/I114982161,Isfahan University of Medical Sciences,education
-https://openalex.org/I163205636,Tabriz University of Medical Sciences,education
-https://openalex.org/I4405260822,RISE - Health Research Network,other
-https://openalex.org/I4405263123,Instituto de Ciências Biomédicas Albel Salazar,education
-https://openalex.org/I4210141702,University of Gävle,education
-https://openalex.org/I200432940,Allameh Tabataba'i University,education
-https://openalex.org/I182534213,Universidade do Porto,education
-https://openalex.org/I44461941,University of Houston,education
-https://openalex.org/I4210101654,Universitas Islam Negeri Ar-Raniry,education
-https://openalex.org/I4210107902,Sunan Gunung Djati State Islamic University Bandung,education
-https://openalex.org/I4405269010,"Interdisciplinary Centre for Mathematical and Computational Modelling, University of Warsaw",facility
-https://openalex.org/I4210141763,Institut Agama Islam Negeri Manado,education
-https://openalex.org/I4210113623,Universitas Flores,education
-https://openalex.org/I4210124507,Universitas Islam Negeri Raden Intan Lampung,education
-https://openalex.org/I4210157013,Universitas Tunas Pembangunan,education
-https://openalex.org/I4210148414,Institut Agama Islam Negeri Bengkulu,education
-https://openalex.org/I2799392579,Jakarta State Polytechnic,education
-https://openalex.org/I4210090649,UIN Sunan Ampel Surabaya,education
-https://openalex.org/I4405275185,Institut Agama Islam Nazhatut Thullab Sampang,education
-https://openalex.org/I3131389504,Muhammadiyah University of Surakarta,education
-https://openalex.org/I130218214,Indonesia University of Education,education
-https://openalex.org/I919958821,Bayero University Kano,education
-https://openalex.org/I40347166,University of Chicago,education
-https://openalex.org/I104651037,Millersville University,education
-https://openalex.org/I154799132,Université de Moncton,education
-https://openalex.org/I2801508603,Cambridge Hospital,healthcare
-https://openalex.org/I39642139,Kermanshah University of Medical Sciences,education
-https://openalex.org/I1307098950,Salk Institute for Biological Studies,nonprofit
-https://openalex.org/I1299303238,National Institutes of Health,government
-https://openalex.org/I4210121815,National Institute on Alcohol Abuse and Alcoholism,facility
-https://openalex.org/I149899117,Max Planck Society,nonprofit
-https://openalex.org/I4210097113,Ernst Strüngmann Institute for Neuroscience,facility
-https://openalex.org/I84218800,"University of California, Davis",education
-https://openalex.org/I165524941,Wellcome Centre for Human Neuroimaging,facility
-https://openalex.org/I4405261313,"Donders Institute for Brain, Cognition and Behaviour",facility
-https://openalex.org/I204308271,Medical College of Wisconsin,education
-https://openalex.org/I2801148111,McLean Hospital,healthcare
-https://openalex.org/I4210127055,Athinoula A. Martinos Center for Biomedical Imaging,facility
-https://openalex.org/I4210159521,Laureate Institute for Brain Research,facility
-https://openalex.org/I87208437,University of Tulsa,education
-https://openalex.org/I181547552,Baylor College of Medicine,education
-https://openalex.org/I4210147586,Texas Children's Hospital,funder
-https://openalex.org/I83399316,Rockefeller University,education
-https://openalex.org/I102134673,Linköping University,education
-https://openalex.org/I4210155236,National Research Council,nonprofit
-https://openalex.org/I4210166865,Institute of Cognitive Sciences and Technologies,facility
-https://openalex.org/I197251160,Hebrew University of Jerusalem,education
-https://openalex.org/I1282927834,Cedars-Sinai Medical Center,healthcare
-https://openalex.org/I125043107,Nathan Kline Institute for Psychiatric Research,nonprofit
-https://openalex.org/I138220800,Georgia College & State University,education
-https://openalex.org/I4210130445,Max Planck Institute for Human Cognitive and Brain Sciences,facility
-https://openalex.org/I138898306,Reichman University,education
-https://openalex.org/I1292859797,Montreal Neurological Institute and Hospital,healthcare
-https://openalex.org/I171892758,Forschungszentrum Jülich,facility
-https://openalex.org/I35440088,ETH Zurich,education
-https://openalex.org/I204730241,Université Paris Cité,education
-https://openalex.org/I4387154659,Centre Neurosciences intégratives et Cognition,facility
-https://openalex.org/I52099693,University of York,education
-https://openalex.org/I4210156784,Alto Neuroscience (United States),company
-https://openalex.org/I27804330,Brown University,education
-https://openalex.org/I4405286343,"Institute for the Advanced Study of Human Biology, Kyoto University",facility
-https://openalex.org/I144112489,McGovern Institute for Brain Research,facility
-https://openalex.org/I63966007,Massachusetts Institute of Technology,education
-https://openalex.org/I142637625,Okinawa Institute of Science and Technology Graduate University,education
-https://openalex.org/I195525897,Research Institute of Molecular Pathology,facility
-https://openalex.org/I4210142901,Vienna Biocenter,other
-https://openalex.org/I121934306,Tufts University,education
-https://openalex.org/I170897317,Duke University,education
-https://openalex.org/I4210154663,Kansas City VA Medical Center,healthcare
-https://openalex.org/I246010334,Università degli Studi di Enna Kore,education
-https://openalex.org/I4210129405,Ospedale Infermi di Rimini,healthcare
-https://openalex.org/I79940851,University of Brescia,education
-https://openalex.org/I110002522,University of Essex,education
-https://openalex.org/I877107187,University of Roehampton,education
-https://openalex.org/I4210165351,Toyota Central Research and Development Laboratories (Japan),company
-https://openalex.org/I4210136897,National Institute on Aging,facility
-https://openalex.org/I6902469,Brandeis University,education
-https://openalex.org/I79272384,"University of Maryland, Baltimore County",education
-https://openalex.org/I91045830,Texas A&M University,education
-https://openalex.org/I58610484,Seattle University,education
-https://openalex.org/I117965899,University of Hawaiʻi at Mānoa,education
-https://openalex.org/I4210113474,Kyungil University,education
-https://openalex.org/I4210090411,Google DeepMind (United Kingdom),company
-https://openalex.org/I41156924,Victoria University of Wellington,education
-https://openalex.org/I4405259597,Ministry of Social Development,government
-https://openalex.org/I189196454,The University of Texas at Arlington,education
-https://openalex.org/I139290212,Hofstra University,education
-https://openalex.org/I4405252859,Institute of Behavioral Sciences,facility
-https://openalex.org/I202276237,Medical University of Graz,education
-https://openalex.org/I94624287,University of Twente,education
-https://openalex.org/I169335092,University of North Carolina at Greensboro,education
-https://openalex.org/I120125038,Bond University,education
-https://openalex.org/I80281795,University of Otago,education
-https://openalex.org/I13591777,University of Nottingham Ningbo China,education
-https://openalex.org/I4210126319,Duke-NUS Medical School,education
-https://openalex.org/I165488957,Lingnan University,education
-https://openalex.org/I4432739,University of Bergen,education
-https://openalex.org/I87354575,National Chengchi University,education
-https://openalex.org/I142974352,National Sun Yat-sen University,education
-https://openalex.org/I47838141,Saint Louis University,education
-https://openalex.org/I122266389,University of Nebraska at Omaha,education
-https://openalex.org/I74775410,Rice University,education
-https://openalex.org/I72816309,Drexel University,education
-https://openalex.org/I194450716,Jilin University,education
-https://openalex.org/I152804834,Tzu Chi College of Technology,education
-https://openalex.org/I37461747,Wuhan University,education
-https://openalex.org/I204983213,Harbin Institute of Technology,education
-https://openalex.org/I129043915,University of Udine,education
-https://openalex.org/I79817857,University of Guelph,education
-https://openalex.org/I4210138220,Institut de Neurosciences de la Timone,facility
-https://openalex.org/I119942576,University of the Pacific,education
-https://openalex.org/I37796252,Beijing University of Technology,education
-https://openalex.org/I124357947,University of London,education
-https://openalex.org/I98259816,"Birkbeck, University of London",education
-https://openalex.org/I91047523,Bath Spa University,education
-https://openalex.org/I909854389,London School of Economics and Political Science,education
-https://openalex.org/I130701444,Georgia Institute of Technology,education
-https://openalex.org/I35345632,Institut de Recherche et Coordination Acoustique Musique,education
-https://openalex.org/I4210152724,Institut du Cerveau,facility
-https://openalex.org/I4389425508,Sciences et Technologies de la Musique et du Son,facility
-https://openalex.org/I4405264447,Université Pierre-et-Marie-Curie,education
-https://openalex.org/I187531555,Lund University,education
-https://openalex.org/I185977053,Swedish Collegium for Advanced Study,education
-https://openalex.org/I150744194,Waseda University,education
-https://openalex.org/I4405287038,"Research Center for Advanced Science and Technology, The University of Tokyo",facility
-https://openalex.org/I88830068,Shaanxi Normal University,education
-https://openalex.org/I180632629,Xi'an International Studies University,education
-https://openalex.org/I219193219,Purdue University West Lafayette,education
-https://openalex.org/I200769079,Hong Kong University of Science and Technology,education
-https://openalex.org/I86987016,KTH Royal Institute of Technology,education
-https://openalex.org/I148099254,National Chung Cheng University,education
-https://openalex.org/I4210123088,Wuhan Technology and Business University,education
-https://openalex.org/I78988378,Renmin University of China,education
-https://openalex.org/I4104125,Universidade Federal de Santa Catarina,education
 https://openalex.org/I141596103,University of Lisbon,education
-https://openalex.org/I111753288,Fujian Normal University,education
-https://openalex.org/I61057504,Fujian Agriculture and Forestry University,education
-https://openalex.org/I96852419,Capital Normal University,education
-https://openalex.org/I99908691,Yuan Ze University,education
-https://openalex.org/I4405261073,Cornell Tech,education
-https://openalex.org/I169521973,University of New Mexico,education
-https://openalex.org/I204136569,The Open University,education
-https://openalex.org/I74973139,Carnegie Mellon University,education
-https://openalex.org/I165799507,Rensselaer Polytechnic Institute,education
-https://openalex.org/I4210104143,Advanced Telecommunications Research Institute International,facility
-https://openalex.org/I1280414376,United States Air Force Research Laboratory,facility
-https://openalex.org/I71422933,Sheffield Hallam University,education
-https://openalex.org/I196349391,Universität Ulm,education
-https://openalex.org/I98358874,Delft University of Technology,education
-https://openalex.org/I4210155647,National Institutes of Health Clinical Center,healthcare
-https://openalex.org/I168719708,City University of Hong Kong,education
-https://openalex.org/I182212641,University of Salzburg,education
-https://openalex.org/I134560555,Université Toulouse III - Paul Sabatier,education
-https://openalex.org/I62916508,Technical University of Munich,education
-https://openalex.org/I1288214837,United States Naval Research Laboratory,facility
-https://openalex.org/I880331042,Exelis (United States),company
-https://openalex.org/I145847075,TU Wien,education
-https://openalex.org/I162290304,Scuola Superiore Sant'Anna,education
-https://openalex.org/I12356871,Télécom Paris,education
-https://openalex.org/I4210145102,Institut Polytechnique de Paris,education
-https://openalex.org/I39804081,Sorbonne Université,education
-https://openalex.org/I4210150358,Institut Systèmes Intelligents et de Robotique,facility
-https://openalex.org/I82284825,Cranfield University,education
-https://openalex.org/I150729083,Universidade de Brasília,education
-https://openalex.org/I190103667,Autonomous University of Aguascalientes,education
-https://openalex.org/I185492890,University of Canterbury,education
-https://openalex.org/I91732220,Universidad del Valle,education
-https://openalex.org/I2800745255,Université de Haute-Alsace,education
-https://openalex.org/I4387154247,Laboratoire Interuniversitaire des Sciences de l'Education et de la Communication,facility
-https://openalex.org/I68947357,Université de Strasbourg,education
-https://openalex.org/I90183372,Université de Lorraine,education
-https://openalex.org/I97565354,University of Lausanne,education
-https://openalex.org/I132053463,Université Libre de Bruxelles,education
-https://openalex.org/I4405252513,Centro de Investigação Didática e Tecnologia na Formação de Formadores,education
-https://openalex.org/I51235708,Universidade Federal do Espírito Santo,education
-https://openalex.org/I150468666,Emory University,education
-https://openalex.org/I177855293,Emory and Henry College,education
-https://openalex.org/I149213910,University of Antwerp,education
-https://openalex.org/I2801367772,Prince Philip Dental Hospital,healthcare
-https://openalex.org/I4210149715,Wellesley Centers for Women,nonprofit
-https://openalex.org/I130785548,Clark University,education
-https://openalex.org/I4210144228,Eunice Kennedy Shriver National Institute of Child Health and Human Development,facility
-https://openalex.org/I4210128353,Institute of Early Childhood Research,education
-https://openalex.org/I55106644,Amsterdam University of Applied Sciences,education
-https://openalex.org/I4210148079,Zittau/Görlitz University of Applied Sciences,education
-https://openalex.org/I4210130600,Children's Hospital of Pittsburgh,healthcare
-https://openalex.org/I4210089003,Max Planck Institute for Psycholinguistics,facility
-https://openalex.org/I60668342,University of Regensburg,education
-https://openalex.org/I2802567020,Copenhagen University Hospital,healthcare
-https://openalex.org/I102373834,Bryn Mawr College,education
-https://openalex.org/I20431382,University of Erfurt,education
-https://openalex.org/I162148367,Pontificia Universidad Católica de Chile,education
+https://openalex.org/I1925986,Loyola University Chicago,education
+https://openalex.org/I28022161,King Saud University,education
+https://openalex.org/I106778892,Princess Nourah bint Abdulrahman University,education
+https://openalex.org/I130438778,Memorial University of Newfoundland,education
+https://openalex.org/I170583851,University of Opole,education
+https://openalex.org/I4210132446,Akademia Śląska,education
+https://openalex.org/I46305939,University of Zielona Góra,education
+https://openalex.org/I8961855,Universidad Nacional Autónoma de México,education
+https://openalex.org/I4387155530,NeuroDiderot,facility
+https://openalex.org/I4210095932,National Sleep Foundation,nonprofit
+https://openalex.org/I198265615,Niğde Ömer Halisdemir Üniversitesi,education
+https://openalex.org/I1281109512,Nevşehir Hacı Bektaş Veli University,education
+https://openalex.org/I4921948,Pusan National University,education
+https://openalex.org/I51504820,San Jose State University,education
+https://openalex.org/I188760350,Ollscoil na Gaillimhe – University of Galway,education
+https://openalex.org/I12912129,Northeastern University,education
+https://openalex.org/I170239107,University of South Australia,education
+https://openalex.org/I92389990,Royal College of Physicians and Surgeons of Canada,education
+https://openalex.org/I1281319737,Canada's Drug Agency,nonprofit
+https://openalex.org/I1309849503,RAND Corporation,nonprofit
+https://openalex.org/I82994568,Agency for Healthcare Research and Quality,government
+https://openalex.org/I154425047,University of Alberta,education
+https://openalex.org/I10947320,South African Medical Research Council,other
+https://openalex.org/I1333353642,Norwegian Institute of Public Health,government
+https://openalex.org/I4210112411,Alliance for Health Policy and Systems Research,healthcare
+https://openalex.org/I72054575,Cochrane,nonprofit
+https://openalex.org/I522815984,Robert Gordon University,education
+https://openalex.org/I192619145,University of the Witwatersrand,education
+https://openalex.org/I72816309,Drexel University,education
+https://openalex.org/I44580034,Fenway Health,healthcare
+https://openalex.org/I6902469,Brandeis University,education
+https://openalex.org/I4405271359,Williams Institute,facility
+https://openalex.org/I4210094549,VA Puget Sound Health Care System,healthcare
+https://openalex.org/I4405269816,Fundación Mexicana para la Salud,nonprofit
+https://openalex.org/I2801317318,The Hospital for Sick Children,healthcare
+https://openalex.org/I4210165170,Ministry of Health,government
+https://openalex.org/I154130895,University of Auckland,education
+https://openalex.org/I1303444417,Gates Foundation,nonprofit
+https://openalex.org/I4210128723,Instituto Nacional de Salud Pública,government
+https://openalex.org/I4210108123,International Planned Parenthood Federation,nonprofit
+https://openalex.org/I44430492,Indian Institute of Management Bangalore,education
+https://openalex.org/I25399158,Mahidol University,education
+https://openalex.org/I1319597252,Center for Global Development,nonprofit
+https://openalex.org/I4210119030,"Mental Illness Research, Education and Clinical Centers",healthcare
+https://openalex.org/I35566140,Loyola Marymount University,education
+https://openalex.org/I223532165,University of Utah,education
+https://openalex.org/I71637028,University of Brighton,education
+https://openalex.org/I157286207,"National University of Ireland, Maynooth",education
+https://openalex.org/I119439378,University of Verona,education
+https://openalex.org/I4210094363,Azienda Ospedaliera Universitaria Integrata Verona,healthcare
+https://openalex.org/I2802187282,European Parliament,government
+https://openalex.org/I4210094207,"International Lesbian, Gay, Bisexual, Trans and Intersex Association",other
+https://openalex.org/I4210101740,Narodowy Instytut Zdrowia Publicznego PZH – Państwowy Instytut Badawczy,facility
+https://openalex.org/I4210097935,EuroHealthNet,healthcare
+https://openalex.org/I4210166036,Instituto de Investigación Sanitaria La Fe,nonprofit
+https://openalex.org/I69552723,University of Pretoria,education
+https://openalex.org/I4405260289,"Ulster University, Derry-Londonderry Campus",education
+https://openalex.org/I138801177,University of Ulster,education
+https://openalex.org/I2802259370,Altnagelvin Area Hospital,healthcare
+https://openalex.org/I80281795,University of Otago,education
+https://openalex.org/I4210130522,Health Protection Surveillance Centre,other
+https://openalex.org/I106465526,University of Mount Union,education
+https://openalex.org/I76513827,New York City College of Technology,education
+https://openalex.org/I4210117211,Kings County Hospital Center,healthcare
+https://openalex.org/I205274468,Trinity College Dublin,education
+https://openalex.org/I102322142,"Rutgers, The State University of New Jersey",education
+https://openalex.org/I4210161414,Indiana University Fort Wayne,education
+https://openalex.org/I126307644,University of Iowa,education
+https://openalex.org/I24603500,University of Massachusetts Amherst,education
 https://openalex.org/I99043593,Macquarie University,education
-https://openalex.org/I4210114327,Auckland District Health Board,healthcare
-https://openalex.org/I46247651,University of Manitoba,education
-https://openalex.org/I103531236,Boston College,education
-https://openalex.org/I4210108212,Fatebenefratelli Hospital,healthcare
-https://openalex.org/I27577105,University College Cork,education
-https://openalex.org/I919571938,The University of Texas Health Science Center at Houston,education
-https://openalex.org/I1293631320,American Institutes for Research,funder
+https://openalex.org/I4210119823,St. Columcille's Hospital,healthcare
+https://openalex.org/I4210115218,St. Vincent's University Hospital,healthcare
+https://openalex.org/I42934936,Dublin City University,education
+https://openalex.org/I67415387,Lancaster University,education
+https://openalex.org/I63098007,Liverpool John Moores University,education
+https://openalex.org/I4405268234,Irish College of General Practitioners,nonprofit
+https://openalex.org/I51216347,Anglia Ruskin University,education
+https://openalex.org/I130828816,University of Leeds,education
+https://openalex.org/I2801103358,Birmingham City Council,government
+https://openalex.org/I7478328,Waterford Institute of Technology,nonprofit
+https://openalex.org/I2799503643,Columbia University Irving Medical Center,healthcare
+https://openalex.org/I2801398864,Saxion,education
+https://openalex.org/I28290843,University of Surrey,education
+https://openalex.org/I2802635630,University Hospital Galway,healthcare
+https://openalex.org/I71422933,Sheffield Hallam University,education
+https://openalex.org/I126231945,Queen's University Belfast,education
+https://openalex.org/I4210098848,Probation Board for Northern Ireland,other
+https://openalex.org/I74413500,University of Windsor,education
+https://openalex.org/I204136569,The Open University,education
+https://openalex.org/I57210546,European Centre for Disease Prevention and Control,government
+https://openalex.org/I4210154619,St. James's Hospital,healthcare
+https://openalex.org/I66943878,De Montfort University,education
+https://openalex.org/I141584323,University of Hertfordshire,education
+https://openalex.org/I181647926,University of Strathclyde,education
+https://openalex.org/I51532219,University of Lincoln,education
+https://openalex.org/I197809005,"University of Campania ""Luigi Vanvitelli""",education
+https://openalex.org/I106296451,University of Foggia,education
+https://openalex.org/I26415053,University of L'Aquila,education
+https://openalex.org/I4401726869,"City St George's, University of London",education
+https://openalex.org/I4210107362,Hôpital Notre-Dame,healthcare
+https://openalex.org/I4210126907,Institut Universitaire de Gériatrie de Montréal,facility
+https://openalex.org/I4390039302,Rutgers Health,healthcare
+https://openalex.org/I159344633,Kansas City University,education
+https://openalex.org/I1289110261,Belfast Health and Social Care Trust,healthcare
+https://openalex.org/I230495080,University of Limerick,education
+https://openalex.org/I4210130600,Children's Hospital of Pittsburgh,healthcare
+https://openalex.org/I4210134769,University of Pittsburgh Medical Center,healthcare
+https://openalex.org/I4210167325,Sigma Research (United States),company
+https://openalex.org/I2802396013,Cork University Hospital,healthcare
+https://openalex.org/I4210100707,Mercy University Hospital,healthcare
+https://openalex.org/I4210106879,Ohio University,education
+https://openalex.org/I181233156,University of Oregon,education
+https://openalex.org/I91136226,University of Sheffield,education
+https://openalex.org/I4210088896,Antrim Area Hospital,healthcare
+https://openalex.org/I110002522,University of Essex,education
+https://openalex.org/I162148367,Pontificia Universidad Católica de Chile,education
+https://openalex.org/I3129804457,Universidad Alberto Hurtado,education
+https://openalex.org/I119474363,Canterbury Christ Church University,education
+https://openalex.org/I142762351,Royal College of Surgeons in Ireland,education
+https://openalex.org/I4210144621,Irish Blood Transfusion Service,healthcare
+https://openalex.org/I858936495,ZHAW Zurich University of Applied Sciences,education
+https://openalex.org/I81007117,Lucerne University of Applied Sciences and Arts,education
+https://openalex.org/I174216632,City University of New York,education
+https://openalex.org/I212119943,University of Victoria,education
+https://openalex.org/I63135867,University of Cincinnati,education
+https://openalex.org/I103635307,"University of California, Riverside",education
+https://openalex.org/I33849332,University of Malaya,education
+https://openalex.org/I85148518,Fo Guang University,education
+https://openalex.org/I5996616,De La Salle University,education
+https://openalex.org/I4210142575,University of Bacău,education
+https://openalex.org/I132801547,Southeastern University,education
+https://openalex.org/I140106629,Artvin Coruh University,education
+https://openalex.org/I2799535320,Universidad Católica del Maule,education
+https://openalex.org/I39398033,Pontificia Universidad Católica del Ecuador,education
+https://openalex.org/I129739261,Universidad de Antofagasta,education
+https://openalex.org/I83328450,Miami University,education
+https://openalex.org/I4210151769,Universitas Muhammadiyah Pontianak,education
+https://openalex.org/I1301626629,New York Academy of Medicine,education
+https://openalex.org/I4210126318,Tampere University Hospital,healthcare
+https://openalex.org/I4210116547,Pirkanmaa Hospital District,healthcare
+https://openalex.org/I4387153886,University of Tampere,education
+https://openalex.org/I4405286153,Duke Clinical Research Institute,facility
+https://openalex.org/I153473198,North China Electric Power University,education
+https://openalex.org/I4391767892,State Key Laboratory of Alternate Electrical Power System with Renewable Energy Sources,facility
+https://openalex.org/I91819753,Padjadjaran University,education
+https://openalex.org/I29617571,University of Indonesia,education
+https://openalex.org/I121980950,Utah State University,education
+https://openalex.org/I184565670,Georgetown University,education
+https://openalex.org/I2799903593,Georgetown University Medical Center,healthcare
+https://openalex.org/I160354188,Henan University of Chinese Medicine,education
+https://openalex.org/I173899330,Henan University,education
+https://openalex.org/I187400657,South China Normal University,education
 https://openalex.org/I173911158,Iowa State University,education
-https://openalex.org/I4392738079,University of Oklahoma - Tulsa,education
-https://openalex.org/I157773358,Sun Yat-sen University,education
-https://openalex.org/I202524275,Smith College,education
-https://openalex.org/I1319824754,Wested,nonprofit
+https://openalex.org/I84218800,"University of California, Davis",education
+https://openalex.org/I121748325,Universidad Complutense de Madrid,education
+https://openalex.org/I68147069,Tel Hai Academic College,education
+https://openalex.org/I47720641,Huazhong University of Science and Technology,education
+https://openalex.org/I4210140357,Renmin Hospital of Wuhan University,healthcare
+https://openalex.org/I4210160344,Tongji Hospital,healthcare
+https://openalex.org/I200296433,Chinese Academy of Medical Sciences & Peking Union Medical College,education
+https://openalex.org/I79731167,Hainan Medical University,education
+https://openalex.org/I11892038,University of Nigeria,education
+https://openalex.org/I100352790,Abia State University,education
+https://openalex.org/I181877577,Shanxi University,education
+https://openalex.org/I38877650,Zhengzhou University,education
+https://openalex.org/I78988378,Renmin University of China,education
+https://openalex.org/I53110688,University of Córdoba,education
+https://openalex.org/I55060895,University of Greenwich,education
+https://openalex.org/I4405269449,Wake Forest University Health Sciences,nonprofit
+https://openalex.org/I47251452,Wake Forest University,education
+https://openalex.org/I4210086114,Center for the Neural Basis of Cognition,facility
+https://openalex.org/I59897056,"California State University, Long Beach",education
+https://openalex.org/I151201029,Consejo Nacional de Investigaciones Científicas y Técnicas,government
+https://openalex.org/I51185872,Jining Medical University,education
+https://openalex.org/I154093214,Xinjiang Medical University,education
+https://openalex.org/I4210102015,Tumor Hospital of Xinjiang Medical University,healthcare
+https://openalex.org/I191996457,Dalian Medical University,education
+https://openalex.org/I4210143608,Henan Cancer Hospital,healthcare
+https://openalex.org/I4210141458,Cancer Hospital of Chinese Academy of Medical Sciences,healthcare
+https://openalex.org/I4405254860,Universitas Islam Negeri Mahmud Yunus Batusangkar,education
+https://openalex.org/I216286881,Botswana International University of Science and Technology,education
+https://openalex.org/I162254961,National University of Lesotho,education
+https://openalex.org/I134841294,Shandong Medical and Pharmaceutical University,education
+https://openalex.org/I4210161528,Qilu Hospital of Shandong University,healthcare
+https://openalex.org/I4210111983,Laboratoire de Psychologie du Développement et de L’Education de l’enfant,facility
+https://openalex.org/I4210130152,Institut de Psychiatrie et Neurosciences de Paris,facility
+https://openalex.org/I4210114068,Centre Hospitalier Universitaire de Caen Normandie,healthcare
+https://openalex.org/I185839726,Institut Universitaire de France,education
+https://openalex.org/I4405252684,King’s University College,education
+https://openalex.org/I208333798,University of Missouri–St. Louis,education
+https://openalex.org/I99464096,KU Leuven,education
+https://openalex.org/I111455621,"Queens College, CUNY",education
+https://openalex.org/I197869895,Anhui Medical University,education
+https://openalex.org/I2799434747,Douglas Mental Health University Institute,healthcare
+https://openalex.org/I138164181,Alexandru Ioan Cuza University,education
+https://openalex.org/I78880903,Universidad de Huelva,education
+https://openalex.org/I4210105462,Universidade Lusíada,education
+https://openalex.org/I25355098,Chang'an University,education
+https://openalex.org/I88830068,Shaanxi Normal University,education
+https://openalex.org/I182386381,Zunyi Medical University,education
+https://openalex.org/I79741316,University of Pécs,education
+https://openalex.org/I868834043,University of the West of Scotland,education
+https://openalex.org/I5422934,Shanxi Datong University,education
+https://openalex.org/I184983240,Northeast Normal University,education
+https://openalex.org/I135237710,Zhejiang Normal University,education
+https://openalex.org/I105292261,Ministry of Health,government
+https://openalex.org/I130343225,Universiti Putra Malaysia,education
+https://openalex.org/I4210088717,University of the West Indies,education
+https://openalex.org/I183519381,Capital Medical University,education
+https://openalex.org/I4210144404,Beijing Children’s Hospital,healthcare
+https://openalex.org/I104588304,University of Szczecin,education
+https://openalex.org/I41156924,Victoria University of Wellington,education
+https://openalex.org/I56624758,Kansai University,education
+https://openalex.org/I142934699,"California State University, Fullerton",education
+https://openalex.org/I43439940,University of Southampton,education
+https://openalex.org/I197604219,"National Academies of Sciences, Engineering, and Medicine",government
+https://openalex.org/I4210159778,National Research Council Canada,government
+https://openalex.org/I60837268,King Mongkut's University of Technology Thonburi,education
+https://openalex.org/I114017466,University of Technology Sydney,education
+https://openalex.org/I118501908,National Research University Higher School of Economics,education
+https://openalex.org/I203089679,State University of Medan,education
+https://openalex.org/I4210137904,Universitas Islam Negeri Sumatera Utara,education
+https://openalex.org/I4210089460,Universitas Darul Ulum Islamic Centre Sudirman,education
+https://openalex.org/I4210139646,Universitas Muhammadiyah Sumatera Utara,education
+https://openalex.org/I3132802412,Muhammadiyah University of Makassar,education
+https://openalex.org/I4210133793,Universitas Muhammadiyah Cirebon,education
+https://openalex.org/I51569856,Sultan Zainal Abidin University,education
+https://openalex.org/I4405268537,Universitas Islam Negeri Mataram,education
+https://openalex.org/I4405267413,Woebot Health (United States),company
+https://openalex.org/I1316535847,Beth Israel Deaconess Medical Center,healthcare
+https://openalex.org/I33816083,Los Angeles County Department of Mental Health,government
+https://openalex.org/I4210112325,United Nations University-International Institute for Global Health,facility
+https://openalex.org/I143662934,Vancouver Community College,education
+https://openalex.org/I4210150180,Vancouver Coastal Health Research Institute,facility
+https://openalex.org/I87216513,Michigan State University,education
+https://openalex.org/I168719708,City University of Hong Kong,education
+https://openalex.org/I123565023,Vietnam National University Ho Chi Minh City,education
+https://openalex.org/I4210117309,Ho Chi Minh City University of Social Sciences and Humanities,education
+https://openalex.org/I392282,"University at Albany, State University of New York",education
+https://openalex.org/I66867065,East China Normal University,education
+https://openalex.org/I142910587,University of Salento,education
+https://openalex.org/I172675005,Nanyang Technological University,education
+https://openalex.org/I4210126319,Duke-NUS Medical School,education
+https://openalex.org/I2801014300,Florida Gulf Coast University,education
+https://openalex.org/I24306055,Suffolk University,education
+https://openalex.org/I91203450,University of Haifa,education
+https://openalex.org/I33086117,New York Psychoanalytic Society and Institute,other
+https://openalex.org/I39804081,Sorbonne Université,education
+https://openalex.org/I4210097159,Assistance Publique – Hôpitaux de Paris,healthcare
+https://openalex.org/I4210102928,Hôpital Saint-Antoine,healthcare
+https://openalex.org/I4210136124,Hôpital Jeanne d'Arc,healthcare
+https://openalex.org/I4210118524,Université Bourgogne Franche-Comté,education
+https://openalex.org/I90843659,Université de Franche-Comté,education
+https://openalex.org/I71267560,University of Naples Federico II,education
+https://openalex.org/I13469542,Vrije Universiteit Brussel,education
+https://openalex.org/I859038795,Virginia Tech,education
+https://openalex.org/I1338139034,New Jersey Department of Health,government
+https://openalex.org/I2799521863,Social Insurance Institution,government
+https://openalex.org/I2801440235,North Manchester General Hospital,healthcare
+https://openalex.org/I4387155042,Manchester Mental Health and Social Care Trust,healthcare
+https://openalex.org/I4210150798,Wythenshawe Hospital,healthcare
+https://openalex.org/I188626449,Université Lumière Lyon 2,education
+https://openalex.org/I4210103792,Centre Max Weber,facility
+https://openalex.org/I4210099727,Fondation Alzheimer,nonprofit
+https://openalex.org/I4210155900,Identités et Différenciation de l'Environnement des Espaces et des Sociétés,facility
+https://openalex.org/I3019448017,Centre Hospitalier Universitaire de Toulouse,healthcare
+https://openalex.org/I4210166011,Hôpital de La Grave,healthcare
+https://openalex.org/I4405258862,Université de Toulouse,education
+https://openalex.org/I4405265615,Centre d'Epidémiologie et de Recherche en santé des POPulations de Toulouse,facility
+https://openalex.org/I185523456,University of Southern Queensland,education
+https://openalex.org/I165143802,The University of Queensland,education
+https://openalex.org/I2799393793,Royal Brisbane and Women's Hospital,healthcare
+https://openalex.org/I122266389,University of Nebraska at Omaha,education
+https://openalex.org/I43406934,Université Laval,education
+https://openalex.org/I4405254049,Centre de recherche sur le vieillissement,facility
+https://openalex.org/I4405279799,Centre interdisciplinaire de recherche en réadaptation et intégration sociale,facility
+https://openalex.org/I63341726,Université du Québec à Trois-Rivières,education
+https://openalex.org/I4210142730,Centre Hospitalier de l’Université de Montréal,healthcare
+https://openalex.org/I4210091437,Sorbonne Paris Cité,other
+https://openalex.org/I4210126133,Centre Hospitalier du Rouvray,healthcare
+https://openalex.org/I2972652528,FHNW University of Applied Sciences and Arts Northwestern Switzerland,education
+https://openalex.org/I4210091279,Université Sorbonne Paris Nord,education
+https://openalex.org/I4210141175,Hôpital Civil de Charleroi,healthcare
+https://openalex.org/I4210152698,Grand Charleroi Hospital,healthcare
+https://openalex.org/I4210152422,Université Toulouse - Jean Jaurès,education
+https://openalex.org/I128956969,Texas Christian University,education
+https://openalex.org/I83436808,Hankuk University of Foreign Studies,education
+https://openalex.org/I196349391,Universität Ulm,education
+https://openalex.org/I102373834,Bryn Mawr College,education
+https://openalex.org/I4210128647,Human Longevity (United States),company
+https://openalex.org/I4210105790,Naval Health Research Center,facility
+https://openalex.org/I4390039236,Moores Cancer Center,healthcare
+https://openalex.org/I142263535,University of Nottingham,education
+https://openalex.org/I2800160768,Lincoln County Hospital,healthcare
+https://openalex.org/I64134780,Atatürk University,education
+https://openalex.org/I12700597,Sivas Cumhuriyet Üniversitesi,education
+https://openalex.org/I137265193,University of Chester,education
+https://openalex.org/I140940799,Bayburt University,education
+https://openalex.org/I157227730,University of East London,education
+https://openalex.org/I4210144839,Hamad bin Khalifa University,education
+https://openalex.org/I92528248,Qatar Foundation,nonprofit
+https://openalex.org/I107182072,Tung Wah College,education
+https://openalex.org/I22128151,University of Derby,education
+https://openalex.org/I874055015,Teesside University,education
+https://openalex.org/I33926330,Al-Balqa Applied University,education
+https://openalex.org/I4405268810,MIT Media Lab,facility
+https://openalex.org/I4210161460,OpenAI (United States),company
+https://openalex.org/I71838634,San Francisco State University,education
+https://openalex.org/I1291425158,Google (United States),company
+https://openalex.org/I204250578,"University of California, Irvine",education
+https://openalex.org/I4210128801,Helmholtz Center for Information Security,facility
+https://openalex.org/I124357947,University of London,education
+https://openalex.org/I2802488147,School of Advanced Study,education
+https://openalex.org/I189158943,University of Milan,education
+https://openalex.org/I4210112801,Orygen,other
+https://openalex.org/I149704539,Deakin University,education
+https://openalex.org/I132157203,Barwon Health,healthcare
+https://openalex.org/I1290206253,Microsoft (United States),company
+https://openalex.org/I109570744,Sigmund Freud Privatuniversität Wien,education
+https://openalex.org/I4210120259,Dartmouth Psychiatric Research Center,facility
+https://openalex.org/I2800297959,Christoffel Blinden Mission,nonprofit
+https://openalex.org/I87048295,Wellcome Trust,nonprofit
+https://openalex.org/I2802384191,Children's Hospital at Westmead,healthcare
+https://openalex.org/I78757542,University of Newcastle Australia,education
+https://openalex.org/I4210147526,Brenner Children's Hospital,healthcare
+https://openalex.org/I4210099911,Monash Children’s Hospital,healthcare
+https://openalex.org/I4210121067,Monash Health,healthcare
+https://openalex.org/I4210160794,Baotou Medical College,healthcare
+https://openalex.org/I194450716,Jilin University,education
+https://openalex.org/I4210154708,Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz,facility
+https://openalex.org/I90344618,Medical Research Council,government
+https://openalex.org/I4210146690,National University Hospital,healthcare
+https://openalex.org/I98704320,Icahn School of Medicine at Mount Sinai,education
+https://openalex.org/I32907511,Fairleigh Dickinson University,education
+https://openalex.org/I15057530,Université de Bordeaux,education
+https://openalex.org/I159885104,École Pratique des Hautes Études,education
+https://openalex.org/I1334415907,University Medical Center Groningen,healthcare
+https://openalex.org/I93393672,Western University of Health Sciences,education
+https://openalex.org/I205783295,Cornell University,education
+https://openalex.org/I168635309,University of Calgary,education
+https://openalex.org/I126859394,Alberta Health Services,healthcare
+https://openalex.org/I175124709,Süleyman Demirel Üniversitesi,education
+https://openalex.org/I123387679,Uppsala University,education
+https://openalex.org/I52158045,China Agricultural University,education
+https://openalex.org/I4405282581,Crimes against Children Research Center,facility
+https://openalex.org/I4396570519,UBS Optimus Foundation,nonprofit
+https://openalex.org/I160993911,Queensland University of Technology,education
+https://openalex.org/I2800006345,Leiden University Medical Center,healthcare
+https://openalex.org/I59433898,Brunel University of London,education
+https://openalex.org/I27897274,Istituto Superiore di Sanità,government
+https://openalex.org/I184840846,Virginia Commonwealth University,education
+https://openalex.org/I72019824,Virginia Commonwealth University Medical Center,healthcare
+https://openalex.org/I21370196,Aristotle University of Thessaloniki,education
+https://openalex.org/I4210157387,G. Papanikolaou General Hospital,healthcare
+https://openalex.org/I4210120313,Children's Hospital Agia Sophia,healthcare
+https://openalex.org/I889458895,University of Hong Kong,education
+https://openalex.org/I4210101155,Universidad Antonio Nariño,education
+https://openalex.org/I71999127,Universitat de Barcelona,education
+https://openalex.org/I4210159865,Xiangya Hospital Central South University,healthcare
+https://openalex.org/I881766915,Nanjing University,education
+https://openalex.org/I4210153482,Changzhou University,education
+https://openalex.org/I173759888,Hunan Normal University,education
+https://openalex.org/I34352273,Maastricht University,education
+https://openalex.org/I3018483916,University Medical Center Utrecht,healthcare
+https://openalex.org/I193700539,Tilburg University,education
+https://openalex.org/I2800191616,Maastricht University Medical Centre,healthcare
+https://openalex.org/I35440088,ETH Zurich,education
+https://openalex.org/I4210133264,Collegium Helveticum,facility
+https://openalex.org/I4402554120,Rutgers New Jersey Medical School,education
+https://openalex.org/I15062923,Tianjin Normal University,education
+https://openalex.org/I4405281763,Anqing Medical College,education
+https://openalex.org/I119664326,University of Wolverhampton,education
+https://openalex.org/I11893660,Mokpo National University,education
+https://openalex.org/I31419693,Kyungpook National University,education
+https://openalex.org/I138925566,Ewha Womans University,education
+https://openalex.org/I135836153,Shenyang Agricultural University,education
+https://openalex.org/I4210110529,Hryhorii Skovoroda University in Pereiaslav,education
+https://openalex.org/I3132060171,Kyiv National University of Culture and Arts,education
+https://openalex.org/I4405260431,Institute of Philosophy,facility
+https://openalex.org/I182212641,University of Salzburg,education
+https://openalex.org/I4210151618,National Hospital for Neurology and Neurosurgery,healthcare
+https://openalex.org/I4405260083,UCL Queen Square Institute of Neurology,education
+https://openalex.org/I4210153755,University Hospital Cologne,healthcare
+https://openalex.org/I195460627,University of Aberdeen,education
+https://openalex.org/I63072094,University of Portsmouth,education
+https://openalex.org/I904495901,Ruhr University Bochum,education
+https://openalex.org/I171892758,Forschungszentrum Jülich,facility
+https://openalex.org/I2801138448,The Royal Free Hospital,healthcare
+https://openalex.org/I4210156194,Addenbrooke's Hospital,healthcare
+https://openalex.org/I165524941,Wellcome Centre for Human Neuroimaging,facility
+https://openalex.org/I2802335433,Aarhus University Hospital,healthcare
+https://openalex.org/I4210135078,Washington University Medical Center,healthcare
+https://openalex.org/I4210133214,IRCCS Ospedale San Raffaele,healthcare
+https://openalex.org/I66752286,University of Milano-Bicocca,education
+https://openalex.org/I4210138343,Hôpital Purpan,healthcare
+https://openalex.org/I124601658,University of Parma,education
+https://openalex.org/I177877127,The University of Western Australia,education
+https://openalex.org/I204337017,Aarhus University,education
+https://openalex.org/I149899117,Max Planck Society,nonprofit
+https://openalex.org/I4210130445,Max Planck Institute for Human Cognitive and Brain Sciences,facility
+https://openalex.org/I4405268824,Gatsby Computational Neuroscience Unit,facility
