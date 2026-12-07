@@ -9,7 +9,7 @@ import altair as alt
 
 DATABASE_URL = os.getenv("DATABASE_URL", "")
 
-@st.cache_data(ttl=120, show_spinner=False)
+@st.cache_data(ttl=300, show_spinner=False)
 def query(sql, params=None):
     with psycopg.connect(DATABASE_URL) as conn:
         conn.execute('SET client_encoding TO UTF8')
@@ -38,7 +38,9 @@ def get_options(sql):
 
 
 if __name__ == '__main__':
-    st.set_page_config(page_title="COP 5725 Final Project", layout="wide")
+    st.set_page_config(page_title="PsychDash", layout="wide")
+    st.sidebar.header("PsychDash")
+    st.sidebar.subheader("COP 5725 Final Project")
     page = st.sidebar.radio("Navigation", ["Overview", "Library of Works", "Research Topics", "Author Explorer", "Reading Recommendations"])
 
     if page == "Overview":
