@@ -5,6 +5,7 @@ import re
 import psycopg
 import pandas as pd
 import streamlit as st
+import altair as alt
 
 DATABASE_URL = os.getenv("DATABASE_URL", "")
 
@@ -71,7 +72,12 @@ if __name__ == '__main__':
         """)
         st.area_chart(publications, x="publication_year", y=("running_total", "num_works"),
                       x_label="Year", y_label="Number of Works")
-
+        st.markdown(
+            """<p style='margin-top: -25px; font-size: 14px; color: gray;'>
+                Query from Project 2: a01-running-totals.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
         st.subheader("Authorship by Year")
         authors = load("""
             WITH author_counts AS (
@@ -92,8 +98,29 @@ if __name__ == '__main__':
             FROM yearly_avgs
             ORDER BY year
         """)
-        st.line_chart(authors, x="year", y=("avg_cnt", "yearly_change"),
-                      x_label="Year", y_label="Avg Number of Authors per Work")
+        bars = alt.Chart(authors).mark_bar().encode(
+            x=alt.X("year:Q", title="Year"),
+            y=alt.Y("yearly_change:Q"),
+            color=alt.condition(
+                alt.datum.yearly_change >= 0,
+                alt.value("green"),
+                alt.value("red")
+            ),
+            tooltip=["year:Q", "yearly_change:Q"]
+        )
+        line = alt.Chart(authors).mark_line().encode(
+            x=alt.X("year:Q"),
+            y=alt.Y("avg_cnt:Q", title="Number of Authors"),
+            tooltip=["year:Q", "avg_cnt:Q"]
+        )
+        st.altair_chart(alt.layer(bars, line))
+        st.markdown(
+            """<p style='margin-top: -25px; font-size: 14px; color: gray;'>
+                Line = Yearly Avg, Bar = Yearly Change <br>
+                Query from Project 2: a03-period-over-period.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
 
     elif page == "Library of Works":
         st.title("Library of Scholarly Works")
@@ -236,32 +263,37 @@ if __name__ == '__main__':
             LIMIT 500
         """, params)
 
-        if not topics.empty:
-            st.dataframe(topics, hide_index=True)
+        st.dataframe(topics, hide_index=True)
 
-            selected = st.selectbox(
-                "Select a topic to explore",
-                topics["id"].tolist(),
-                format_func=lambda x: topics.loc[topics.id == x, "name"].iloc[0]
+        selected = st.selectbox(
+            "Select a topic to explore",
+            topics["id"].tolist(),
+            format_func=lambda x: topics.loc[topics.id == x, "name"].iloc[0]
+        )
+
+        st.write(f"Works in '{topics.loc[topics.id == selected, "name"].iloc[0]}', ordered by in-topic citations:")
+        top_work = load(f"""
+            WITH counts AS (
+                SELECT t.id AS topic_id, t.name AS topic, w.id AS work_id, w.title AS work, COUNT(*) AS citation_count
+                FROM topics t
+                JOIN work_topics wt ON t.id = wt.topic_id
+                JOIN works w ON w.id = wt.work_id
+                JOIN citations c ON wt.work_id = c.reference_id
+                JOIN work_topics wt2 ON wt2.work_id = c.work_id
+                WHERE t.id = wt2.topic_id AND t.id = %(id)s
+                GROUP BY (t.id, w.id)
             )
-
-            st.write(f"Works in '{topics.loc[topics.id == selected, "name"].iloc[0]}', ordered by in-topic citations:")
-            top_work = load(f"""
-                WITH counts AS (
-                    SELECT t.id AS topic_id, t.name AS topic, w.id AS work_id, w.title AS work, COUNT(*) AS citation_count
-                    FROM topics t
-                    JOIN work_topics wt ON t.id = wt.topic_id
-                    JOIN works w ON w.id = wt.work_id
-                    JOIN citations c ON wt.work_id = c.reference_id
-                    JOIN work_topics wt2 ON wt2.work_id = c.work_id
-                    WHERE t.id = wt2.topic_id AND t.id = %(id)s
-                    GROUP BY (t.id, w.id)
-                )
-                SELECT work_id, work, citation_count AS num_in_topic_citations
-                FROM counts
-                ORDER BY citation_count DESC;
-            """, {'id': selected})
-            st.dataframe(top_work, hide_index=True)
+            SELECT work_id, work, citation_count AS num_in_topic_citations
+            FROM counts
+            ORDER BY citation_count DESC;
+        """, {'id': selected})
+        st.dataframe(top_work, hide_index=True)
+        st.markdown(
+            """<p style='margin-top: -15px; font-size: 14px; color: gray;'>
+                Query edited from Project 1: q08.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
 
     elif page == "Author Explorer":
         st.title("Author Explorer")
@@ -307,7 +339,12 @@ if __name__ == '__main__':
         st.header(author["name"][0])
         col1, col2, col3, col4 = st.columns(4)
         col1.metric("Total Publications", author["num_publications"][0])
-
+        col1.markdown(
+            """<p style='margin-top: -25px; font-size: 14px; color: gray;'>
+                q03.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
         self_references = load("""
             SELECT COALESCE(
                 (SELECT COUNT(*)
@@ -320,7 +357,12 @@ if __name__ == '__main__':
             0) AS cnt
         """, {"id": author_id})
         col2.metric("Self References", self_references["cnt"][0])
-
+        col2.markdown(
+            """<p style='margin-top: -25px; font-size: 14px; color: gray;'>
+                q06.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
         st.subheader("Publication History")
         publications = load("""
             SELECT
@@ -334,11 +376,17 @@ if __name__ == '__main__':
             ORDER BY w.publication_date DESC NULLS LAST
         """, {"id": author_id})
         col3.metric("Total Research Topics", author["num_topics"][0])
+        col3.markdown(
+            """<p style='margin-top: -25px; font-size: 14px; color: gray;'>
+                q03.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
         st.dataframe(publications, hide_index=True)
 
         st.subheader("Research History")
         topics = load("""
-            SELECT t.id, t.name, COUNT(*) AS num_works
+            SELECT t.id, t.name as topic, COUNT(*) AS num_works
             FROM topics t
             JOIN work_topics wt ON wt.topic_id = t.id
             JOIN authorships au ON au.work_id = wt.work_id
@@ -349,17 +397,16 @@ if __name__ == '__main__':
 
         st.subheader("Collaboration History")
         collaborators = load("""
-            SELECT a.name AS collaborator, COUNT(DISTINCT au2.work_id) AS shared_works
+            SELECT a.name AS collaborator, COUNT(DISTINCT au2.work_id) AS num_shared_works
             FROM authorships au1
             JOIN authorships au2 ON au1.work_id = au2.work_id
             JOIN authors a ON a.id = au2.author_id
             WHERE au1.author_id = %(id)s AND au2.author_id != %(id)s
             GROUP BY a.name
-            ORDER BY shared_works DESC
+            ORDER BY num_shared_works DESC
         """, {"id": author_id})
         col4.metric("Total Collaborators", len(collaborators))
         st.dataframe(collaborators, hide_index=True)
-
 
     elif page == "Reading Recommendations":
         st.title("Reading Recommendations")
@@ -418,3 +465,9 @@ if __name__ == '__main__':
             ORDER BY t1.id, t2.id, rw.score1 DESC, rw.score2 DESC, c.num_citations DESC, c.num_authors DESC
         """, {"id1": selected1, "id2": selected2, "score": score})
         st.dataframe(recommendations, hide_index=True)
+        st.markdown(
+            """<p style='margin-top: -15px; font-size: 14px; color: gray;'>
+                Query edited from Project 2: a06-cte-pipeline.sql
+            </p>""",
+            unsafe_allow_html=True
+        )
