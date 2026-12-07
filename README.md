@@ -2,6 +2,16 @@
 
 ### Xabier Sienra, B.S. in Computer Science
 
+## Final Project: PsychDash
+
+PsychDash is an interactive dashboard that provides information about scholarly works in Psychology. The dashboard features an overview of all the data in the database, views to lookup individual works, authors, and research topics, and a recommendation page that finds works with high relevance to two given topics.
+
+To create and populate the database and launch the dashboard, run
+
+```
+uv run --env-file .env final/ARTIFACT/launch.py
+```
+
 ## Data
 
 My dataset family is OpenAlex, and I selected works in Psychology as my slice.
