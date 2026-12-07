@@ -176,17 +176,17 @@ def augment_query(table, max_rows, rowcount):
     if table == 'topics':
         return f'INSERT INTO topics SELECT id || n, name || n, subfield FROM topics CROSS JOIN generate_series(1, {multiply_count}) AS n'
     if table == 'authorships':
-        return f"INSERT INTO authorships SELECT w.id, a.id, 'first', random()>0.5 FROM works w CROSS JOIN authors a WHERE NOT EXISTS (SELECT 1 FROM authorships existing WHERE existing.work_id = w.id AND existing.author_id = a.id) LIMIT {add_count}"
+        return f"INSERT INTO authorships SELECT w.id, a.id, 'first', random()>0.5 FROM (SELECT id, row_number() OVER () AS rn FROM works) w JOIN (SELECT id, row_number() OVER () as rn FROM (SELECT id FROM authors ORDER BY random()) q) a USING (rn) WHERE NOT EXISTS (SELECT 1 FROM authorships existing WHERE existing.work_id = w.id AND existing.author_id = a.id) LIMIT {add_count}"
     if table == 'affiliations':
-        return f"INSERT INTO affiliations SELECT w.id, i.id FROM works w CROSS JOIN institutions i WHERE NOT EXISTS (SELECT 1 FROM affiliations existing WHERE existing.work_id = w.id AND existing.institution_id = i.id) LIMIT {add_count}"
+        return f"INSERT INTO affiliations SELECT w.id, i.id FROM (SELECT id, row_number() OVER () AS rn FROM works) w JOIN (SELECT id, row_number() OVER () as rn FROM (SELECT id FROM institutions ORDER BY random()) q) i USING (rn) WHERE NOT EXISTS (SELECT 1 FROM affiliations existing WHERE existing.work_id = w.id AND existing.institution_id = i.id)  LIMIT {add_count}"
     if table == 'locations':
-        return f"INSERT INTO locations SELECT w.id, s.id, random()>0.5, random()>0.5 FROM works w CROSS JOIN sources s WHERE NOT EXISTS (SELECT 1 FROM locations existing WHERE existing.work_id = w.id AND existing.source_id = s.id) LIMIT {add_count}"
+        return f"INSERT INTO locations SELECT w.id, s.id, random()>0.5, random()>0.5 FROM (SELECT id, row_number() OVER () AS rn FROM works) w JOIN (SELECT id, row_number() OVER () as rn FROM (SELECT id FROM sources ORDER BY random()) q) s USING (rn)  WHERE NOT EXISTS (SELECT 1 FROM locations existing WHERE existing.work_id = w.id AND existing.source_id = s.id)  LIMIT {add_count}"
     if table == 'work_topics':
-        return f"INSERT INTO work_topics SELECT w.id, t.id, random() FROM works w CROSS JOIN topics t WHERE NOT EXISTS (SELECT 1 FROM work_topics existing WHERE existing.work_id = w.id AND existing.topic_id = t.id) LIMIT {add_count}"
+        return f"INSERT INTO work_topics SELECT w.id, t.id, random() FROM (SELECT id, row_number() OVER () AS rn FROM works) w JOIN (SELECT id, row_number() OVER () as rn FROM (SELECT id FROM topics ORDER BY random()) q) t USING (rn)  WHERE NOT EXISTS (SELECT 1 FROM work_topics existing WHERE existing.work_id = w.id AND existing.topic_id = t.id)  LIMIT {add_count}"
     if table == 'citations':
-        return f"INSERT INTO citations SELECT w.id, r.id FROM works w CROSS JOIN works r WHERE NOT EXISTS (SELECT 1 FROM citations existing WHERE existing.work_id = w.id AND existing.reference_id = r.id) AND w.id <> r.id LIMIT {add_count}"
+        return f"INSERT INTO citations SELECT w.id, r.id FROM (SELECT id, row_number() OVER () AS rn FROM works) w JOIN (SELECT id, row_number() OVER () as rn FROM (SELECT id FROM works ORDER BY random()) q) r USING (rn) WHERE NOT EXISTS (SELECT 1 FROM citations existing WHERE existing.work_id = w.id AND existing.reference_id = r.id) AND w.id <> r.id  LIMIT {add_count}"
     if table == 'funding':
-        return f"INSERT INTO funding SELECT w.id, f.id FROM works w CROSS JOIN funders f WHERE NOT EXISTS (SELECT 1 FROM funding existing WHERE existing.work_id = w.id AND existing.funder_id = f.id) LIMIT {add_count}"
+        return f"INSERT INTO funding SELECT w.id, f.id FROM (SELECT id, row_number() OVER () AS rn FROM works) w JOIN (SELECT id, row_number() OVER () as rn FROM (SELECT id FROM funders ORDER BY random()) q) f USING (rn) WHERE NOT EXISTS (SELECT 1 FROM funding existing WHERE existing.work_id = w.id AND existing.funder_id = f.id)  LIMIT {add_count}"
     
 
 if __name__ == "__main__":
@@ -201,7 +201,7 @@ if __name__ == "__main__":
     with psycopg.connect(url) as conn:
         conn.execute(schema)
         conn.execute('SET client_encoding TO UTF8')        
-        for table in ["works", "authors", "authorships", "institutions", "affiliations", "sources", "locations", "topics", "work_topics", "citations", "funders", "funding"]:
+        for table in ["works", "citations", "authors", "authorships", "institutions", "affiliations", "sources", "locations", "topics", "work_topics", "funders", "funding"]:
             rowcount = 0
             with open(f"data/raw/{table}.csv", 'r', encoding='utf-8') as f:
                 conn.execute(f'CREATE TEMP TABLE tmp_{table} ON COMMIT DROP AS SELECT * FROM {table} WITH NO DATA')
@@ -212,7 +212,7 @@ if __name__ == "__main__":
                     cur.execute(f'INSERT INTO {table} SELECT * FROM tmp_{table} ON CONFLICT DO NOTHING')
                     rowcount = cur.rowcount
 
-            if rowcount < max_rows:
+            if rowcount < max_rows and "--no_augment" not in sys.argv:
                 with conn.cursor() as cur:
                     cur.execute(augment_query(table, max_rows, rowcount))
                     print(f'{rowcount} + {cur.rowcount} rows inserted into table {table}')
