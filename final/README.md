@@ -14,17 +14,9 @@ Additionally, a .env file is required in the project root containing the Postgre
 
 ## How to run it
 
-To create and populate the database and launch the dashboard, run
+To create and populate the database and launch the dashboard, run `uv run --env-file .env final/ARTIFACT/launch.py`. By default, the launch script will read the data from `data/raw`. To fetch and augment the data from OpenAlex, add the `--fetch_data` flag at the end.
 
-```
-uv run --env-file .env final/ARTIFACT/launch.py
-```
-
-To just launch the dashboard, run
-
-```
-uv run --env-file .env streamlit run final/ARTIFACT/app.py
-```
+To just launch the dashboard, run `uv run --env-file .env streamlit run final/ARTIFACT/app.py`.
 
 ## How to test it
 
@@ -60,6 +52,6 @@ Within a page, elements are created in the same top-to-bottom order they appear 
 
 - A general absence of error handling: there aren't many possible errors, but any sort of disconnect from the database will bring down the whole dashboard with an exposed error message
 
-- Not all data displays will give meaningful information; the sparse and artificially augmented nature of the data often makes for poor query results
+- Not all data displays will give meaningful information; the sparse and artificially augmented (if enabled) nature of the data often makes for poor query results
 
 - The dashboard cannot run standalone, it requires all its dependencies and associated scripts
