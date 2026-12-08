@@ -1,6 +1,11 @@
 id,title,type,language,publication_date
-https://openalex.org/W7124738759,Lesson 10: Avoid the “minimum effort principle”,book-chapter,en,2025-01-01
-https://openalex.org/W2123725124,"Significance analysis of qualitative mammographic features, using linear classifiers, neural networks and support vector machines",article,en,2005-03-05
+https://openalex.org/W4411260258,Psicodiagnóstico clínico de la vida adulta y senectud,book-chapter,es,2025-04-25
+https://openalex.org/W1562120434,La opinión de los psicólogos españoles sobre el uso de los tests,article,es,2010-01-01
+https://openalex.org/W2413796669,"Salud mental en el adulto mayor: Trastornos neurocognitivos mayores, afectivos y del sueño",article,es,2016-06-03
+https://openalex.org/W1938494751,IntervencIón psIcológIca en adultos mayores Psychological intervention in elderly adults,article,es,2010-06-01
+https://openalex.org/W1549202875,Ansiedad y depresión en adultos mayores,article,es,2013-12-03
+https://openalex.org/W4295292855,"Apoyo social, soledad, vulnerabilidad y satisfacción con la vida en personas mayores de México",article,es,2022-09-09
+https://openalex.org/W3107944742,"Relación entre el apoyo social, la satisfacción de las necesidades psicológicas básicas y el bienestar en adultos mayores",article,es,2020-12-01
 https://openalex.org/W7218215916,Meningkatkan Kemampuan Melalui Permainan Kincir Angka Pada Anak Usia 4-5 Tahun,article,en,2025-06-30
 https://openalex.org/W4391032260,BERMAIN DAN PERMAINAN ANAK USIA DINI,article,en,2021-07-12
 https://openalex.org/W3009545255,Pengembangan Media Permainan Mipon’s Daily untuk Meningkatkan Kemampuan Berhitung Anak,article,id,2020-02-16
@@ -8,6 +13,8 @@ https://openalex.org/W3092623924,Peningkatan Kemampuan Berhitung Permulaan Anak 
 https://openalex.org/W3216656227,Meningkatkan Kemampuan Berhitung Permulaan pada Anak Usia Dini Melalui Video Animasi,article,id,2021-07-09
 https://openalex.org/W2992535415,Penanaman Konsep Berhitung Anak melalui Permainan Pencocokkan Kepingan Buah,article,id,2019-12-07
 https://openalex.org/W7221246009,PEMBERIAN MEDIA POSTER MELALUI INSTAGRAM SEBAGAI PSIKOEDUKASI TENTANG PENCEGAHAN TAWURAN REMAJA,article,en,2022-05-30
+https://openalex.org/W4409584568,Die Entwicklung von Organisationen gemäß des Wertesystems nach Graves,book-chapter,de,2025-04-19
+https://openalex.org/W4410911226,PERCORRENDO AS FASES DA MITOSE ATRAVÉS DA GAMIFICAÇÃO (TABULEIRO MITÓTICO),book-chapter,pt,2025-05-31
 https://openalex.org/W4414239133,Realizing Ambient Serious Games in Higher Education—Concept and Heuristic Evaluation,article,en,2025-09-16
 https://openalex.org/W2166667242,The magical number 4 in short-term memory: A reconsideration of mental storage capacity,article,en,2001-02-01
 https://openalex.org/W2162598207,Heuristic evaluation of user interfaces,conference-paper,en,1990-01-01
@@ -20,6 +27,7 @@ https://openalex.org/W2020199624,Educational games - Are they worth the effort? 
 https://openalex.org/W1861355475,Gamification and learning: a review of issues and research,article,en,2015-07-20
 https://openalex.org/W1506534339,Game Usability Heuristics (PLAY) for Evaluating and Designing Better Games: The Next Iteration,conference-paper,en,2009-01-01
 https://openalex.org/W2801203615,Cyber- Physical Systems and Education 4.0 –The Teaching Factory 4.0 Concept,article,en,2018-01-01
+https://openalex.org/W4245074582,"Learning Management Systems, An Overview",reference-entry,en,2020-06-14
 https://openalex.org/W2082392778,Game-Based E-Learning Is More Effective than a Conventional Instructional Method: A Randomized Controlled Trial with Third-Year Medical Students,article,en,2013-12-05
 https://openalex.org/W4307715784,"LINA - A Social Augmented Reality Game around Mental Health, Supporting Real-world Connection and Sense of Belonging for Early Adolescents",article,en,2022-10-25
 https://openalex.org/W4392557812,Serious Games in Higher Education in the Transforming Process to Education 4.0—Systematized Review,review,en,2024-03-07
@@ -36,35 +44,50 @@ https://openalex.org/W4286656505,Ambient Intelligence in Learning Management Sys
 https://openalex.org/W134542767,"CLIX — Learning-Management-System für Unternehmen, Bildungsdienstleister und Hochschulen",article,de,2002-04-01
 https://openalex.org/W4400206183,Searching for Us: A Pervasive Tangible Narrative About Friendship,conference-paper,en,2024-07-01
 https://openalex.org/W4387624452,Pervasive Serious Game for Exam Preparation: Exploring the Motivational Effects of Game Narratives,conference-paper,en,2023-10-14
-https://openalex.org/W4412013860,Promoting longitudinal healthcare access for immigrants: Retrospective analysis of a free clinic serving Arizona refugees,preprint,en,2025-07-04
-https://openalex.org/W2162049040,The Social Determinants of Health: It's Time to Consider the Causes of the Causes,review,en,2014-01-01
-https://openalex.org/W2139726867,Patient-centred access to health care: conceptualising access at the interface of health systems and populations,article,en,2013-03-11
-https://openalex.org/W2116769437,Estimated Deaths Attributable to Social Factors in the United States,article,en,2011-06-17
-https://openalex.org/W3153575792,The impacts of collaboration between local health care and non-health care organizations and factors shaping how they work: a systematic review of reviews,review,en,2021-04-19
-https://openalex.org/W3171777526,"Impacts of English language proficiency on healthcare access, use, and outcomes among immigrants: a qualitative study",article,en,2021-07-26
-https://openalex.org/W3159737717,Assessing healthcare access using the Levesque’s conceptual framework– a scoping review,review,en,2021-05-07
-https://openalex.org/W640765273,A Scoping Review of Immigrant Experience of Health Care Access Barriers in Canada,review,en,2015-06-21
-https://openalex.org/W3139362145,Cultural Competence in Refugee Service Settings: A Scoping Review,review,en,2021-03-01
-https://openalex.org/W2137593429,Impact of Arizona’s SB 1070 Immigration Law on Utilization of Health Care and Public Assistance Among Mexican-Origin Adolescent Mothers and Their Mother Figures,article,en,2013-12-19
-https://openalex.org/W2052248988,"A Comparison of Health Access Between Permanent Residents, Undocumented Immigrants and Refugee Claimants in Toronto, Canada",article,en,2012-11-03
-https://openalex.org/W2009248487,A Call for Further Research on the Impact of State-Level Immigration Policies on Public Health,article,en,2012-05-17
-https://openalex.org/W4386407790,"Barriers to and Recommendations for Equitable Access to Healthcare for Migrants and Refugees in Aotearoa, New Zealand: An Integrative Review",review,en,2023-09-04
-https://openalex.org/W4239427548,Journal of Health Care for the Poor and Underserved,book-review,en,1991-07-01
-https://openalex.org/W2316502790,Medical Students as Health Educators at a Student-Run Free Clinic: Improving the Clinical Outcomes of Diabetic Patients,article,en,2014-02-20
-https://openalex.org/W3122347984,Long-Term Physical Health Outcomes of Resettled Refugee Populations in the United States: A Scoping Review,review,en,2021-01-30
-https://openalex.org/W3112231508,The Role of Limited English Proficiency and Access to Health Insurance and Health Care in the Affordable Care Act Era,article,en,2020-12-01
-https://openalex.org/W2529266426,The health impacts of the refugee crisis: a medical charity perspective,article,en,2016-10-01
-https://openalex.org/W2283057047,Refugee Resettlement Patterns and State-Level Health Care Insurance Access in the United States,article,en,2016-02-18
-https://openalex.org/W2375993662,Primary Care Continuity Improves Diabetic Health Outcomes: From Free Clinics to Federally Qualified Health Centers,article,en,2016-05-01
-https://openalex.org/W4389732543,"The Impact of a Student-Led Health Education Clinic on the Health Literacy and Behaviors of a Rural Community in the State of Pennsylvania, USA",article,en,2023-12-14
-https://openalex.org/W4404925885,Refugees’ Experiences Accessing and Receiving Health care in the Southwestern U.S.,article,en,2024-12-02
-https://openalex.org/W4206955519,Providing occupational and physical therapy services in a free community-based interprofessional primary care clinic,review,en,2021-10-25
-https://openalex.org/W4385973684,Examining Patient Outcomes at a Faculty-Led Clinic for Uninsured and Underserved Clients,article,en,2023-07-01
+https://openalex.org/W4411565455,The Role of Employee Training and Development in Improving the Productivity of MSMEs in Malang City to Compete in The Global Market: With the Mediating Variable of Social Capital,article,en,2025-06-23
+https://openalex.org/W2170305664,Small and Medium Enterprises Across the Globe,article,en,2007-01-26
+https://openalex.org/W2031291400,"Mapping talent development: definition, scope and architecture",article,en,2012-01-21
+https://openalex.org/W4389902786,"Training & development, career development, and organizational commitment as the predictor of work performance",article,en,2023-12-18
+https://openalex.org/W3138890122,"Economic Business Sustainability and Strengthening Human Resource Capacity Based on Increasing the Productivity of Small and Medium Enterprises (SMEs) in Makassar City, Indonesia",article,en,2021-03-14
+https://openalex.org/W2997380680,Empowering Women Through Financial Inclusion: A Study of Urban Slum,article,en,2019-12-01
+https://openalex.org/W4403639562,The Influence of Market Competition on SMEs’ Performance in Emerging Economies: Does Process Innovation Moderate the Relationship?,article,en,2024-10-22
+https://openalex.org/W4405634623,"Scope of E-Commerce use, innovation capability, and performance: Food sector MSMEs in Indonesia",article,en,2024-12-20
+https://openalex.org/W4407609708,Determining human resource management key indicators and their impact on organizational performance using deep reinforcement learning,article,en,2025-02-17
+https://openalex.org/W1937633835,"Human resource development, social capital, emotional intelligence: Any link to productivity?",article,en,2006-02-01
+https://openalex.org/W3209522180,PENGARUH PELATIHAN DAN PENGEMBANGAN SDM TERHADAP KINERJA KARYAWAN PT POS INDONESIA CABANG KOTA MAGELANG,article,id,2021-10-23
+https://openalex.org/W3201970734,Motivation as an indicator of performance and productivity from the perspective of employees,article,en,2021-09-01
+https://openalex.org/W4390471577,Education and Training as a Means of Developing MSME Expertise,article,en,2023-11-10
+https://openalex.org/W4405827044,The Role of Training and Continuous Development in Improving Employee Productivity and its Impact on Company Financial Performance,article,en,2024-09-30
+https://openalex.org/W4327613122,"The Role of Social Capital, Innovation, and Capabilities on MSMEs’ Resilience in Economic Hard Times",article,en,2023-03-15
+https://openalex.org/W4379472563,"Development of Micro Small-Medium Business in Asian Countries (Indonesia, Malaysia, Philippines, and Thailand): A comparison in accounting behavior",article,en,2023-06-05
+https://openalex.org/W4401686960,"The effect of training, work environment, motivation, job satisfaction, and career satisfaction on employee productivity",article,en,2024-08-09
+https://openalex.org/W4403782571,Effectiveness of Employee Training and Development in Increasing Productivity and Innovation in Multinational Companies,article,en,2024-09-28
+https://openalex.org/W2107233904,Exploring the contributions of human and social capital to productivity,article,en,2010-03-01
+https://openalex.org/W4403157000,Implementing data-driven financial management systems in SMEs: A case review approach,article,en,2024-10-05
+https://openalex.org/W4399312211,The Effect Of Training And Development on Employee Performance With Mediation of Employee Satisfaction,article,en,2023-02-10
+https://openalex.org/W4388295804,The Influence of Training Programs and Motivation on Employee Work Productivity,article,en,2023-10-26
+https://openalex.org/W3047071438,Dynamic Capabilities and SMES Performance: The Mediating Effect of Innovation (Study of SMES in Indonesia),conference-paper,en,2020-01-01
+https://openalex.org/W4391449006,Analysis of Employee Performance Indicators Using the Human Resource Scorecard Approach and Analytical Hierarchy Process,article,en,2024-02-01
+https://openalex.org/W1535220928,Increasing global competition and labor productivity: lessons from the U.S. automotive industry,article,en,2005-01-01
+https://openalex.org/W4388701921,Does Social Capital Affect SME's Performance?,article,en,2023-11-15
+https://openalex.org/W2902671787,Peningkatan Produktivitas UMKM Menggunakan Metode American Productivity Center,article,id,2018-06-01
+https://openalex.org/W2069350451,Impact Evaluation of Training on Productivity of the Small and Medium Enterprises in Vietnam,article,en,2015-04-20
+https://openalex.org/W2107639531,Generating social capital through public health leadership training: a six-year assessment,article,en,2011-05-12
+https://openalex.org/W4391181346,The Role Of Social Capital On Msme Performance Through Innovative Work Behavior,conference-paper,en,2023-12-31
+https://openalex.org/W4400203320,The Role of Social Capital in Innovation: Findings from Selected OECD and BRICS Countries,preprint,en,2024-07-01
+https://openalex.org/W4408274574,A Literature Review: Competitive Strategies Of Msmes To Enter The Global Market,conference-paper,en,2024-12-03
+https://openalex.org/W3150893617,Measuring and Decomposing SMEs’ Productivity in Creative Economic Sector in Indonesia,conference-paper,en,2021-03-01
+https://openalex.org/W4400463892,The Effect of Career Development and Work-Life Balance on Employee Productivity,article,en,2023-09-30
+https://openalex.org/W3168680220,"A Study of Factors Affecting the Performance of Micro, Small, Medium-sized Enterprises in Indonesia",article,en,2021-05-27
+https://openalex.org/W3006418005,Tiered Small Medium Enterprise Training Model: Achieving SME’s Competitive Advantage in Industrial Revolution 4.0 Era,conference-paper,en,2020-01-01
+https://openalex.org/W2512453400,The Effect of Social Capital on Workforce Productivity,article,en,2016-04-01
+https://openalex.org/W7221302489,Human Resource Development Strategy to Improve Employee Performance,article,en,2024-02-06
+https://openalex.org/W4382120381,Membangun Perspektif Tata Kelola Data Mutakhir Melalui Pelatihan Blockchain Dasar Bagi UMKM Kota Bandung,article,id,2022-11-21
+https://openalex.org/W4404788878,DESAFIOS E PERSPECTIVAS NA FORMAÇÃO DOCENTE PARA AVALIAÇÃO DO APRENDIZADO DE ESTUDANTES SURDOS EM LEITURA,book-chapter,pt,2025-01-01
 https://openalex.org/W4415869818,7.1 Grenzen trauernder Mitarbeitender und Begleitender,book-chapter,de,2025-11-04
 https://openalex.org/W4413245361,Advocacy,book-chapter,en,2025-08-08
 https://openalex.org/W7126287367,Le rôle des différents professionnels dans le processus d'évaluation du trouble alimentaire pédiatrique,book-chapter,fr,2025-01-01
 https://openalex.org/W7203954935,From race day to everyday: Can athletes’ coping skills help adolescents manage anxiety?,article,en,2025-01-01
-https://openalex.org/W4412746700,THE ROLE OF TRAINING INITIATIVES IN REDUCING WORKPLACE STRESS: EVIDENCE FROM HYDERABAD IT COMPANIES,article,en,2025-07-31
 https://openalex.org/W4410502007,Insomnia After Spousal Death and Its Association with Complicated Grief in Late-Life,conference-abstract,en,2025-05-01
 https://openalex.org/W7128381389,The Relationship of Sleep Quality to Nurses' Response Time,article,en,2025-01-31
 https://openalex.org/W3112376042,The Effects of Sleep Quality on Response Inhibition.,article,en,2020-11-09
@@ -134,13 +157,14 @@ https://openalex.org/W7140024933,Mental Health of People with Spina Bifida and t
 https://openalex.org/W4398263341,An Indigenous Strengths-based Theoretical Framework,article,en,2024-05-22
 https://openalex.org/W4200323459,The Future of Positive Psychology and Disability,article,en,2021-12-09
 https://openalex.org/W7110990177,Educational Support Based on an Understanding of the Pathology of Spina Bifida,article,ja,2025-08-22
-https://openalex.org/W7115164749,The Influence of Failure Beliefs in Physical Education Class on Growing a Sense of Community,article,ja,2025-02-03
 https://openalex.org/W7146232403,小学生におけるウェルビーイングと共同体感覚の関連,article,ja,2025-02-28
+https://openalex.org/W7115164749,The Influence of Failure Beliefs in Physical Education Class on Growing a Sense of Community,article,ja,2025-02-03
 https://openalex.org/W2335076606,Development of a Scale of Social Interest,article,ja,2011-01-01
 https://openalex.org/W4404353856,Transition to adulthood: Experience of Japanese youth with spina bifida,article,en,2024-01-01
 https://openalex.org/W4284696801,Emerging Social Work Debates,book,en,2022-06-24
 https://openalex.org/W7144623793,ストレングスカードを用いたグループワークがレジリエンスに及ぼす影響,article,ja,2024-03-31
 https://openalex.org/W4403790905,Strengths-Based Social Group Work Practice,book-chapter,en,2024-10-27
+https://openalex.org/W4408528516,Well-Being of People with Spina Bifida in Japan,reference-entry,en,2024-01-01
 https://openalex.org/W4415596898,"The impact of Dialectical Behavior Therapy Skills Training (DBT-ST) on negative urgency, response inhibition, and emotional clarity in adolescents with disruptive mood dysregulation disorder",article,en,2025-10-27
 https://openalex.org/W4211075179,Emotional Intelligence,article,en,1990-03-01
 https://openalex.org/W1637267194,Cognitive-Behavioral Treatment of Borderline Personality Disorder,book,en,1993-01-01
@@ -262,13 +286,125 @@ https://openalex.org/W2562589866,The Sleep Experiences of Elderly Living in the 
 https://openalex.org/W2621627111,"The Effect of Foot Reflexion Massage on the Sleep, Depression and Physiological Index in the Facility-cared Elderly",article,en,2006-01-01
 https://openalex.org/W347402604,"Effects of Aromatherapy Hand Massage on Anxiety, Depression, Sleep Disturbance and Fatigue of the Institutionalized Elderly",article,en,2011-01-01
 https://openalex.org/W2008230086,Light therapy in circadian rhythm sleep Disorders,article,en,2005-06-30
+https://openalex.org/W7113404165,Guía de evaluación de impacto de superletras en el desarrollo de la lectoescritura en séptimo año,article,es,2025-12-02
+https://openalex.org/W145869067,Tras las líneas: sobre la lectura contemporánea,book,es,2006-01-01
+https://openalex.org/W3041292878,Las estrategias de lectura y su incidencia en la comprensión lectora de estudiantes de una universidad pública del noroeste de México,article,es,2020-07-06
+https://openalex.org/W2885224661,Marco de evaluación de la competencia lectora de PISA 2018,report,es,2018-01-01
+https://openalex.org/W3041035777,"DIAGNÓSTICO DE LA COMPRENSIÓN LECTORA EN ESTUDIANTES DEL CANTÓN COLTA, ECUADOR",article,es,2020-05-20
+https://openalex.org/W4210433877,Estrategias metodológicas innovadoras para la comprensión lectora,article,es,2022-01-31
+https://openalex.org/W4315432977,"El uso de la lectoescritura en los alumnos de educación superior: caso de estudio, Facultad de Ciencias Sociales, Universidad Autónoma de Sinaloa",article,es,2023-01-03
+https://openalex.org/W4411568143,Emotional disorders among children and young people in England from 2004 to 2017: analysis of a probability sample survey series,article,en,2025-06-23
+https://openalex.org/W3164324796,Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies,review,en,2021-06-02
+https://openalex.org/W2120654343,The p Factor: One General Psychopathology Factor in the Structure of Psychiatric Disorders?,article,en,2013-08-14
+https://openalex.org/W2131960572,Using the Strengths and Difficulties Questionnaire (SDQ) to screen for child psychiatric disorders in a community sample,article,en,2000-12-01
+https://openalex.org/W2156177125,The Development and Well-Being Assessment: Description and Initial Validation of an Integrated Assessment of Child and Adolescent Psychopathology,article,en,2000-07-01
+https://openalex.org/W2101759344,Are child and adolescent mental health problems increasing in the 21st century? A systematic review,review,en,2014-05-14
+https://openalex.org/W2128839620,Annual Research Review: Secular trends in child and adolescent mental health,review,en,2014-12-12
+https://openalex.org/W4401528161,The Lancet Psychiatry Commission on youth mental health,review,en,2024-08-13
+https://openalex.org/W1594211963,"Mental Health of Children and Young People in Great Britain, 2004",dataset,en,2005-01-01
+https://openalex.org/W4319878972,Are mental health awareness efforts contributing to the rise in reported mental health problems? A call to test the prevalence inflation hypothesis,article,en,2023-02-10
+https://openalex.org/W4221053889,"Five-Year Trends in US Children’s Health and Well-being, 2016-2020",article,en,2022-07-05
+https://openalex.org/W2951404944,Changes in millennial adolescent mental health and health-related behaviours over 10 years: a population cohort comparison study,article,en,2019-02-27
+https://openalex.org/W2909734317,"Mental Health of Children and Young People in England, 2017",other,en,2018-01-01
+https://openalex.org/W3133660108,Estimating the risk of suicide associated with mental disorders: A systematic review and meta-regression analysis,review,en,2021-03-02
+https://openalex.org/W1980489426,Annual Research Review: Optimal outcomes of child and adolescent mental illness,review,en,2014-12-12
+https://openalex.org/W2908962338,Cross‐cohort change in adolescent outcomes for children with mental health problems,article,en,2019-04-15
+https://openalex.org/W3205750331,"The antecedents and outcomes of persistent and remitting adolescent depressive symptom trajectories: a longitudinal, population-based English study",article,en,2021-10-19
+https://openalex.org/W4324304746,Impact of anxiety and depression across childhood and adolescence on adverse outcomes in young adulthood: a UK birth cohort study,article,en,2023-03-15
+https://openalex.org/W4386133951,Impact of COVID-19 on the mental health of children and young people: an umbrella review,review,en,2023-08-24
+https://openalex.org/W3004344575,Bidirectional Relationship of Sleep with Emotional and Behavioral Difficulties: A Five-year Follow-up of Finnish Adolescents,article,en,2020-02-21
+https://openalex.org/W3159642743,Two Pathways to Self-Harm in Adolescence,article,en,2021-05-06
+https://openalex.org/W2999283055,Data Resource Profile: Mental Health of Children and Young People (MHCYP) Surveys,article,en,2020-01-18
+https://openalex.org/W4294992922,Potential for prediction of psychosis and bipolar disorder in Child and Adolescent Mental Health Services: a longitudinal register study of all people born in Finland in 1987,article,en,2022-09-08
+https://openalex.org/W4213424020,Increasing Trends in Mental Health Problems Among Urban Chinese Adolescents: Results From Repeated Cross-Sectional Data in Changsha 2016–2020,article,en,2022-02-24
+https://openalex.org/W3184402359,Changes in the adult consequences of adolescent mental ill-health: findings from the 1958 and 1970 British birth cohorts,article,en,2021-07-20
+https://openalex.org/W4312018223,Socioeconomic and sex inequalities in parent‐reported adolescent mental ill‐health: time trends in four British birth cohorts,article,en,2022-12-20
+https://openalex.org/W2235997242,Family Processes in Child Anxiety: the Long-Term Impact of Fathers and Mothers,article,en,2015-12-23
+https://openalex.org/W4403260559,Estimating adolescent mental health in the general population: current challenges and opportunities,review,en,2024-10-09
+https://openalex.org/W4400957709,"Characteristics of children with a psychiatric disorder in 1999, 2004 and 2017: an analysis of the national child mental health surveys of England",article,en,2024-07-24
+https://openalex.org/W4389608311,Trends in adolescent emotional problems in Wales between 2013 and 2019: the contribution of peer relationships,article,en,2023-12-11
+https://openalex.org/W4392582205,Trends in mental health problems among Swedish adolescents: Do school-related factors play a role?,article,en,2024-03-08
+https://openalex.org/W4283524147,Anxiety disorders across middle childhood and early adolescence in a UK population‐based cohort,article,en,2022-06-24
+https://openalex.org/W4390706807,How do schools influence the emotional and behavioural health of their pupils? A multi-level analysis of 135 schools in the Born in Bradford inner city multi-ethnic birth cohort,article,en,2024-01-09
+https://openalex.org/W4294129214,Social causes and outcomes of acute transient psychotic disorder: A review of recent evidence,review,en,2022-09-01
 https://openalex.org/W7126484314,Psychological and pedagogical assessment of the development of children with special educational needs in the organization of inclusive and special education: a methological manual,book,uk,2025-01-01
-https://openalex.org/W4416895547,Non-verbal Communication in Interactions,book-chapter,en,2025-09-29
 https://openalex.org/W7215347606,ผลการจัดการเรียนรู้ด้วยเทคนิคเอสคิวโฟร์อาร์ร่วมกับผังกราฟิกที่มีต่อความสามารถในการอ่านจับใจความและเจตคติต่อการเรียนวิชาภาษาไทยของนักเรียนชั้นประถมศึกษาปีที่ 6,article,th,2025-06-30
 https://openalex.org/W7220157984,การพัฒนาชุดกิจกรรมการอ่านจับใจความภาษาไทยโดยใช้วิธีการสอนอ่านแบบ SQ4R ร่วมกับเทคนิคเพื่อนคู่คิด สำหรับนักเรียนชั้นมัธยมศึกษาปีที่ 1,article,th,2019-01-30
 https://openalex.org/W4417226590,"Arts Soins. Les frontières imaginées , sous la direction de Claire Mestre et Marion Géry 2025, La Pensée sauvage, dans la collection « Petite bibliothèque de L’autre » dirigée par Marie Rose Moro",book-review,fr,2025-12-11
+https://openalex.org/W4409640065,"Exploring Young Trans and Non-binary People’s Strategies and Spaces for Navigating Marginality in the United Kingdom: A Novel Resilience, Resistance, and Restoration Framework",article,en,2025-04-21
+https://openalex.org/W2084530896,Resilience: The emergence of a perspective for social–ecological systems analyses,article,en,2006-07-22
+https://openalex.org/W1811815080,The Promise of Happiness,book,en,2010-04-06
+https://openalex.org/W2584530815,Living a Feminist Life,book,en,2016-12-22
+https://openalex.org/W637890568,Growing Up Global: Economic Restructuring and Children’s Everyday Lives,article,en,2004-11-15
+https://openalex.org/W2007269617,"Resilience: Talking, Resisting, and Imagining New Normalcies Into Being",article,en,2010-02-25
+https://openalex.org/W1996272311,Transgender Youth of Color and Resilience: Negotiating Oppression and Finding Support,article,en,2012-03-18
+https://openalex.org/W2072128383,Strength in the Face of Adversity: Resilience Strategies of Transgender Individuals,article,en,2011-01-01
+https://openalex.org/W1599832810,Social Resilience in the Neo-Liberal Era,book,en,2013-01-01
+https://openalex.org/W4243054279,Safe Space: Towards a Reconceptualization,article,en,2014-10-23
+https://openalex.org/W2098327526,"Media: A Catalyst for Resilience in Lesbian, Gay, Bisexual, Transgender, and Queer Youth",article,en,2015-07-03
+https://openalex.org/W2094466119,“Just getting out of bed is a revolutionary act”: The resilience of transgender people of color who have survived traumatic life events.,article,en,2011-06-01
+https://openalex.org/W3048493467,A critical commentary on ‘rapid-onset gender dysphoria’,article,en,2020-07-01
+https://openalex.org/W2044412255,"Finding Oneself, Losing Oneself: The Lesbian and Gay 'Scene' as a Paradoxical Space",article,en,2003-09-01
+https://openalex.org/W2347088044,An Affinity of Hammers,article,en,2016-05-01
+https://openalex.org/W2135561221,Strengthening Resilience in a Risky World: It's All About Relationships,article,en,2008-09-30
+https://openalex.org/W1997369865,"The geographies of cultural geography III: Material geographies, vibrant matters and risking surface geographies",article,en,2012-03-06
+https://openalex.org/W2091609171,“It's Already Hard Enough Being a Student”: Developing Affirming College Environments for Trans Youth,article,en,2013-06-27
+https://openalex.org/W2912124141,The affective life of austerity: uncanny atmospheres and paranoid temporalities,article,en,2019-02-07
+https://openalex.org/W3176061482,The Growth of the Anti-Transgender Movement in the United Kingdom. The Silent Radicalization of the British Electorate,article,en,2021-06-26
+https://openalex.org/W2979358648,On resistance in human geography,article,en,2019-10-09
+https://openalex.org/W3159102124,Therapeutic landscape experiences of everyday geographies within the wider community: A scoping review,review,en,2021-05-03
+https://openalex.org/W1964052377,Reworking therapeutic landscapes: The spatiality of an ‘alternative’ self-help group,article,en,2009-10-13
+https://openalex.org/W3134456070,"Exploring trans people's lives in Britain, trans studies, geography and beyond: A review of research progress",article,en,2021-03-09
+https://openalex.org/W4310157355,"Exhaustion, Exhausting Temporalities, and Young Trans People’s Everyday Lives in the UK",article,en,2022-11-28
+https://openalex.org/W4384828510,"Making space for a radical trans imagination: Towards a kinder, more vulnerable, geography",article,en,2023-07-19
+https://openalex.org/W4389608577,Exploring young trans people's everyday experiences of ‘out‐of‐placeness’ and socio‐bodily dysphoria,article,en,2023-12-11
+https://openalex.org/W2211978508,"With the Current, Against the Wind: Constructing Spatial Activism and Radical Politics in the Tel-Aviv Gay Center",article,en,2015-07-08
+https://openalex.org/W2802169781,Trans objects: materializing queer time in US transmasculine homes,article,en,2018-04-19
+https://openalex.org/W3081528589,Explaining backlash to trans and non-binary genders in the context of UK Gender Recognition Act reform,article,en,2020-09-02
+https://openalex.org/W2884304321,Rethinking ‘safe spaces’ in children’s geographies,editorial,en,2018-07-04
+https://openalex.org/W1949280228,Queer Youth Resilience: Critiquing the Discourse of Hope and Hopelessness in LGBT Suicide Representation,article,en,2013-08-24
+https://openalex.org/W2992765217,Breaking Ground on a Theory of Transgender Architecture,article,en,2010-01-01
+https://openalex.org/W2592420803,"Temporal Flesh, Material Becomings",article,en,2017-02-28
+https://openalex.org/W35947461,Feminist Rhetorical Resilience,book,en,2012-06-16
+https://openalex.org/W4235509833,Transgender Architectonics,book,en,2016-02-17
+https://openalex.org/W3185284734,(In)coherent subjects? The politics of conceptualising resistance in the UK asylum system,article,en,2021-07-16
+https://openalex.org/W2973081435,Co-producing trans ethical research,book-chapter,en,2019-08-05
+https://openalex.org/W2593146175,Resilience and Human Geography,reference-entry,en,2017-03-06
+https://openalex.org/W3016331756,What Makes a Lesbian Salsa Space Comfortable? Reconceptualising Safety and Homophobia,book-chapter,en,2016-03-03
 https://openalex.org/W7119565029,"Субъектно-субъектные отношения, как социальные отношения в образовательном процессе: роль педагога-психолога во взаимодействии педагога, ученика младшего подросткового возраста и его родителями в основной школе",article,ru,2025-01-01
 https://openalex.org/W7154929657,Ni “Gaming” ni “Gambling”: riesgos psicológicos y sociales de los juegos de “caja de botín”,preprint,es,2025-12-01
+https://openalex.org/W4415167815,Research on The Influencing Factors of Knowledge Communication Effect of Instructional Danmaku Videos,article,en,2025-07-25
+https://openalex.org/W2796027300,Grade Increase: Tracking Distance Education in the United States.,report,en,2018-01-01
+https://openalex.org/W2151217332,Deep and surface learning in problem-based learning: a review of the literature,review,en,2015-11-13
+https://openalex.org/W2078158943,User acceptance of YouTube for procedural learning: An extension of the Technology Acceptance Model,article,en,2012-10-13
+https://openalex.org/W1971014521,Democracy in Education,article,en,1903-12-01
+https://openalex.org/W2069275117,A re-examination of the community of inquiry framework: Social network and content analysis,article,en,2009-11-13
+https://openalex.org/W4252506321,The Effectiveness of Youtube as an Online Learning Media,article,en,2021-04-08
+https://openalex.org/W2097812075,Seven Practices for Effective Learning,article,en,2005-11-01
+https://openalex.org/W1529292861,A classification scheme for content analyses of YouTube video comments,article,en,2013-09-02
+https://openalex.org/W2029777511,A Multidimensional Investigation of Deep-level and Surface-level Processing,article,en,2015-03-12
+https://openalex.org/W3036653266,Learning L2 constructions from captioned audio-visual exposure: The effect of learner-related factors,article,en,2020-06-23
+https://openalex.org/W4281564239,TikTok as a Knowledge Source for Programming Learners: a New Form of Nanolearning?,conference-paper,en,2022-04-09
+https://openalex.org/W2604501987,An assessment of learning gains from educational animated videos versus traditional extension presentations among farmers in Benin,article,en,2017-04-07
+https://openalex.org/W598357352,Revising the Community of Inquiry Framework for the Analysis of One-To-One Online Learning Relationships,article,en,2016-05-16
+https://openalex.org/W2753148467,How are learning strategies reflected in the eyes? Combining results from self‐reports and eye‐tracking,article,en,2017-08-29
+https://openalex.org/W367843706,Identifying and Characterizing Nodes Important to Community Structure Using the Spectrum of the Graph,article,en,2011-11-14
+https://openalex.org/W2889641335,An exploratory study: using Danmaku in online video-based lectures,article,en,2018-07-03
+https://openalex.org/W2014018947,Perceived Instructor In-class Communicative Behaviors As a Predictor of Student Participation in Out of Class Communication,article,en,2005-10-01
+https://openalex.org/W2184907201,Understanding Gratifications of Watching Danmaku Videos – Videos with Overlaid Comments,conference-paper,en,2015-07-19
+https://openalex.org/W2604802773,"A Team of Instructors’ Use of Social Presence, Teaching Presence, and Attitudinal Dissonance Strategies: An Animal Behaviour and Welfare MOOC",article,en,2017-04-04
+https://openalex.org/W2902127568,Danmaku Related to Video Content Facilitates Learning,article,en,2018-11-27
+https://openalex.org/W2000235027,Font size modulates saccade-target selection in Chinese reading,article,en,2010-11-06
+https://openalex.org/W2496212863,The Role of Librarians in a Knowledge Society: Valuing Our Intellectual Capital Assets,book-chapter,en,2015-06-15
+https://openalex.org/W3016039113,Seeing others’ messages on the screen during video lectures hinders transfer of learning,article,en,2020-04-10
+https://openalex.org/W3207005142,Timeline-Anchored Comments in Video-Based Learning: The Impact of Visual Layout and Content Depth,article,en,2021-10-19
+https://openalex.org/W3137336937,What's being recommended to patients on social media? A cross-sectional analysis of acne treatments on YouTube,article,en,2021-03-20
+https://openalex.org/W2277120198,Study on Designing a Curriculum Suitable for MOOC Platforms Starting Out the Romanian Students’ Expectations,article,en,2016-01-01
+https://openalex.org/W1981412585,Information Richness in organizational mix mediated communication: Coordination across region,conference-paper,en,2012-09-01
+https://openalex.org/W282090688,Logic in Thinking and Teaching.,article,en,1972-01-01
+https://openalex.org/W2158078949,Time to Rethink the Concepts of Knowledge Dissemination and Transfer in the Educational System? A Systems Theoretical Perspective,article,en,2012-03-30
+https://openalex.org/W4313295344,A study of Bilibili’s communication strategy based on the 5W analysis model,article,en,2022-11-23
+https://openalex.org/W3159379273,YOUTUBE EDUCATION IMPROVES PATIENT UNDERSTANDING OF MANAGEMENT OF BLEEDING ON DUAL ANTIPLATELET THERAPY,conference-abstract,en,2021-05-01
 https://openalex.org/W4408130949,Pengaruh Body Image terhadap Self Acceptance pada Mahasiswa UNISBA,conference-paper,en,2025-01-30
 https://openalex.org/W2050974079,"Body image: past, present, and future",editorial,en,2003-12-02
 https://openalex.org/W1015940413,"Life-Span development: perkembangan masa hidup jilid II / John W. Santrock; alih bahasa Achmad Chusairi, editor Wisnu Chandra Kristiaji",article,id,2002-01-01
@@ -419,6 +555,88 @@ https://openalex.org/W3178845225,POLÍTICAS DE SAÚDE E EDUCAÇÃO PARA A JUVENT
 https://openalex.org/W2059216759,Obtenção de patentes na indústria do Estado de São Paulo: uma análise utilizando regressão logística,article,pt,2009-01-01
 https://openalex.org/W4404926205,Qual temporalidade na adolescência?,article,pt,2024-01-01
 https://openalex.org/W4411259322,Adolescent males’ knowledge about safe sex in light of the Sustainable Development Goals,article,en,2025-01-01
+https://openalex.org/W4409195430,Deconstructing a common pathway concept for Deep Brain Stimulation in the case of Obsessive-Compulsive Disorder,article,en,2025-04-06
+https://openalex.org/W2998840182,U1 snRNP regulates cancer cell migration and invasion in vitro,article,en,2020-01-07
+https://openalex.org/W4388250061,Affective Neuroscience: The Foundations of Human and Animal Emotions,book,en,1998-09-03
+https://openalex.org/W2766639217,The challenge of mapping the human connectome based on diffusion tractography,article,en,2017-11-07
+https://openalex.org/W1983297775,"Hold Your Horses: Impulsivity, Deep Brain Stimulation, and Medication in Parkinsonism",article,en,2007-10-25
+https://openalex.org/W2161118302,Subthalamic Nucleus Stimulation in Severe Obsessive–Compulsive Disorder,article,en,2008-11-12
+https://openalex.org/W2037192432,BigBrain: An Ultrahigh-Resolution 3D Human Brain Model,article,en,2013-06-20
+https://openalex.org/W2000929270,Deep brain stimulation of the ventral internal capsule/ventral striatum for obsessive-compulsive disorder: worldwide experience,article,en,2008-05-20
+https://openalex.org/W2121648229,Electrical stimulation in anterior limbs of internal capsules in patients with obsessive-compulsive disorder,article,en,1999-10-01
+https://openalex.org/W2990091959,Establishment of Best Practices for Evidence for Prediction: A Review,article,en,2019-11-27
+https://openalex.org/W2953279379,"Toward defining deep brain stimulation targets in MNI space: A subcortical atlas based on multimodal MRI, histology and structural connectivity",review,en,2017-05-20
+https://openalex.org/W2605192324,Obsessive-Compulsive Disorder: Advances in Diagnosis and Treatment,article,en,2017-04-04
+https://openalex.org/W2104822204,The Organization of Prefrontal-Subthalamic Inputs in Primates Provides an Anatomical Substrate for Both Functional Specificity and Integration: Implications for Basal Ganglia Models and Deep Brain Stimulation,article,en,2013-03-13
+https://openalex.org/W1980377083,Neurocognitive endophenotypes of obsessive-compulsive disorder,article,en,2007-09-13
+https://openalex.org/W2021492964,Long-term Electrical Capsular Stimulation in Patients with Obsessive-Compulsive Disorder,article,en,2003-06-01
+https://openalex.org/W1989701909,Efferent Association Pathways from the Rostral Prefrontal Cortex in the Macaque Monkey,article,en,2007-10-24
+https://openalex.org/W2809286458,A brain network model for depression: From symptom understanding to disease intervention,review,en,2018-06-21
+https://openalex.org/W3040235203,A unified connectomic target for deep brain stimulation in obsessive-compulsive disorder,article,en,2020-07-03
+https://openalex.org/W2161773156,Human Medial Forebrain Bundle (MFB) and Anterior Thalamic Radiation (ATR): Imaging of Two Major Subcortical Pathways and the Dynamic Balance of Opposite Affects in Understanding Depression,article,en,2012-04-01
+https://openalex.org/W2084454712,Global fiber reconstruction becomes practical,article,en,2010-09-19
+https://openalex.org/W3118678388,Toward a neurocircuit-based taxonomy to guide treatment of obsessive–compulsive disorder,review,en,2021-01-07
+https://openalex.org/W2911097730,Connectivity Profile Predictive of Effective Deep Brain Stimulation in Obsessive-Compulsive Disorder,article,en,2019-01-09
+https://openalex.org/W2914312460,A Randomized Trial Directly Comparing Ventral Capsule and Anteromedial Subthalamic Nucleus Stimulation in Obsessive-Compulsive Disorder: Clinical and Imaging Evidence for Dissociable Effects,article,en,2019-01-30
+https://openalex.org/W3211585221,An extended Human Connectome Project multimodal parcellation atlas of the human cortex and subcortical areas,article,en,2021-11-17
+https://openalex.org/W2912151704,Affective valence in the brain: modules or modes?,review,en,2019-02-04
+https://openalex.org/W2053093248,Cross-species affective functions of the medial forebrain bundle—Implications for the treatment of affective pain and depression in humans,review,en,2010-12-23
+https://openalex.org/W1993585744,Efferent association pathways originating in the caudal prefrontal cortex in the macaque monkey,article,en,2006-09-10
+https://openalex.org/W2101401693,Predicting events of varying probability: uncertainty investigated by fMRI,article,en,2003-05-01
+https://openalex.org/W2177154801,"The overlap between anxiety, depression, and obsessive-compulsive disorder",article,en,2015-09-30
+https://openalex.org/W2072515505,MEDIAL FOREBRAIN BUNDLE STIMULATION AS A PATHOPHYSIOLOGICAL MECHANISM FOR HYPOMANIA IN SUBTHALAMIC NUCLEUS DEEP BRAIN STIMULATION FOR PARKINSON'S DISEASE,article,en,2009-06-01
+https://openalex.org/W2005952037,Further development of YBOCS dimensions in the OCD Collaborative Genetics Study: Symptoms vs. categories,article,en,2008-06-03
+https://openalex.org/W3000194772,Efficacy of Deep Brain Stimulation of the Ventral Anterior Limb of the Internal Capsule for Refractory Obsessive-Compulsive Disorder: A Clinical Cohort of 70 Patients,article,en,2020-01-07
+https://openalex.org/W2902067632,Challenges in diffusion MRI tractography – Lessons learned from international benchmark competitions,review,en,2018-11-29
+https://openalex.org/W3202828119,Prefrontal connectomics: from anatomy to human imaging,review,en,2021-09-28
+https://openalex.org/W2791876368,The anatomy of the human medial forebrain bundle: Ventral tegmental area connections to reward-associated subcortical and frontal lobe regions,article,en,2018-01-01
+https://openalex.org/W2416957563,The medial forebrain bundle as a target for deep brain stimulation for obsessive-compulsive disorder,article,en,2016-06-08
+https://openalex.org/W3186417280,Connectomic Deep Brain Stimulation for Obsessive-Compulsive Disorder,review,en,2021-07-19
+https://openalex.org/W3096831886,Deep brain stimulation for refractory obsessive-compulsive disorder (OCD): emerging or established therapy?,article,en,2020-11-03
+https://openalex.org/W3142541078,"A randomised, double-blind, sham-controlled trial of deep brain stimulation of the bed nucleus of the stria terminalis for treatment-resistant obsessive-compulsive disorder",article,en,2021-03-29
+https://openalex.org/W2557047195,Probabilistic mapping of deep brain stimulation effects in essential tremor,article,en,2016-11-17
+https://openalex.org/W3200066903,Deep brain stimulation for obsessive-compulsive disorder: A systematic review of worldwide experience after 20 years,review,en,2021-09-15
+https://openalex.org/W4387968318,Durable effects of deep brain ultrasonic neuromodulation on major depression: a case report,article,en,2023-10-28
+https://openalex.org/W1981243798,Why am I unsure? Internal and external attributions of uncertainty dissociated by fMRI,article,en,2004-01-13
+https://openalex.org/W2902474176,Individual white matter bundle trajectories are associated with deep brain stimulation response in obsessive-compulsive disorder,article,en,2018-11-27
+https://openalex.org/W2906471327,Personalized striatal targets for deep brain stimulation in obsessive-compulsive disorder,article,en,2018-12-19
+https://openalex.org/W2982520445,A prospective international multi-center study on safety and efficacy of deep brain stimulation for resistant obsessive-compulsive disorder,article,en,2019-10-29
+https://openalex.org/W2810195025,Transcranial magnetic stimulation in the treatment of obsessive–compulsive disorder: current perspectives,review,en,2018-06-01
+https://openalex.org/W2969525203,Evaluation of methodologies for computing the deep brain stimulation volume of tissue activated,article,en,2019-10-29
+https://openalex.org/W2561879321,Decisional impulsivity and the associative-limbic subthalamic nucleus in obsessive-compulsive disorder: stimulation and connectivity,article,en,2016-12-31
+https://openalex.org/W2999806300,Tractographic description of major subcortical projection pathways passing the anterior limb of the internal capsule. Corticopetal organization of networks relevant for psychiatric disorders,article,en,2020-01-01
+https://openalex.org/W3126484596,A probabilistic atlas of the human ventral tegmental area (VTA) based on 7 Tesla MRI data,article,en,2021-02-12
+https://openalex.org/W2163093969,LORETA EEG phase reset of the default mode network,article,en,2014-07-23
+https://openalex.org/W2271210283,Altered emotion regulation in obsessive–compulsive disorder as evidenced by the late positive potential,article,en,2015-09-15
+https://openalex.org/W3092146188,"Deep brain stimulation of the subthalamic nucleus in obsessive–compulsives disorders: long-term follow-up of an open, prospective, observational cohort",article,en,2020-10-08
+https://openalex.org/W2969521984,Ventral tegmental area connections to motor and sensory cortical fields in humans,article,en,2019-08-22
+https://openalex.org/W4318567290,Tractography-Based Modeling Explains Treatment Outcomes in Patients Undergoing Deep Brain Stimulation for Obsessive-Compulsive Disorder,article,en,2023-01-31
+https://openalex.org/W4394684751,Modeling the volume of tissue activated in deep brain stimulation and its clinical influence: a review,review,en,2024-04-10
+https://openalex.org/W3106695249,Basal Ganglia Pathways Associated With Therapeutic Pallidal Deep Brain Stimulation for Tourette Syndrome,article,en,2020-11-24
+https://openalex.org/W4294876682,Tractography-based versus anatomical landmark-based targeting in vALIC deep brain stimulation for refractory obsessive-compulsive disorder,article,en,2022-09-07
+https://openalex.org/W4381686600,Deconvoluting human Brodmann area 8 based on its unique structural and functional connectivity,review,en,2023-06-22
+https://openalex.org/W3117567276,Ventral Capsule/Ventral Striatum Stimulation in Obsessive-Compulsive Disorder: Toward a Unified Connectomic Target for Deep Brain Stimulation?,article,en,2020-12-26
+https://openalex.org/W2911582921,Affective modulation of the associative-limbic subthalamic nucleus: deep brain stimulation in obsessive–compulsive disorder,article,en,2019-02-04
+https://openalex.org/W4399139474,Establishing connectivity through microdissections of midbrain stimulation-related neural circuits,article,en,2024-05-29
+https://openalex.org/W560860504,Olszewski and Baxter's cytoarchitecture of the human brainstem,book,en,2014-01-01
+https://openalex.org/W2193394407,Treatment-refractory obsessive compulsive disorder,review,en,2015-12-16
+https://openalex.org/W3097056775,Replicable effects of deep brain stimulation for obsessive-compulsive disorder,letter,en,2020-10-28
+https://openalex.org/W2995083992,The anatomo-functional organization of the hyperdirect cortical pathway to the subthalamic area using in vivo structural connectivity imaging in humans,article,en,2019-12-19
+https://openalex.org/W2963699259,Surgical decision making for deep brain stimulation should not be based on aggregated normative data mining,article,en,2019-07-22
+https://openalex.org/W3197239493,Diverging prefrontal cortex fiber connection routes to the subthalamic nucleus and the mesencephalic ventral tegmentum investigated with long range (normative) and short range (ex-vivo high resolution) 7T DTI,article,en,2021-09-05
+https://openalex.org/W4220697368,Efficacy of superolateral medial forebrain bundle deep brain stimulation in obsessive-compulsive disorder,article,en,2022-03-26
+https://openalex.org/W4220993860,“The Heart Asks Pleasure First”—Conceptualizing Psychiatric Diseases as MAINTENANCE Network Dysfunctions through Insights from slMFB DBS in Depression and Obsessive–Compulsive Disorder,article,en,2022-03-25
+https://openalex.org/W4362672397,Tomographic tract tracing and data driven approaches to unravel complex 3D fiber anatomy of DBS relevant prefrontal projections to the diencephalic-mesencephalic junction in the marmoset,article,en,2023-03-01
+https://openalex.org/W3137962723,Deep brain stimulation response in obsessive–compulsive disorder is associated with preoperative nucleus accumbens volume,article,en,2021-01-01
+https://openalex.org/W4386438955,Anatomical characterisation of three different psychosurgical targets in the subthalamic area: from the basal ganglia to the limbic system,article,en,2023-09-05
+https://openalex.org/W2751544030,Target-specific deep brain stimulation of the ventral capsule/ventral striatum for the treatment of neuropsychiatric disease,article,en,2017-10-01
+https://openalex.org/W2536616264,Modulation of motor inhibition by subthalamic stimulation in obsessive-compulsive disorder,article,en,2016-10-18
+https://openalex.org/W4309763701,Where Position Matters—Deep-Learning–Driven Normalization and Coregistration of Computed Tomography in the Postoperative Analysis of Deep Brain Stimulation,article,en,2022-11-21
+https://openalex.org/W4225284577,Resolving dyskinesias at sustained anti-OCD efficacy by steering of DBS away from the anteromedial STN to the mesencephalic ventral tegmentum – case report,article,en,2022-05-02
+https://openalex.org/W4382502285,Quantifying the Variability Associated with Postoperative Localization of Deep Brain Stimulation Electrodes,article,en,2023-06-28
+https://openalex.org/W4225270980,Deep brain stimulation in the bed nucleus of the stria terminalis: A symptom provocation study in patients with obsessive-compulsive disorder,article,en,2022-04-28
+https://openalex.org/W4220752839,A Neuroanatomy of Positive Affect Display – Subcortical Fiber Pathways Relevant for Initiation and Modulation of Smiling and Laughing,article,en,2022-03-30
+https://openalex.org/W3129374481,SPECTRE —A novel dMRI visualization technique for the display of cerebral connectivity,article,en,2021-02-27
 https://openalex.org/W7117534135,"Influence of Academic Burnout, Sleep Quality, and Clinical Practice Stress on Depression in Nursing Students",article,en,2025-12-31
 https://openalex.org/W2112778345,The CES-D Scale: A Self-Report Depression Scale for Research in the General Population,article,en,1977-06-01
 https://openalex.org/W2072500831,Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses,article,en,2009-11-01
@@ -434,127 +652,24 @@ https://openalex.org/W224122083,"Relationship among Stress, Coping Strategies, a
 https://openalex.org/W2548709405,"Effect of Nurses' Incivility Experienced by Nursing Student, Coping on Burnout in Clinical Practice",article,ko,2016-01-01
 https://openalex.org/W4402934310,Factors Contributing to the Sleep Quality of Nursing Students: Focus on Mental Health,article,en,2024-04-30
 https://openalex.org/W4413835439,"The Effects of Test Anxiety, Academic Stress, and Sleep Quality on Depression among Nursing Students",article,en,2025-08-31
-https://openalex.org/W4414263833,Scoping Review of Sexual and Gender Minority Health Research in Ireland,review,en,2025-09-16
-https://openalex.org/W3118615836,The PRISMA 2020 statement: an updated guideline for reporting systematic reviews,review,en,2021-03-29
-https://openalex.org/W2891378911,PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,article,en,2018-09-03
-https://openalex.org/W2125568653,"Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence.",review,en,2003-09-01
-https://openalex.org/W3092419658,Updated methodological guidance for the conduct of scoping reviews,article,en,2020-09-22
-https://openalex.org/W2081023327,When Black + Lesbian + Woman ≠ Black Lesbian Woman: The Methodological Challenges of Qualitative and Quantitative Intersectionality Research,article,en,2008-03-21
-https://openalex.org/W2431906881,Global health burden and needs of transgender populations: a review,review,en,2016-06-27
-https://openalex.org/W2099592005,Minority Stress and Physical Health Among Sexual Minorities,article,en,2013-09-01
-https://openalex.org/W2024493206,Minority stress and physical health among sexual minority individuals,article,en,2013-07-18
-https://openalex.org/W2902066667,Chemsex behaviours among men who have sex with men: A systematic review of the literature,review,en,2018-12-01
-https://openalex.org/W2112224760,Women and Health: the key for sustainable development,review,en,2015-06-05
-https://openalex.org/W2077818225,"The health equity promotion model: Reconceptualization of lesbian, gay, bisexual, and transgender (LGBT) health disparities.",article,en,2014-11-01
-https://openalex.org/W4281806820,Rethinking minority stress: A social safety perspective on the health effects of stigma in sexually-diverse and gender-diverse populations,review,en,2022-06-02
-https://openalex.org/W2898886144,"A review of lesbian, gay, bisexual, trans and intersex (LGBTI) health and healthcare inequalities",review,en,2018-10-31
-https://openalex.org/W3215718169,Minority Stress and Mental Health: A Review of the Literature,review,en,2021-11-23
-https://openalex.org/W3212337156,Health Inequities in LGBT People and Nursing Interventions to Reduce Them: A Systematic Review,review,en,2021-11-10
-https://openalex.org/W3000404880,"Sex, status, competition, and exclusion: Intraminority stress from within the gay community and gay and bisexual men’s mental health.",article,en,2020-09-01
-https://openalex.org/W3122330249,"Mental health challenges of lesbian, gay, bisexual and transgender people: An integrated literature review",review,en,2021-01-20
-https://openalex.org/W2394696786,The Influence of Gender and Sexual Orientation on Alcohol Use and Alcohol-Related Problems: Toward a Global Perspective,article,en,2016-01-01
-https://openalex.org/W2771217845,"Mental health, behavioural problems and treatment seeking among students commencing university in Northern Ireland",article,en,2017-12-13
-https://openalex.org/W2963930732,LGBTIQ+ Homelessness: A Review of the Literature,review,en,2019-07-26
-https://openalex.org/W4385549450,The temporal intersectional minority stress model: Reimagining minority stress theory,article,en,2023-08-03
-https://openalex.org/W2771915861,"Chemsex, risk behaviours and sexually transmitted infections among men who have sex with men in Dublin, Ireland",article,en,2017-12-08
-https://openalex.org/W3005746694,Sexual Minority Stress Theory: Remembering and Honoring the Work of Virginia Brooks,editorial,en,2020-02-13
-https://openalex.org/W2327689899,"LGBT strengths: Incorporating positive psychology into theory, research, training, and practice.",article,en,2014-12-01
-https://openalex.org/W3010823684,Research on alcohol and other drug (AOD) use among sexual minority women: A global scoping review,review,en,2020-03-18
-https://openalex.org/W3178340337,"Minority Stress, Structural Stigma, and Physical Health Among Sexual and Gender Minority Individuals: Examining the Relative Strength of the Relationships",article,en,2021-06-22
-https://openalex.org/W2325014454,Working with LGBT individuals: Incorporating positive psychology into training and practice.,article,en,2014-12-01
-https://openalex.org/W1963533578,Older LGBT people's experiences and concerns with healthcare professionals and services in I reland,article,en,2014-11-22
-https://openalex.org/W2975362813,"The Power of Recognition: A Qualitative Study of Social Connectedness and Wellbeing through LGBT Sporting, Creative and Social Groups in Ireland",article,en,2019-09-27
-https://openalex.org/W3083789134,A Systematic Review of the Health and Healthcare Inequalities for People with Intersex Variance,review,en,2020-09-08
-https://openalex.org/W4308311167,Rare exemplars and missed opportunities: Intersectionality within current sexual and gender diversity research and scholarship in psychology,review,en,2022-11-05
-https://openalex.org/W4206794736,"The impact of COVID-19 on the LGBTQ+ community: Comparisons between cisgender, heterosexual people, cisgender sexual minority people, and gender minority people",article,en,2022-01-10
-https://openalex.org/W4224035111,How can the nursing profession help reduce sexual and gender minority related health disparities: Recommendations from the National Nursing LGBTQ Health Summit,article,en,2022-04-13
-https://openalex.org/W4396760214,The gender minority stress model and/or cisnormativity? The need for pluralistic theoretical perspectives in improving trans health and medicine,article,en,2024-05-09
-https://openalex.org/W1914879359,"Survey of lesbian, gay, bisexual, and transgender people's experiences of mental health services in I reland",article,en,2013-03-08
-https://openalex.org/W2806864282,Intersex Studies: A Systematic Review of International Health Literature,review,en,2018-04-01
-https://openalex.org/W2096158841,Gender Dysphoria – Prevalence and Co-Morbidities in an Irish Adult Population,article,en,2014-06-13
-https://openalex.org/W2513307066,Supporting LGBT Lives? Complicating the suicide consensus in LGBT mental health research,article,en,2016-09-19
-https://openalex.org/W3122313955,The Politics of LGBT+ Health Inequality: Conclusions from a UK Scoping Review,review,en,2021-01-19
-https://openalex.org/W4391235232,Global LGBTQ Mental Health,book-chapter,en,2024-01-26
-https://openalex.org/W2766654331,Falling outside of the ‘nice little binary box’: a psychoanalytic exploration of the non-binary gender identity,article,en,2017-10-23
-https://openalex.org/W2788449903,Social Determinants of LGBT Cancer Health Inequities,review,en,2018-01-17
-https://openalex.org/W2109693691,Minority stress and positive psychology: Convergences and divergences to understanding LGBT health.,article,en,2014-12-01
-https://openalex.org/W2906729367,"Chasing the rainbow: pleasure, sex-based sociality and consumerism in navigating and exiting the Irish Chemsex scene",article,en,2019-01-02
-https://openalex.org/W3093459210,LGBT + young people’s perceptions of barriers to accessing mental health services in Ireland,article,en,2020-11-04
-https://openalex.org/W2969775472,A Systematic Review of Sexual Minority Women’s Experiences of Health Care in the UK,review,en,2019-08-21
-https://openalex.org/W2793253709,Depressive Symptoms and Suicidal Ideation among Irish Undergraduate College Students,article,en,2018-02-21
-https://openalex.org/W3119456046,Risk and Protective Factors for Social Anxiety Among Sexual Minority Individuals,article,en,2021-01-04
-https://openalex.org/W4389883136,Health disparities in one of the world’s most progressive countries: a scoping review of mental health and substance use among sexual and gender minority people in the Netherlands,article,en,2023-12-18
-https://openalex.org/W4404171620,The socioecology of sexual minority stigma: Advancing theory on stigma-based mechanisms underlying sexual orientation-based disparities in health,article,en,2024-11-08
-https://openalex.org/W2157619086,"Challenges to and opportunities for improving mental health services for lesbian, gay, bisexual, and transgender people in I reland: A narrative account",article,en,2014-07-15
-https://openalex.org/W2758161789,The Benefits and Challenges of Health Disparities and Social Stress Frameworks for Research on Sexual and Gender Minority Health,article,en,2017-09-01
-https://openalex.org/W2790273644,Exploring the lived experience of gay men with prostate cancer: A phenomenological study,article,en,2018-02-05
-https://openalex.org/W3003487419,"Lesbian, gay or bisexual identity as a risk factor for trauma and mental health problems in Northern Irish students and the protective role of social support",article,en,2020-02-03
-https://openalex.org/W4283575555,Sexual and gender minority health in the Middle East and North Africa Region: A scoping review,review,en,2022-06-27
-https://openalex.org/W2902692982,Drug use among men who have sex with men in Ireland: Prevalence and associated factors from a national online survey,article,en,2018-12-01
-https://openalex.org/W2417957026,"Building resilience in the face of adversity: navigation processes used by older lesbian, gay, bisexual and transgender adults living in Ireland",article,en,2016-06-09
-https://openalex.org/W1544071259,People who are transgender: mental health concerns,article,en,2014-11-07
-https://openalex.org/W2257055957,"Serostatus Disclosure, Stigma Resistance, and Identity Management Among HIV-Positive Gay Men in Ireland",article,en,2016-07-10
-https://openalex.org/W3147419776,What Are LGBT+ Inequalities in Health and Social Support—Why Should We Tackle Them?,editorial,en,2021-03-31
-https://openalex.org/W2346225938,HPV vaccine acceptability in HIV-infected and HIV negative men who have sex with men (MSM) in Ireland,article,en,2016-05-06
-https://openalex.org/W3046848404,A phenomenological exploration of transgender people’s experiences of mental health services in Ireland,article,en,2020-08-28
-https://openalex.org/W4200271331,Mental health and well-being of LGBTQ+ people during the COVID-19 pandemic,article,en,2021-12-30
-https://openalex.org/W4293510095,An exploration of mental distress in transgender people in Ireland with reference to minority stress and dissonance theory,article,en,2022-08-09
-https://openalex.org/W4405941906,"Mental health outcomes, associated factors, and coping strategies among LGBTQ adolescent and young adults during the COVID-19 pandemic: A systematic review",review,en,2024-12-31
-https://openalex.org/W1599641527,Prevalence of human papillomavirus in men who have sex with men in the era of an effective vaccine; a call to act,article,en,2014-03-24
-https://openalex.org/W2971455231,Seeking help when transgender: Exploring the difference in mental and physical health seeking behaviors between transgender and cisgender individuals in Ireland,article,en,2019-09-04
-https://openalex.org/W4303188606,"An exploratory investigation of body esteem, body dissatisfaction and body change behaviours in sexual minority young adults from a risk and protective perspective",article,en,2022-10-12
-https://openalex.org/W4322624431,A Systematic Literature Review of the Impact of COVID-19 on the Health of LGBTQIA+ Older Adults: Identification of Risk and Protective Health Factors and Development of a Model of Health and Disease,review,en,2023-02-28
-https://openalex.org/W2773872083,Risky sex behaviours among college students: The psychosocial profile,article,en,2017-12-13
-https://openalex.org/W3010463090,Autism trait prevalence in treatment seeking adolescents and adults attending specialist gender services,article,en,2020-03-02
-https://openalex.org/W3094317857,"Factors associated with lower knowledge of HIV and STI transmission, testing and treatment among MSM in Ireland: findings from the MSM Internet Survey Ireland (MISI) 2015",article,en,2020-10-26
-https://openalex.org/W4200375857,‘Why aren’t you on PrEP? You’re a gay man’: reification of HIV ‘risk’ influences perception and behaviour of young sexual minority men and medical providers,article,en,2021-12-30
-https://openalex.org/W174899726,"Drug use amongst lesbian, gay, bisexual and transgender young adults in Ireland.",article,en,2007-01-01
-https://openalex.org/W2528297529,Late HIV presentation – missed opportunities and factors associated with a changing pattern over time,article,en,2016-10-05
-https://openalex.org/W2969366982,An exploration of happiness within the Irish LGBTI community,article,en,2019-08-20
-https://openalex.org/W2509114780,Gardnerella vaginalis and Mollicute detection in rectal swabs from men who have sex with men,article,en,2016-08-19
-https://openalex.org/W4377042433,Factors that help and hinder transgender and nonbinary youth accessing gender care in Ireland: A multistakeholder exploration,article,en,2023-05-16
-https://openalex.org/W2097412314,High prevalence of asymptomatic sexually transmitted infections in HIV-infected men who have sex with men: A stimulus to improve screening,article,en,2014-01-30
-https://openalex.org/W2413431703,MISI 2015 - Findings from the men who have sex with men internet survey.,article,en,2016-06-01
-https://openalex.org/W2403573172,Mastering wellness: LGBT people’s understanding of wellbeing through interest sharing,article,en,2016-05-01
-https://openalex.org/W4213112649,A cross-sectional analysis of psychological distress among higher education students in Ireland,article,en,2022-02-18
-https://openalex.org/W2965123104,Education and practice developments: Addressing the psychosocial concerns and support needs of LGBT+ people,article,en,2019-08-07
-https://openalex.org/W2408534574,Is being gay bad for your health and wellbeing? Cultural issues affecting gay men accessing and using health services in the Republic of Ireland,article,en,2016-01-28
-https://openalex.org/W2773614531,The Experience and Meaning of Problematic ‘G’ (GHB/GBL) Use in an Irish Context: an Interpretative Phenomenological Analysis,article,en,2017-12-07
-https://openalex.org/W3208619009,Dramaturgical Accounts of Transgender Individuals: Impression Management in the Presentation of Self to Specialist Gender Services,article,en,2021-11-01
-https://openalex.org/W3176586189,Leveraging Complex Systems Science to Advance Sexual and Gender Minority Youth Health Research and Equity,article,en,2021-08-23
-https://openalex.org/W2903078732,Use of geosocial networking applications is independently associated with diagnosis of STI among men who have sex with men testing for STIs: findings from the cross-sectional MSM Internet Survey Ireland (MISI) 2015,article,en,2018-12-05
-https://openalex.org/W3110014098,Assessing the Quality of Care Delivered to Transgender and Gender Diverse Patients with Cancer in Ireland: A Case Series,article,en,2020-12-19
-https://openalex.org/W2083434965,"Optimism, community attachment and serostatus disclosure among HIV-positive men who have sex with men",article,en,2014-12-12
-https://openalex.org/W4313651922,"LGBTQ Health and Wellbeing in China: A Trend Analysis of English- and Chinese-Language Research, 2011–2018",article,en,2022-12-01
-https://openalex.org/W4385335018,"Recreational and sexualised drug use among gay, bisexual, and other men who have sex with men (gbMSM) in Ireland–Findings from the European MSM internet survey (EMIS) 2017",article,en,2023-07-28
-https://openalex.org/W2919534929,Integration of a recent infection testing algorithm into HIV surveillance in Ireland: improving HIV knowledge to target prevention,article,en,2019-03-04
-https://openalex.org/W4387931705,Promoting ‘testicular awareness’: Co‐design of an inclusive campaign using the World Café Methodology,article,en,2023-10-25
-https://openalex.org/W2236753607,"Vital statistics Ireland: findings from the all-Ireland gay men's sex survey, 2000 (8.19 MB)",report,en,2002-01-01
-https://openalex.org/W2782744962,“Ghosts From the Past”: The Re-Emergence of Internalized Religious Stigma Following Diagnosis of HIV Among Northern Irish Gay Men,article,en,2018-03-05
-https://openalex.org/W3154348610,Potential alcohol use disorder among MSM in Ireland - Findings from the European MSM internet survey (EMIS 2017),article,en,2021-04-15
-https://openalex.org/W4296285990,"Transgender and non-binary demographics, referrals, and comorbidities among young Irish adults (2014–2020)",article,en,2022-09-19
-https://openalex.org/W4310654856,Sexual and gender minority health in Chile: findings from the 2016–2017 Health Survey,article,en,2022-11-18
-https://openalex.org/W4394987721,"Sexual orientation and gender identity (SOGI) and electronic health record data, a mechanism for gender-affirming care and evidence-based practice for sexual and gender minority healthcare – Response to Ginaldi et al.",letter,en,2024-04-21
-https://openalex.org/W2900960134,Inequalities in HIV testing uptake and needs among men who have sex with men living in Ireland: findings from an internet survey,article,en,2018-11-20
-https://openalex.org/W1927181309,Victimisation and psychosocial difficulties associated with sexual orientation concerns: a school-based study of adolescents.,article,en,2014-11-01
-https://openalex.org/W2772704318,"Using data from a behavioural survey of men who have sex with men (MSM) to estimate the number likely to present for HIV pre-exposure prophylaxis (PrEP) in Ireland, 2017",article,en,2017-11-30
-https://openalex.org/W1524640504,"Real lives 2. Findings from the all-Ireland gay men's sex surveys, 2005 and 2006.",book,en,2009-06-01
-https://openalex.org/W3011252290,The views and experiences of lesbians regarding their mental health needs and concerns: Qualitative findings from a mixed‐methods study,article,en,2020-03-16
-https://openalex.org/W3125980625,"Connected, Respected and Contributing to Their World: The Case of Sexual Minority and Non-Minority Young People in Ireland",article,en,2021-01-27
-https://openalex.org/W3215595488,Evaluation of the impact of human immunodeficiency virus pre-exposure prophylaxis on new human immunodeficiency virus diagnoses during the COVID-19 pandemic,article,en,2021-12-01
-https://openalex.org/W4241325756,Much to be desired: LGBT health inequalities and inequities in Canada,book-chapter,en,2017-08-11
-https://openalex.org/W4315620955,"Mental, physical and sexual health in sexual minority third‐level students: Findings from My World Survey 2",article,en,2023-01-10
-https://openalex.org/W4388052784,"Queer Expressions: Intersections of Sexuality, Identity and Healthcare for Irish Gay Men",book-chapter,en,2023-11-01
-https://openalex.org/W4406897497,One Much to be desired: LGBT health inequalities and inequities in Canada,book-chapter,en,2015-03-18
-https://openalex.org/W2954230826,FAR FROM HOME: Life as an LGBT Migrant in Ireland,other,en,2018-01-01
-https://openalex.org/W3003810454,Psychosocial Needs of Bisexual People: Findings from a Mixed-Methods Research Study,article,en,2020-05-01
-https://openalex.org/W3014425880,"Establishment of a national surveillance system to monitor community HIV testing, Ireland, 2018",article,en,2020-04-02
-https://openalex.org/W3158162560,"Trends in Homelessness in Denmark, Finland and Ireland",book-chapter,en,2020-02-01
-https://openalex.org/W4283741623,Changing demographics and immunity to vaccine preventable diseases in people with HIV in Ireland,article,en,2022-06-29
-https://openalex.org/W4308263337,Perceived Discrimination Among Adolescents in Ireland,article,en,2022-11-05
-https://openalex.org/W4311441995,Hepatitis A and B vaccination in gbMSM in Ireland: findings from the European MSM Internet Survey 2017 (EMIS-2017),article,en,2022-12-14
-https://openalex.org/W3125494573,"Seroprevalence of human herpesvirus 8 in Ireland among blood donors, men who have sex with men, and heterosexual genitourinary medicine and infectious diseases clinic attendees",article,en,2021-03-09
-https://openalex.org/W4387912072,Health inequalities of LGBT persons in Switzerland – Results from the first national LGBT health study,conference-abstract,en,2023-10-01
+https://openalex.org/W7111571926,Behavioral Age Recognition,preprint,en,2025-11-10
+https://openalex.org/W4408552154,The English Long Vowels,book-chapter,en,2025-03-18
+https://openalex.org/W4415108030,Social Adjustment Among University Students: The Predictive Role of Social Support and Emotional Exhaustion,article,en,2025-10-11
+https://openalex.org/W4213284804,Job Burnout,review,en,2001-02-01
+https://openalex.org/W2053988668,"Acculturative stress, social support, and coping: Relations to psychological adjustment among Mexican American college students.",article,en,2007-10-01
+https://openalex.org/W2004446197,Social Support and Depressed Mood: A Structural Analysis,article,en,1999-12-01
+https://openalex.org/W2132155553,Prospective associations of co-rumination with friendship and emotional adjustment: Considering the socioemotional trade-offs of co-rumination.,article,en,2007-07-01
+https://openalex.org/W2504798359,Relations between teachers’ emotional exhaustion and students’ educational outcomes.,article,en,2016-08-01
+https://openalex.org/W2684676521,Relationships between social support and student burnout: A meta‐analytic approach,review,en,2017-06-22
+https://openalex.org/W4210338148,Perceived Social Support and Stress: a Study of 1st Year Students in Ireland,article,en,2022-01-27
+https://openalex.org/W2076587014,Social Networks and Social Support: Implications for Natural Helper and Community Level Interventions,article,en,1985-03-01
+https://openalex.org/W2157060972,Two Important Distinctions in Social Support: Kind of Support and Perceived Versus Received1,article,en,1993-05-01
+https://openalex.org/W1989729734,"Family obligation and the academic motivation of adolescents from asian, latin american, and european backgrounds",article,en,2001-01-01
+https://openalex.org/W2762445447,"Pre-entry Characteristics, Perceived Social Support, Adjustment and Academic Achievement in First-Year Spanish University Students: A Path Model",article,en,2017-10-12
+https://openalex.org/W2011508545,Mexican American adolescents’ family obligation values and behaviors: Links to internalizing symptoms across time and context.,article,en,2015-01-01
+https://openalex.org/W4313472763,Cognitive and Interpersonal Factors Affecting Social Adjustment of University Students in Pakistan,article,en,2022-12-30
+https://openalex.org/W2537738923,"The Relationship between Social Support, Social Adjustment, Academic Adjustment, and Academic Performance Among College Students in Tanzania",dissertation,en,2015-01-01
+https://openalex.org/W4365807418,Emotional Exhaustion and Academic Performance in University Students: Mediating Role of Cynicism,article,en,2022-12-31
 https://openalex.org/W7165918578,فاعلية برنامج تدريبي قائم على التعلم الاجتماعي العاطفي في تنمية التعلم المنظم ذاتيًّا لدى طالبات الصف التاسع في إحدى مدارس قصبة إربد,article,ar,2025-12-31
 https://openalex.org/W2128689084,The Impact of Enhancing Students’ Social and Emotional Learning: A Meta-Analysis of School-Based Universal Interventions,review,en,2011-01-01
 https://openalex.org/W2062251337,A social cognitive view of self-regulated academic learning.,article,en,1989-09-01
@@ -571,8 +686,8 @@ https://openalex.org/W2964439004,Factors Influencing Learners’ Self –Regulat
 https://openalex.org/W2912730526,Decision-making determinants of students participating in MOOCs: Merging the theory of planned behavior and self-regulated learning model,article,en,2019-02-11
 https://openalex.org/W2794885997,"The Evidence Base for How We Learn: Supporting Students' Social, Emotional, and Academic Development. Consensus Statements of Evidence from the Council of Distinguished Scientists.",report,en,2017-09-13
 https://openalex.org/W1510494650,Assessing Academic Self-Regulated Learning Among Filipino College Students: The Factor Structure and Item Fit,preprint,en,2010-08-01
-https://openalex.org/W4322773762,Using Games to Build Social Emotional Learning Skills,article,en,2023-03-01
 https://openalex.org/W2792112568,Patterns of social-emotional learning needs among high school freshmen students,article,en,2018-02-01
+https://openalex.org/W4322773762,Using Games to Build Social Emotional Learning Skills,article,en,2023-03-01
 https://openalex.org/W2938877262,Evaluation of the Socio Emotional Learning (SEL) Activities on Self-Regulation Skills Among Primary School Children,article,en,2019-04-14
 https://openalex.org/W2913979865,Social-Emotional Learning (SEL) in a Field Course: Preservice Teachers Practice SEL-Supportive Instructional Strategies.,article,en,2019-01-01
 https://openalex.org/W4283365925,Relationship between cold executive functions and self-regulated learning management in college students,article,en,2022-06-24
@@ -637,8 +752,8 @@ https://openalex.org/W4366403195,Exploring the potential of using an AI language
 https://openalex.org/W4281703335,Learning Vocabulary in Another Language,book,en,2022-06-02
 https://openalex.org/W2079294855,The Four Strands,article,en,2007-04-16
 https://openalex.org/W1482302242,Historical trends in second language vocabulary instruction,book-chapter,en,1996-12-28
-https://openalex.org/W1581342146,Second Language Learning Theories,book,en,2019-01-21
 https://openalex.org/W2509684361,Making and Using Word Lists for Language Learning and Testing,book,en,2016-09-05
+https://openalex.org/W1581342146,Second Language Learning Theories,book,en,2019-01-21
 https://openalex.org/W2762412893,Keyness analysis,book-chapter,en,2018-01-31
 https://openalex.org/W2741691725,Best-Worst Scaling More Reliable than Rating Scales: A Case Study on Sentiment Intensity Annotation,conference-paper,en,2017-01-01
 https://openalex.org/W2784963995,How vocabulary is learned,article,en,2017-05-31
@@ -753,62 +868,49 @@ https://openalex.org/W7123346578,"Decision letter for ""Designing AI-Agents with
 https://openalex.org/W4410566690,Dieting attempts and disordered eating in adolescents seeking obesity treatment,article,en,2025-04-01
 https://openalex.org/W2208490550,Behaviors and motivations for weight loss in children and adolescents,article,en,2015-12-31
 https://openalex.org/W2992820952,Fast track to health — Intermittent energy restriction in adolescents with obesity. A randomised controlled trial study protocol,article,en,2019-12-06
-https://openalex.org/W4409400060,"Emotional Abuse and Neglect, Depression: A Moderated Mediation Model of Neuroticism and Psychological Resilience",article,en,2025-04-14
-https://openalex.org/W2007445014,The role of positive emotions in positive psychology: The broaden-and-build theory of positive emotions.,article,en,2001-03-01
-https://openalex.org/W4206443588,Ordinary magic: Resilience processes in development.,article,en,2001-03-01
-https://openalex.org/W2131946459,"Loss, Trauma, and Human Resilience: Have We Underestimated the Human Capacity to Thrive After Extremely Aversive Events?",review,en,2004-01-01
-https://openalex.org/W2163659555,Lifetime Prevalence of Mental Disorders in U.S. Adolescents: Results from the National Comorbidity Survey Replication–Adolescent Supplement (NCS-A),article,en,2010-10-01
-https://openalex.org/W1978743055,Psychosocial resilience and protective mechanisms.,review,en,1987-07-01
-https://openalex.org/W2149863573,Resilience as a dynamic concept,review,en,2012-04-17
-https://openalex.org/W2125644205,Implications of Resilience Concepts for Scientific Understanding,review,en,2006-12-01
-https://openalex.org/W3203726726,Global prevalence of depression and elevated depressive symptoms among adolescents: A systematic review and meta‐analysis,review,en,2021-09-26
-https://openalex.org/W2009780891,Validity of the Childhood Trauma Questionnaire in an Adolescent Psychiatric Population,article,en,1997-03-01
-https://openalex.org/W2060392554,"Major Depression in the National Comorbidity Survey–Adolescent Supplement: Prevalence, Correlates, and Treatment",article,en,2014-10-29
-https://openalex.org/W2118304798,"Life Stress, the ""Kindling"" Hypothesis, and the Recurrence of Depression: Considerations From a Life Stress Perspective.",review,en,2005-04-01
-https://openalex.org/W2157105430,Neuroticism and common mental disorders: Meaning and utility of a complex relationship,review,en,2013-04-29
-https://openalex.org/W2158678922,Neurobiological and psychiatric consequences of child abuse and neglect,review,en,2010-09-29
-https://openalex.org/W3005921704,Child maltreatment and depression: A meta-analysis of studies using the Childhood Trauma Questionnaire,review,en,2020-02-12
-https://openalex.org/W1991717994,The developmental consequence of different patterns of maltreatment,article,en,1983-01-01
-https://openalex.org/W2104700112,Adolescent Resilience: Promotive Factors That Inform Prevention,article,en,2013-11-09
-https://openalex.org/W2044216921,Child maltreatment in the “children of the nineties”: A cohort study of risk factors,article,en,2006-05-01
-https://openalex.org/W3034553538,Development and Psychometric Validity of the Resilience Scale for Chinese Adolescents,article,en,2008-08-20
-https://openalex.org/W2568841469,Childhood adversity and adult depression: The protective role of psychological resilience,article,en,2017-01-04
-https://openalex.org/W2232014767,"Socioemotional, Personality, and Biological Development: Illustrations from a Multilevel Developmental Psychopathology Perspective on Child Maltreatment",review,en,2016-01-04
-https://openalex.org/W2483341270,Childhood emotional maltreatment and mental disorders: Results from a nationally representative adult sample from the United States,article,en,2016-08-02
-https://openalex.org/W1879638354,"Psychological maltreatment, emotional and behavioral problems in adolescents: The mediating role of resilience and self-esteem",article,en,2015-11-02
-https://openalex.org/W3047452675,Associations of Childhood and Adolescent Depression With Adult Psychiatric and Functional Outcomes,article,en,2020-08-03
-https://openalex.org/W1979616844,The burden of child maltreatment in China: a systematic review,review,en,2015-01-20
-https://openalex.org/W2166950833,Basic dimensions of temperament and their relation to anxiety and depression: A symptom-based perspective,article,en,2004-11-06
-https://openalex.org/W2155974520,Enhanced amygdala reactivity to emotional faces in adults reporting childhood emotional maltreatment,article,en,2012-01-17
-https://openalex.org/W2078368551,Child abuse and negative explicit and automatic self-associations: The cognitive scars of emotional maltreatment,article,en,2010-02-26
-https://openalex.org/W2567942486,Moderating and mediating effects of resilience between childhood trauma and depressive symptoms in Chinese children,article,en,2017-01-10
-https://openalex.org/W3084013800,Emotional abuse and neglect: time to focus on prevention and mental health consequences,article,en,2020-09-07
-https://openalex.org/W2111063637,Critical Age Windows for Neurodevelopmental Psychiatric Disorders: Evidence from Animal Models,review,en,2010-07-07
-https://openalex.org/W2769248139,The impact of resilience and subsequent stressful life events on MDD and GAD,article,en,2017-11-24
-https://openalex.org/W2894915362,Early life stress and trauma: developmental neuroendocrine aspects of prolonged stress system dysregulation,review,en,2018-10-02
-https://openalex.org/W2092347170,The Relationship Between Internet Addiction and Depression Among Migrant Children and Left-Behind Children in China,article,en,2012-09-24
-https://openalex.org/W1803161768,CHILDHOOD MALTREATMENT AND THE COURSE OF DEPRESSIVE AND ANXIETY DISORDERS: THE CONTRIBUTION OF PERSONALITY CHARACTERISTICS,article,en,2015-09-29
-https://openalex.org/W2989962992,Personality traits and depressive symptoms: The moderating and mediating effects of resilience in Chinese adolescents,article,en,2019-11-21
-https://openalex.org/W2599128585,Perceived Stress as a Mediator of the Relationship between Neuroticism and Depression and Anxiety Symptoms,article,en,2017-04-01
-https://openalex.org/W2355355436,Development of the Chinese Big Five Personality Inventory(CBF-PI) III:Psychometric Properties of CBF-PI Brief Version,article,zh,2011-01-01
-https://openalex.org/W2556751720,Depression among left-behind children in China,review,en,2016-11-10
-https://openalex.org/W2953186506,Childhood Maltreatment Influences Mental Symptoms: The Mediating Roles of Emotional Intelligence and Social Support,article,en,2019-06-21
-https://openalex.org/W2740333468,Stress sensitivity as a putative mechanism linking childhood trauma and psychopathology in youth's daily life,article,en,2017-07-31
-https://openalex.org/W2586440227,"Childhood abuse, personality traits, and depressive symptoms in adulthood",article,en,2017-02-10
-https://openalex.org/W1576092568,The Long-Term Impact of Emotional Abuse in Childhood: Identifying Mediating and Moderating Processes,article,en,2007-12-14
-https://openalex.org/W2004788218,Association Between Childhood Maltreatment and Normal Adult Personality Traits: Exploration of an Understudied Field,article,en,2014-06-16
-https://openalex.org/W2031635083,"Evaluating and Reporting Emotional Abuse in Children: Parent-Based, Action-Based Focus Aids in Clinical Decision-Making",article,en,2000-07-01
-https://openalex.org/W2804773624,Personality traits as possible mediators in the relationship between childhood trauma and depressive symptoms in Chinese adolescents,article,en,2018-05-24
-https://openalex.org/W3014898243,Childhood maltreatment and the clinical characteristics of major depressive disorder in adolescence and adulthood.,article,en,2020-07-01
-https://openalex.org/W2807269356,The Relationship Between Child Maltreatment and Dispositional Envy and the Mediating Effect of Self-Esteem and Social Support in Young Adults,article,en,2018-07-20
-https://openalex.org/W4295152339,The Association Between Neuroticism and Nomophobia: Chain Mediating Effect of Attachment and Loneliness,article,en,2022-08-05
-https://openalex.org/W4287147132,Patterns of adverse childhood experiences and depressive symptom trajectories in young adults: A longitudinal study of college students in China,article,en,2022-07-25
-https://openalex.org/W4313893847,Correlations between childhood maltreatment and anxiety and depressive symptoms and risk behaviors in school adolescents,article,en,2024-01-01
-https://openalex.org/W1975155351,"Effects of Objective and Subjective Socioeconomic Status on Self-Rated Health, Depressive Symptoms, and Suicidal Ideation in Adolescents",article,en,2013-01-23
-https://openalex.org/W2640131655,Mediating effect of emotional/behavioral problems and academic competence between parental abuse/neglect and school adjustment,article,en,2017-06-24
-https://openalex.org/W3082651719,Positive Perceptions of Parenting and their Links to Theorized Core Emotional Needs,article,en,2020-08-27
-https://openalex.org/W3010141440,Depressive symptoms in Chinese laborers: Prevalence and correlated factors among subgroups,article,en,2020-03-04
-https://openalex.org/W2319625734,Resilience and Mental Health: Challenges Across the Lifespan,article,en,2012-08-01
+https://openalex.org/W4409983943,Abnormal eating behaviors among female college students (18–23 years): a chrono-nutritional study,article,en,2025-04-30
+https://openalex.org/W4247665917,Diagnostic and Statistical Manual of Mental Disorders,book,en,2013-05-22
+https://openalex.org/W1511275384,A self-assessment questionnaire to determine morningness-eveningness in human circadian rhythms.,article,en,1976-01-01
+https://openalex.org/W2118426639,The Eating Attitudes Test: an index of the symptoms of anorexia nervosa,article,en,1979-05-01
+https://openalex.org/W2803191377,Depression Anxiety Stress Scales,dataset,en,1995-01-01
+https://openalex.org/W2940909888,Prevalence of eating disorders over the 2000–2018 period: a systematic literature review,review,en,2018-11-01
+https://openalex.org/W2171703113,A Smartphone App Reveals Erratic Diurnal Eating Patterns in Humans that Can Be Modulated for Health Benefits,article,en,2015-09-24
+https://openalex.org/W2059241370,Role of Sleep Timing in Caloric Intake and BMI,article,en,2011-07-01
+https://openalex.org/W2734975732,Meal Frequency and Timing Are Associated with Changes in Body Mass Index in Adventist Health Study 2,article,en,2017-07-12
+https://openalex.org/W2898419548,Chronotype: Implications for Epidemiologic Studies on Chrono-Nutrition and Cardiometabolic Health,review,en,2018-08-20
+https://openalex.org/W2141400744,"Breakfast skipping is associated with differences in meal patterns, macronutrient intakes and overweight among pre-school children",article,en,2009-01-01
+https://openalex.org/W1979614140,"Chronotype differences in circadian rhythms of temperature, melatonin, and sleepiness as measured in a modified constant routine protocol",article,en,2009-11-01
+https://openalex.org/W2072583044,Validity of the reduced version of the Morningness-Eveningness Questionnaire,article,en,2006-02-01
+https://openalex.org/W3003296854,Eating Disorders During Emerging Adulthood: A Systematic Scoping Review,review,en,2020-01-31
+https://openalex.org/W2969328244,"The Cognitive, Behavioral, and Emotional Aspects of Eating Habits and Association With Impulsivity, Chronotype, Anxiety, and Depression: A Cross-Sectional Study",article,en,2019-09-06
+https://openalex.org/W4400159756,Update of modified Kuppuswamy scale for the year 2024,article,en,2024-06-28
+https://openalex.org/W2152113964,Eating behavior in anorexia nervosa: Before and after treatment,article,en,2011-04-14
+https://openalex.org/W2061589065,Irregular consumption of energy intake in meals is associated with a higher cardiometabolic risk in adults of a British birth cohort,article,en,2014-03-28
+https://openalex.org/W2990365969,"Development, validation and reliability of the Chrononutrition Profile - Questionnaire",article,en,2019-11-25
+https://openalex.org/W4243494227,Eating Behavior,reference-entry,en,2012-08-25
+https://openalex.org/W3049081262,"Eating Disorders among College Students in France: Characteristics, Help-and Care-Seeking",article,en,2020-08-14
+https://openalex.org/W3144062961,Social Modeling and Eating Behavior—A Narrative Review,review,en,2021-04-07
+https://openalex.org/W4284958428,"Associations between parental socioeconomic‐, family‐, and sibling status and risk of eating disorders in offspring in a Danish national female cohort",article,en,2022-07-09
+https://openalex.org/W4385776054,Comprehensive assessment of chrononutrition behaviors among nationally representative adults: Insights from National Health and Nutrition Examination Survey (NHANES) data,article,en,2023-08-12
+https://openalex.org/W1969790513,Stress situation reveals an association between perfectionism and drive for thinness,article,en,2003-07-25
+https://openalex.org/W2780032600,Sedentary Behaviour Epidemiology,book,en,2017-12-21
+https://openalex.org/W3021976522,Increased weight loading reduces body weight and body fat in obese subjects – A proof of concept randomized clinical trial,article,en,2020-04-30
+https://openalex.org/W2038453983,Factors associated with abnormal eating attitudes among female college students in Japan,article,en,2006-04-20
+https://openalex.org/W192068393,Validation of the Physical Activity Index (PAI) as a measure of total activity load and total kilocalorie expenditure during submaximal treadmill walking,article,en,2007-09-27
+https://openalex.org/W2766721750,Role of Chronobiology as a Transdisciplinary Field of Research: Its Applications in Treating Mood Disorders,article,en,2017-12-01
+https://openalex.org/W2106418716,"Survey on eating disorders related thoughts, behaviors and dietary intake in female junior high school students in Taiwan.",article,en,2011-01-01
+https://openalex.org/W2968548548,Associations between physical activity and eating‐disorder psychopathology among individuals categorised with binge‐eating disorder and bulimia nervosa,article,en,2019-09-11
+https://openalex.org/W4288070690,Eating disorders in children and adolescents,article,en,2022-06-01
+https://openalex.org/W4396783474,Psychological and Social Factors Influencing Eating Behaviors in College Athletes,article,en,2024-01-01
+https://openalex.org/W4401194807,Modulation of peripheral circadian clocks – impact on metabolic activity: a state of science review,article,en,2024-07-30
+https://openalex.org/W2937500090,The acute effect of breakfast cereal consumption on inhibitory cognitive control in competitive male collegiate athlete’s with habitual breakfast skipping,article,en,2019-04-12
+https://openalex.org/W4381956421,Relationship between Lifestyle and Obesity in Adolescents,conference-paper,en,2022-11-28
+https://openalex.org/W2793452021,"Food intake rhythm and its implication on obesity, and related comorbidities among adolescents: a mini review",article,en,2018-01-19
+https://openalex.org/W4411733507,Validating Module to Increase Student’s Academic Resilience Who Experiences Plateau by Using the Dilemma Technique,conference-paper,en,2025-01-01
+https://openalex.org/W2549005517,The Academic Resilience Scale (ARS-30): A New Multidimensional Construct Measure,article,en,2016-11-18
+https://openalex.org/W581654883,The Resilience Factor: 7 Keys to Finding Your Inner Strength and Overcoming Life's Hurdles,book,en,2002-10-08
+https://openalex.org/W3108985313,Resiliensi Psikologis Sebuah Pengantar,article,ms,2018-01-01
+https://openalex.org/W162548857,Resiliency in Schools: Making It Happen for Students and Educators. Updated Edition.,book,en,2003-01-01
 https://openalex.org/W4414334324,АДАПТИВНИЙ ПОТЕНЦІАЛ ОСОБИСТОСТІ В СУЧАСНОМУ ПСИХОЛОГІЧНОМУ ПІЗНАННІ,article,uk,2025-06-26
 https://openalex.org/W2973019363,Адаптаційний потенціал як складова ідентифікаційних стратегій особистості,article,uk,2015-06-17
 https://openalex.org/W4413318653,Scenes from a Marriage: How We Found Our Way from Experimental Psychology to Social Neuroscience,review,en,2025-08-19
@@ -897,105 +999,3 @@ https://openalex.org/W1982020868,Learning and Reminiscence as a Function of Targ
 https://openalex.org/W3107743724,3 (1991) Elective affinities in schizophrenia and childhood autism,book-chapter,en,2016-08-19
 https://openalex.org/W2111934739,INTERNAL SCHEMATA FOR LETTERS IN GOOD AND BAD READERS,article,en,1974-05-01
 https://openalex.org/W4297373780,The mystery of the brain–culture interface,article,en,2022-09-27
-https://openalex.org/W2513883917,Why We Need Cognition: Cause and Developmental Disorder,book-chapter,en,2002-01-18
-https://openalex.org/W4389482775,Quantity misperception by hymenopteran insects observing the solitaire illusion,article,en,2023-12-08
-https://openalex.org/W4415170737,Hubungan dukungan orang tua dengan tingkat kecerdasan emosional pada remaja,article,id,2025-10-14
-https://openalex.org/W2922372685,PSIKOLOGI REMAJA DAN PERMASALAHANNYA,article,id,2019-01-28
-https://openalex.org/W4317374061,Kecerdasan Emosi Pada Remaja,article,id,2023-01-12
-https://openalex.org/W3083883389,Late Adolescent Emotional Intelligence Analysis Based on Gender,article,en,2020-09-06
-https://openalex.org/W2945828621,DUKUNGAN KELUARGA BERHUBUNGAN DENGAN KECERDASAN EMOSIONAL REMAJA,article,id,2017-11-30
-https://openalex.org/W3047637371,MODEL PEMBELAJARAN INTERAKTIF DENGAN METODE TANYA JAWAB DALAM MENINGKATAN HASIL BELAJAR SISWA DI MADRASAH IBTIDAIYAH,article,en,2019-12-31
-https://openalex.org/W4392948544,HUBUNGAN DUKUNGAN ORANG TUA DENGAN RESILIENSI AKADEMIK PADA REMAJA SMP NEGERI DI KECAMATAN NGRAMBE,article,id,2022-05-27
-https://openalex.org/W4293228204,Hubungan Dukungan Orang Tua Dan Efikasi Diri Dengan Motivasi Belajar Siswa Kelas VIII Sekolah Menengah Pertama,article,en,2022-02-27
-https://openalex.org/W4313155066,PENGARUH DUKUNGAN SOSIAL ORANG TUA TERHADAP MOTIVASI BELAJAR PADA MAHASISWA FAKULTAS PSIKOLOGI UNIVERSITAS INDONESIA TIMUR MAKASSAR,article,id,2022-08-20
-https://openalex.org/W4283161985,KONTRIBUSI DUKUNGAN ORANG TUA DAN MINAT BELAJAR TERHADAP PRESTASI BELAJAR MATEMATIKA SISWA SMP,article,id,2022-03-26
-https://openalex.org/W4283746344,Dukungan Keluarga Terhadap Kecerdasan Emosional Remaja Dalam Pembelajaran Daring di Kabupaten Deli Serdang,article,id,2022-03-31
-https://openalex.org/W7125583720,Bringing Mindfulness into First-Year Composition,article,en,2025-01-01
-https://openalex.org/W4411203885,The serial mediation role of mindfulness and regret elements between social connectedness and mental well-being,article,en,2025-06-12
-https://openalex.org/W2071666535,Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives,article,en,1999-01-01
-https://openalex.org/W2038702827,Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models,article,en,2008-08-01
-https://openalex.org/W2081155210,The need to belong: Desire for interpersonal attachments as a fundamental human motivation.,article,en,1995-05-01
-https://openalex.org/W1992193527,Alternative Ways of Assessing Model Fit,article,en,1992-11-01
-https://openalex.org/W1665332082,Principles and Practice of Structural Equation Modeling,book,en,1998-05-27
-https://openalex.org/W2127662631,The benefits of being present: Mindfulness and its role in psychological well-being.,article,en,2003-04-01
-https://openalex.org/W2127259621,On Happiness and Human Potentials: A Review of Research on Hedonic and Eudaimonic Well-Being,review,en,2001-02-01
-https://openalex.org/W2165243546,Loneliness and Social Isolation as Risk Factors for Mortality: A Meta-Analytic Review,review,en,2015-03-01
-https://openalex.org/W2123552131,The Warwick-Edinburgh Mental Well-being Scale (WEMWBS): development and UK validation,article,en,2007-11-27
-https://openalex.org/W4237377395,Factor Analysis and AIC,article,en,1987-09-01
-https://openalex.org/W2096141816,Protecting Adolescents From Harm: Findings From the National Longitudinal Study on Adolescent Health,article,en,1997-09-10
-https://openalex.org/W2105853798,The social context of well–being,review,en,2004-09-29
-https://openalex.org/W2793738252,Advances in subjective well-being research,review,en,2018-02-12
-https://openalex.org/W2336497595,Loneliness and social isolation as risk factors for coronary heart disease and stroke: systematic review and meta-analysis of longitudinal observational studies,review,en,2016-04-18
-https://openalex.org/W2088092198,Measuring belongingness: The Social Connectedness and the Social Assurance scales.,article,en,1995-04-01
-https://openalex.org/W1154807952,Nonnormaland Categorical Data in Structural Equation Modeling,book-chapter,en,2013-03-21
-https://openalex.org/W2212262744,Contemplating Mindfulness at Work: An Integrative Review,article,en,2015-11-19
-https://openalex.org/W2094965525,The association between social relationships and depression: A systematic review,review,en,2015-01-13
-https://openalex.org/W2111653528,"Social connectedness, dysfunctional interpersonal behaviors, and psychological distress: Testing a mediator model.",article,en,2001-07-01
-https://openalex.org/W2037695402,Change in Level of Positive Mental Health as a Predictor of Future Risk of Mental Illness,article,en,2010-10-22
-https://openalex.org/W2075757370,The absence of positive psychological (eudemonic) well-being as a risk factor for depression: A ten year cohort study,article,en,2009-08-26
-https://openalex.org/W2076518738,Does Social Connectedness Promote a Greater Sense of Well‐Being in Adolescence Over Time?,article,en,2012-02-27
-https://openalex.org/W2103653353,"Social support, social strain, loneliness, and well-being among older adults: An analysis of the Health and Retirement Study*",article,en,2013-05-31
-https://openalex.org/W3047283225,"Loneliness, social support, social isolation and wellbeing among working age adults with and without disability: Cross-sectional study",article,en,2020-08-04
-https://openalex.org/W1822476280,Bilinçli Farkındalık Ölçeği’ni Türkçeye Uyarlama Çalışması,article,tr,2011-04-26
-https://openalex.org/W4391177392,"Concept of mental health and mental well-being, it's determinants and coping strategies",article,en,2024-01-01
-https://openalex.org/W3092008362,The efficacy of mindfulness meditation apps in enhancing users’ well-being and mental health related outcomes: a meta-analysis of randomized controlled trials,review,en,2020-10-06
-https://openalex.org/W1996543945,A Monte Carlo Study Investigating the Impact of Item Parceling Strategies on Parameter Estimates and Their Standard Errors in CFA,article,en,2006-04-28
-https://openalex.org/W2164081328,Understanding Social Connectedness in College Women and Men,article,en,2000-10-01
-https://openalex.org/W160243697,Heinz Kohut's self psychology: an overview,article,en,1987-01-01
-https://openalex.org/W2001482298,"Relations among mindfulness, well-being, and sleep",article,en,2008-09-14
-https://openalex.org/W1820218368,Measuring mental well-being: A validation of the Short Warwick–Edinburgh Mental Well-Being Scale in Norwegian and Swedish,article,en,2015-06-03
-https://openalex.org/W2345261191,Students and Teachers Benefit from Mindfulness-Based Stress Reduction in a School-Embedded Pilot Study,article,en,2016-04-26
-https://openalex.org/W2964764675,"Effects of mindfulness meditation on mindfulness, mental well-being, and perceived stress",article,en,2019-08-07
-https://openalex.org/W2917288823,A Theory of Regret Regulation 1.1,article,en,2007-01-01
-https://openalex.org/W1978083413,A 32-Year Longitudinal Study of Child and Adolescent Pathways to Well-Being in Adulthood,article,en,2012-07-25
-https://openalex.org/W1980178978,"Repetitive Regret, Depression, and Anxiety: Findings from a Nationally Representative Survey",article,en,2009-06-01
-https://openalex.org/W2587408669,"Psychological Maltreatment, Social Acceptance, Social Connectedness, and Subjective Well-Being in Adolescents",article,en,2017-02-09
-https://openalex.org/W2921360526,WARWICK-EDINBURGH MENTAL İYİ OLUŞ ÖLÇEĞİ KISA FORMU’NUN TÜRKÇE’YE UYARLANMASI: GEÇERLİK VE GÜVENİRLİK ÇALIŞMASI,article,tr,2019-04-01
-https://openalex.org/W3135521871,Can Mindfulness Help to Alleviate Loneliness? A Systematic Review and Meta-Analysis,review,en,2021-02-25
-https://openalex.org/W4386979653,Connections matter: Adolescent social connectedness profiles and mental well‐being over time,article,en,2023-09-22
-https://openalex.org/W2786343508,Interpersonal Mindfulness Training for Well-Being: A Pilot Study with Psychology Graduate Students,article,en,2009-11-01
-https://openalex.org/W2470685979,The Regret Elements Scale: Distinguishing the affective and cognitive components of regret,article,en,2016-05-01
-https://openalex.org/W2985734061,The Contribution of Meaningfulness and Mindfulness to Psychological Well-Being and Mental Health: A Structural Equation Model,article,en,2019-11-09
-https://openalex.org/W3214385539,The link between mindfulness and psychological well-being among university students: The mediating role of social connectedness and self-esteem,article,en,2021-11-11
-https://openalex.org/W3161921385,Sosyal Bağlılık Ölçeği'nin Türk Kültürüne Uyarlanması,article,tr,2007-01-01
-https://openalex.org/W4281988492,Prospective Associations Between Social Connectedness and Mental Health. Evidence From a Longitudinal Survey and Health Insurance Claims Data,article,en,2022-06-09
-https://openalex.org/W2983777960,Exploring Mindfulness Benefits for Students and Teachers in Three German High Schools,article,en,2019-11-11
-https://openalex.org/W4390639306,Mindfulness-Based Cognitive Therapy—Taking it Further (MBCT-TiF) compared to Ongoing Mindfulness Practice (OMP) in the promotion of well-being and mental health: A randomised controlled trial with graduates of MBCT and MBSR,article,en,2024-01-06
-https://openalex.org/W2134752021,Two Studies of Connectedness to Parents and Suicidal Thoughts and Behavior in Children and Adolescents,article,en,2014-10-13
-https://openalex.org/W3168301683,The Relationship Between Decisional Regret and Well-Being in Patients With and Without Depressive Disorders: Mediating Role of Shared Decision-Making,article,en,2021-06-16
-https://openalex.org/W2890085493,Perceived Weight Discrimination and School Connectedness Among Youth: Does Teacher Support Play a Protective Role?,article,en,2018-09-10
-https://openalex.org/W3012186511,Prevalence of decisional regret among patients who underwent allogeneic hematopoietic stem cell transplantation and associations with quality of life and clinical outcomes,article,en,2020-03-10
-https://openalex.org/W2612928500,Peer connectedness in the middle school band program,article,en,2017-05-08
-https://openalex.org/W3112624734,"The interplay between loneliness, mindfulness, and presence of meaning. Does search for meaning matter?",article,en,2020-12-09
-https://openalex.org/W4205597224,Çok Boyutlu Varoluşsal Pişmanlık Envanterinin Türkçeye Uyarlanması: Güvenirlik ve Geçerlilik Analizi,article,tr,2021-12-29
-https://openalex.org/W4387087976,The Adaptation of the Regret Elements Scale to Turkish Culture,article,en,2023-09-30
-https://openalex.org/W4412104374,Mental health impact of setbacks in global LGBTQ+ rights: Perspectives from Asia,article,en,2025-07-08
-https://openalex.org/W2125568653,"Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence.",review,en,2003-09-01
-https://openalex.org/W1980786101,"Women's Suffrage, Political Responsiveness, and Child Survival in American History *",article,en,2008-07-16
-https://openalex.org/W3034084481,LGBQ+ Self-Acceptance and Its Relationship with Minority Stressors and Mental Health: A Systematic Literature Review,review,en,2020-06-05
-https://openalex.org/W2620752902,"Homonegativity in Southeast Asia: Attitudes Toward Lesbians and Gay Men in Indonesia, Malaysia, the Philippines, Singapore, Thailand, and Vietnam",article,en,2017-06-30
-https://openalex.org/W2460479402,The Elusive Promise of LGBT Equality,editorial,en,2016-07-11
-https://openalex.org/W2909556345,"Lesbian, Gay, Bisexual, and Transgender health: Creating safe spaces and caring for patients with cultural humility",article,en,2019-01-19
-https://openalex.org/W4307857574,Post‐migration psychosocial experiences and challenges amongst LGBTQ + forced migrants: A meta‐synthesis of qualitative reports,review,en,2022-11-01
-https://openalex.org/W4367184130,"Gender and sexuality in mental health: perspectives on lesbians, gays, bisexuals, and transgender (LGBT) rights and mental health in the ASEAN region",article,en,2023-04-27
-https://openalex.org/W4386212026,From the bathroom to a national discussion of LGBTQ+ rights: a case of discrimination in the Philippines,article,en,2023-08-28
-https://openalex.org/W4292061004,Demonstrating LGBTQ+ Affirmative Practice in Groups:: Developing Competence through Simulation-Based Learning,article,en,2022-08-16
-https://openalex.org/W2944560930,"The Stonewall Riots, the AIDS Epidemic, and the Public’s Health",editorial,en,2019-05-08
-https://openalex.org/W4404931920,Sexuality and gender change efforts in Malaysia – proximal stressors and mental ill-health amongst LGBT+ adults,article,en,2024-12-02
-https://openalex.org/W2944543135,"50 Years After Stonewall, the LGBTQ Health Movement Embodies Empowerment, Expertise, and Energy",editorial,en,2019-05-08
-https://openalex.org/W1556796937,Financing the response to HIV among gay men and other men who have sex with men: Case studies from eight diverse countries,article,en,2015-07-03
-https://openalex.org/W4401883399,Moving Forward With Pride: LGBTQ+ Health and Contemporary Rights Movements in Asia,article,en,2024-08-26
-https://openalex.org/W4402581650,Using Activism to Combat Systemic Racism in Bioethics and Healthcare,editorial,en,2024-09-16
-https://openalex.org/W4300862000,Gender in mental health: The decriminalization of homosexuality and LGBT mental health in Singapore,letter,en,2022-10-03
-https://openalex.org/W4413985809,"Poems of being, poems of O",book-chapter,en,2025-09-04
-https://openalex.org/W4411803067,Development and Validation of the Achievement Emotions Questionnaire – Biology,article,en,2025-06-30
-https://openalex.org/W1855539512,Best practices in exploratory factor analysis: four recommendations for getting the most from your analysis,article,en,2005-01-01
-https://openalex.org/W2117012826,What is coefficient alpha? An examination of theory and applications.,article,en,1993-02-01
-https://openalex.org/W2169365000,"The Control-Value Theory of Achievement Emotions: Assumptions, Corollaries, and Implications for Educational Research and Practice",article,en,2006-11-05
-https://openalex.org/W2063898208,Academic Emotions in Students' Self-Regulated Learning and Achievement: A Program of Qualitative and Quantitative Research,article,en,2002-01-01
-https://openalex.org/W2159013703,A Review of Scale Development Practices in the Study of Organizations,article,en,1995-10-01
-https://openalex.org/W2480133395,Health Measurement Scales: A practical guide to their development and use,book,en,2014-11-01
-https://openalex.org/W2954017678,ABC of Content Validation and Content Validity Index Calculation,article,en,2019-06-28
-https://openalex.org/W2052097980,Measuring emotions in students’ learning and performance: The Achievement Emotions Questionnaire (AEQ),article,en,2010-10-31
-https://openalex.org/W2222174245,A Review of Exploratory Factor Analysis Decisions and Overview of Current Practices: What We Are Doing and How Can We Improve?,article,en,2015-09-14
-https://openalex.org/W2035201221,Beyond test anxiety: Development and validation of the test emotions questionnaire (TEQ),article,en,2004-09-01
