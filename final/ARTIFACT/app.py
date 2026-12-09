@@ -1,4 +1,3 @@
-
 import os
 import re
 
@@ -300,20 +299,26 @@ if __name__ == '__main__':
     elif page == "Author Explorer":
         st.title("Author Explorer")
 
+        max_works = load("SELECT MAX(cnt) AS m FROM (SELECT COUNT(DISTINCT work_id) as cnt FROM authorships GROUP BY author_id) c")['m'][0]
+        num_works = st.slider("Minimum Number of Publications", min_value=0, max_value=max_works, value=1)
+
         col1, col2 = st.columns(2)
 
         search_author = col1.text_input("Search by name")
-        params = {}
+        params = {"num_works": num_works}
         filter = "1=1"
         if search_author != "":
-            filter ="a.name ILIKE %(author)s"
-            params = {"author": f'%{search_author}%'}
+            filter +=" AND a.name ILIKE %(author)s"
+            params["author"] = f'%{search_author}%'
+
+
         authors = load(f"""
             SELECT a.id, a.name, COUNT(DISTINCT au.work_id) AS num_publications
             FROM authors a
             LEFT JOIN authorships au ON a.id = au.author_id
             WHERE {filter}
             GROUP BY a.id
+            HAVING COUNT(DISTINCT au.work_id) >= %(num_works)s
             ORDER BY a.name
         """, params)
         st.dataframe(authors, hide_index=True)
